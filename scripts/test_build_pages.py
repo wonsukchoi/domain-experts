@@ -153,7 +153,15 @@ print("build_robots_txt() — AI crawler groups")
 robots = (Path(bp.ROOT) / "docs" / "robots.txt").read_text()
 for agent, _ in bp.AI_CRAWLERS:
     check(f"{agent} has its own group", f"\nUser-agent: {agent}\nAllow: /\n" in robots)
+check("Bytespider is blocked, the only crawler that is", "\nUser-agent: Bytespider\nDisallow: /\n" in robots)
 check("sitemap stays a non-group record", robots.rstrip().endswith("/sitemap.xml"), robots[-60:])
+
+print("docs/style.css — search field is phone-safe")
+css = (Path(bp.ROOT) / "docs" / "style.css").read_text()
+search_rule = re.search(r"\n#search \{([^}]*)\}", css)
+size = re.search(r"font-size:\s*([\d.]+)(rem|px)", search_rule.group(1)) if search_rule else None
+px = (float(size.group(1)) * (16 if size.group(2) == "rem" else 1)) if size else 0
+check("#search text is at least 16px, so iOS Safari does not zoom on focus", px >= 16, f"font-size is {px}px")
 
 print("inline() — *italic* (the pages showed the asterisks as text: 698 of 956 role pages, 2026-11-22)")
 check("a single-asterisk pair becomes <em>", "<em>Basic Ratemaking</em>" in bp.inline("Werner, G., *Basic Ratemaking* (CAS)", "x"), bp.inline("Werner, G., *Basic Ratemaking* (CAS)", "x"))
