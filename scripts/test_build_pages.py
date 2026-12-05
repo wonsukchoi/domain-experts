@@ -203,6 +203,12 @@ for name in ["about.html", "claude-skills.html", "index.html", "privacy.html", "
 build_src = (Path(bp.ROOT) / "scripts" / "build_pages.py").read_text()
 check("role page template loads Google Fonts with display=optional", "display=optional" in build_src and "display=swap" not in build_src)
 
+print("security.txt (RFC 9116) is present and GitHub Pages will publish it")
+security_txt = (Path(bp.ROOT) / "docs" / ".well-known" / "security.txt").read_text()
+for field in ["Contact: https://", "Expires: ", "Canonical: https://domainexperts.dev/.well-known/security.txt"]:
+    check(f"security.txt has '{field.strip()}'", any(l.startswith(field) for l in security_txt.splitlines()))
+check("Jekyll includes .well-known", "- .well-known" in (Path(bp.ROOT) / "docs" / "_config.yml").read_text())
+
 if FAILURES:
     print(f"\n{len(FAILURES)} injection check(s) failed: {', '.join(FAILURES)}")
     sys.exit(1)

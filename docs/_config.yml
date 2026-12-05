@@ -1,0 +1,3 @@
+# GitHub Pages builds docs/ with Jekyll, which skips dot-directories unless listed here.
+include:
+  - .well-known
