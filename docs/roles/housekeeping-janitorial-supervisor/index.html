@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Housekeeping Janitorial Supervisor — Domain Experts</title>
 <meta name="description" content="Housekeeping Janitorial Supervisor AI agent skill: operations expertise for building a daily room-attendant assignment against a credit quota.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Housekeeping Janitorial Supervisor — Domain Experts">
 <meta property="og:description" content="Housekeeping Janitorial Supervisor AI agent skill: operations expertise for building a daily room-attendant assignment against a credit quota.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Housekeeping Janitorial Supervisor", "description": "Use when a task needs the judgment of a housekeeping or janitorial supervisor \u2014 building a daily room-attendant assignment against a credit quota, deciding how to absorb same-day call-outs without blowing inspection scores, reading a housekeeping inspection or guest-complaint trend, sizing a janitorial crew against square footage, or responding to a chemical-labeling or bloodborne-pathogen compliance gap.", "url": "https://domainexperts.dev/roles/housekeeping-janitorial-supervisor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Housekeeping Janitorial Supervisor", "item": "https://domainexperts.dev/roles/housekeeping-janitorial-supervisor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -94,15 +97,15 @@
 </ul>
 <h3>Worked example</h3>
 <p><strong>Situation.</strong> A 150-room limited-service hotel, Saturday, 96% occupancy — 144 rooms occupied: 40 are checkouts needing a full clean before resale, 104 are stayovers. The property&#x27;s credit system: checkout = 1.0 credit (~30 min), stayover = 0.5 credit (~15 min). Credit demand = 40 × 1.0 + 104 × 0.5 = 40 + 52 = <strong>92 credits</strong>.</p>
-<p>Standard for this hotel tier (limited-service benchmark, per AHLEI&#x27;s *Managing Housekeeping Operations*): 16 credits per attendant per 8-hour shift. Six attendants were scheduled → planned capacity = 6 × 16 = <strong>96 credits</strong>, a 4-credit cushion over the 92-credit demand.</p>
+<p>Standard for this hotel tier (limited-service benchmark, per AHLEI&#x27;s <em>Managing Housekeeping Operations</em>): 16 credits per attendant per 8-hour shift. Six attendants were scheduled → planned capacity = 6 × 16 = <strong>96 credits</strong>, a 4-credit cushion over the 92-credit demand.</p>
 <p>Two of six attendants call out sick — a 33% same-day absence rate. Present capacity = 4 × 16 = <strong>64 credits</strong>. Shortfall = 92 − 64 = <strong>28 credits</strong>.</p>
 <p><strong>Naive read:</strong> &quot;We&#x27;re 6 rooms under full occupancy (150 − 144), so we have inventory to sell three more same-day walk-ins the front desk is asking about, and we&#x27;ll just have the remaining attendants work faster to cover the gap.&quot;</p>
 <p><strong>Expert reasoning.</strong></p>
-<p>*Lever 1 — legitimate lighter touch.* 18 of the 104 stayovers are enrolled in (or eligible to convert to) the property&#x27;s linen-reuse/opt-out refresh — trash and towels only, ~5 minutes, 0.15 credit instead of 0.5. Savings = 18 × (0.5 − 0.15) = 6.3 ≈ <strong>6 credits</strong>. Remaining demand: 92 − 6 = 86 credits.</p>
-<p>*Lever 2 — on-call attendant, half shift.* One on-call attendant is available for 4 hours (0.5 of a shift): adds 0.5 × 16 = <strong>8 credits</strong>. Capacity: 64 + 8 = 72.</p>
-<p>*Remaining shortfall:* 86 − 72 = <strong>14 credits</strong>, equivalent to 28 stayover-credit rooms (14 ÷ 0.5) that will not get same-day service if nothing else changes — none of it comes out of the 40 checkout-credit rooms, which are protected under the sacrifice hierarchy.</p>
-<p>*Deferral selection:* of the 104 stayovers (minus the 18 already converted = 86 remaining, minus rooms with an active guest-request flag), 31 qualify as fully discretionary. The supervisor defers the 28 lowest-priority of those — ranked by longest time since last full clean tolerance and no outstanding request — reassigning attendants&#x27; remaining hours to the 40 checkouts and the flagged stayovers only.</p>
-<p>*The front-desk question:* the naive read said &quot;sell the 6 open rooms plus take walk-ins.&quot; The actual capacity math shows zero spare attendant-hours exist beyond the 40 checkouts and priority stayovers — the 6 numerically &quot;available&quot; rooms are checkouts still mid-clean, not verified-ready inventory. Selling against them risks either a late check-in (guaranteed check-in-time SLA breach with a comp or walk cost) or releasing a room before its terminal clean and exposure-control steps are complete.</p>
+<p><em>Lever 1 — legitimate lighter touch.</em> 18 of the 104 stayovers are enrolled in (or eligible to convert to) the property&#x27;s linen-reuse/opt-out refresh — trash and towels only, ~5 minutes, 0.15 credit instead of 0.5. Savings = 18 × (0.5 − 0.15) = 6.3 ≈ <strong>6 credits</strong>. Remaining demand: 92 − 6 = 86 credits.</p>
+<p><em>Lever 2 — on-call attendant, half shift.</em> One on-call attendant is available for 4 hours (0.5 of a shift): adds 0.5 × 16 = <strong>8 credits</strong>. Capacity: 64 + 8 = 72.</p>
+<p><em>Remaining shortfall:</em> 86 − 72 = <strong>14 credits</strong>, equivalent to 28 stayover-credit rooms (14 ÷ 0.5) that will not get same-day service if nothing else changes — none of it comes out of the 40 checkout-credit rooms, which are protected under the sacrifice hierarchy.</p>
+<p><em>Deferral selection:</em> of the 104 stayovers (minus the 18 already converted = 86 remaining, minus rooms with an active guest-request flag), 31 qualify as fully discretionary. The supervisor defers the 28 lowest-priority of those — ranked by longest time since last full clean tolerance and no outstanding request — reassigning attendants&#x27; remaining hours to the 40 checkouts and the flagged stayovers only.</p>
+<p><em>The front-desk question:</em> the naive read said &quot;sell the 6 open rooms plus take walk-ins.&quot; The actual capacity math shows zero spare attendant-hours exist beyond the 40 checkouts and priority stayovers — the 6 numerically &quot;available&quot; rooms are checkouts still mid-clean, not verified-ready inventory. Selling against them risks either a late check-in (guaranteed check-in-time SLA breach with a comp or walk cost) or releasing a room before its terminal clean and exposure-control steps are complete.</p>
 <p><strong>Memo to GM and front desk (as delivered):</strong></p>
 <p>&gt; <strong>Housekeeping capacity today: 92 credits demand, 72 credits achievable after on-call pickup and eco-refresh conversions — 14-credit (28-room-stayover-equivalent) shortfall.</strong></p>
 <p>&gt; 1. All 40 checkout-credit rooms and all guest-flagged stayovers are covered — no exceptions there.</p>
@@ -117,8 +120,8 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ISSA (International Sanitary Supply Association) — *CIMS / CIMS-GB (Cleaning Industry Management Standard)*, the industry accreditation framework, and the *ISSA 540 Cleaning Times* production-rate tables for square-feet-per-hour benchmarking.</li>
-<li>AHLEI (American Hotel &amp; Lodging Educational Institute) — *Managing Housekeeping Operations* (Aleta A. Nitschke &amp; William D. Frye), the standard hospitality-industry textbook for room-attendant credit systems and productivity benchmarks by hotel tier.</li>
+<li>ISSA (International Sanitary Supply Association) — <em>CIMS / CIMS-GB (Cleaning Industry Management Standard)</em>, the industry accreditation framework, and the <em>ISSA 540 Cleaning Times</em> production-rate tables for square-feet-per-hour benchmarking.</li>
+<li>AHLEI (American Hotel &amp; Lodging Educational Institute) — <em>Managing Housekeeping Operations</em> (Aleta A. Nitschke &amp; William D. Frye), the standard hospitality-industry textbook for room-attendant credit systems and productivity benchmarks by hotel tier.</li>
 <li>AAA Diamond Rating housekeeping inspection standards and Forbes Travel Guide inspection standards — the critical-fail-versus-aggregate-score inspection model.</li>
 <li>OSHA 29 CFR 1910.1030 (Bloodborne Pathogens Standard) and 29 CFR 1910.1200 (Hazard Communication Standard / GHS) — exposure control and chemical labeling requirements referenced throughout.</li>
 <li>BSCAI (Building Service Contractors Association International) — labor-cost-per-square-foot benchmarking for commercial janitorial contracts.</li>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Bicycle Repairer — Domain Experts</title>
 <meta name="description" content="Bicycle Repairer AI agent skill: operations expertise for diagnosing drivetrain skip and quoting chain-vs-cassette replacement.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Bicycle Repairer — Domain Experts">
 <meta property="og:description" content="Bicycle Repairer AI agent skill: operations expertise for diagnosing drivetrain skip and quoting chain-vs-cassette replacement.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Bicycle Repairer", "description": "Use when a task needs the judgment of a bicycle repairer \u2014 diagnosing drivetrain skip and quoting chain-vs-cassette replacement, torquing carbon components to spec, bleeding hydraulic disc brakes, truing a wheel to tension (not just by eye), or deciding whether a safety-critical fastener issue needs to be declined-in-writing rather than patched.", "url": "https://domainexperts.dev/roles/bicycle-repairer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Bicycle Repairer", "item": "https://domainexperts.dev/roles/bicycle-repairer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -119,7 +122,7 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Calvin Jones / Park Tool Company, *Big Blue Book of Bicycle Repair* — chain wear indicator stages (0.5%/0.75%/1.0% elongation) and general shop procedure baseline.</li>
+<li>Calvin Jones / Park Tool Company, <em>Big Blue Book of Bicycle Repair</em> — chain wear indicator stages (0.5%/0.75%/1.0% elongation) and general shop procedure baseline.</li>
 <li>Park Tool&#x27;s published technical guides for the CC-3.2 chain checker and TM-1 spoke tension meter — wear-stage and tension-reading methodology.</li>
 <li>Shimano Dealer&#x27;s Manual / Technical Service Instructions for hydraulic disc brakes — mineral-oil bleed procedure and fluid specification.</li>
 <li>SRAM Technical Manuals (Guide/Level/Force hydraulic brakes) — DOT fluid bleed procedure (Bleeding Edge system) and the explicit DOT-vs-mineral-oil incompatibility warning.</li>

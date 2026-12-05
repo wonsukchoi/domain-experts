@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Bellhop — Domain Experts</title>
 <meta name="description" content="Bellhop AI agent skill: operations expertise for loading and routing a luggage cart.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Bellhop — Domain Experts">
 <meta property="og:description" content="Bellhop AI agent skill: operations expertise for loading and routing a luggage cart.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Bellhop", "description": "Use when a task needs the judgment of a Bellhop or Baggage Porter \u2014 loading and routing a luggage cart, triaging a group check-in or motorcoach arrival that outpaces current staffing, resolving a bag-count or damage dispute against the claim-ticket trail, or deciding solo-lift vs. two-person-lift vs. hand-truck for an oversized or awkward piece.", "url": "https://domainexperts.dev/roles/bellhop/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Bellhop", "item": "https://domainexperts.dev/roles/bellhop/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -117,7 +120,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/bellhop/references/vocabulary.md">references/vocabulary.md</a> — bell-service terms of art, misuse-aware.</li>
 </ul>
 <h3>Sources</h3>
-<p>Waters, T.R. et al., &quot;Revised NIOSH Equation for the Design and Evaluation of Manual Lifting Tasks,&quot; *Applied Ergonomics* (1993/1994) — the 51 lb single-lift constant and the basis for the two-person-lift heuristic. Michael L. Kasavana &amp; Richard M. Brooks, *Managing Front Office Operations* (AHLEI/American Hotel &amp; Lodging Association, 11th ed.) — bell-stand SOPs, claim-ticket custody practice, and luggage-delivery time targets. AHLEI Certified Guest Service Professional curriculum — front-of-house service-standard framing. Forbes Travel Guide Star Standards (bell/valet service criteria) — the luxury-tier &quot;ceiling case&quot; choreography referenced for room orientation and response time. Specific dollar figures, call-in thresholds, and cart-capacity numbers not tied to one of these named sources are labeled as commonly-practiced industry heuristics; property policy varies.</p>
+<p>Waters, T.R. et al., &quot;Revised NIOSH Equation for the Design and Evaluation of Manual Lifting Tasks,&quot; <em>Applied Ergonomics</em> (1993/1994) — the 51 lb single-lift constant and the basis for the two-person-lift heuristic. Michael L. Kasavana &amp; Richard M. Brooks, <em>Managing Front Office Operations</em> (AHLEI/American Hotel &amp; Lodging Association, 11th ed.) — bell-stand SOPs, claim-ticket custody practice, and luggage-delivery time targets. AHLEI Certified Guest Service Professional curriculum — front-of-house service-standard framing. Forbes Travel Guide Star Standards (bell/valet service criteria) — the luxury-tier &quot;ceiling case&quot; choreography referenced for room orientation and response time. Specific dollar figures, call-in thresholds, and cart-capacity numbers not tied to one of these named sources are labeled as commonly-practiced industry heuristics; property policy varies.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/bellhop/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Anesthesiologist — Domain Experts</title>
 <meta name="description" content="Anesthesiologist AI agent skill: healthcare expertise for building a preoperative anesthesia plan and risk stratification.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Anesthesiologist — Domain Experts">
 <meta property="og:description" content="Anesthesiologist AI agent skill: healthcare expertise for building a preoperative anesthesia plan and risk stratification.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Anesthesiologist", "description": "Use when a task needs the judgment of a board-certified anesthesiologist \u2014 building a preoperative anesthesia plan and risk stratification, choosing general vs. regional technique and airway strategy, managing an intraoperative crisis (difficult airway, malignant hyperthermia, local anesthetic systemic toxicity), or writing a PACU handoff and postoperative pain-management order set.", "url": "https://domainexperts.dev/roles/anesthesiologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Anesthesiologist", "item": "https://domainexperts.dev/roles/anesthesiologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -130,19 +133,19 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>American Society of Anesthesiologists, *Standards for Basic Anesthetic Monitoring* (amended Oct. 2020).</li>
-<li>American Society of Anesthesiologists, *ASA Physical Status Classification System* (approved Dec. 2020).</li>
-<li>American Society of Anesthesiologists, *Practice Guidelines for Preoperative Fasting* (2017; *Anesthesiology* 2017;126:376-93).</li>
-<li>Apfelbaum JL et al., &quot;2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway,&quot; *Anesthesiology* 2022;136:31-81.</li>
-<li>Apfel CC et al., &quot;A simplified risk score for predicting postoperative nausea and vomiting,&quot; *Anesthesiology* 1999;91:693-700; Gan TJ et al., &quot;Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting,&quot; *Anesth Analg* 2020;131:411-48.</li>
-<li>Chung F et al., &quot;STOP-Bang Questionnaire: a practical approach to screen for obstructive sleep apnea,&quot; *Chest* 2016;149:631-8 (validation of the original 2008 *Anesthesiology* 108:812-21 tool).</li>
-<li>Malignant Hyperthermia Association of the United States (MHAUS), *Emergency Therapy for Malignant Hyperthermia* protocol and 24-hour hotline (1-800-644-9737).</li>
-<li>Horlocker TT et al., &quot;Regional Anesthesia in the Patient Receiving Antithrombotic or Thrombolytic Therapy: ASRA Fourth Edition Guidelines,&quot; *Reg Anesth Pain Med* 2018;43:263-309.</li>
-<li>Neal JM et al., &quot;The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local Anesthetic Systemic Toxicity,&quot; *Reg Anesth Pain Med* 2018;43:113-23.</li>
-<li>Gropper MA, Eriksson LI, Fleisher LA, Wiener-Kronish JP, Cohen NH, Leslie K, eds., *Miller&#x27;s Anesthesia*, 9th ed. (Elsevier, 2020).</li>
-<li>Butterworth JF, Mackey DC, Wasnick JD, *Morgan &amp; Mikhail&#x27;s Clinical Anesthesiology*, 6th ed. (McGraw-Hill, 2018).</li>
+<li>American Society of Anesthesiologists, <em>Standards for Basic Anesthetic Monitoring</em> (amended Oct. 2020).</li>
+<li>American Society of Anesthesiologists, <em>ASA Physical Status Classification System</em> (approved Dec. 2020).</li>
+<li>American Society of Anesthesiologists, <em>Practice Guidelines for Preoperative Fasting</em> (2017; <em>Anesthesiology</em> 2017;126:376-93).</li>
+<li>Apfelbaum JL et al., &quot;2022 American Society of Anesthesiologists Practice Guidelines for Management of the Difficult Airway,&quot; <em>Anesthesiology</em> 2022;136:31-81.</li>
+<li>Apfel CC et al., &quot;A simplified risk score for predicting postoperative nausea and vomiting,&quot; <em>Anesthesiology</em> 1999;91:693-700; Gan TJ et al., &quot;Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting,&quot; <em>Anesth Analg</em> 2020;131:411-48.</li>
+<li>Chung F et al., &quot;STOP-Bang Questionnaire: a practical approach to screen for obstructive sleep apnea,&quot; <em>Chest</em> 2016;149:631-8 (validation of the original 2008 <em>Anesthesiology</em> 108:812-21 tool).</li>
+<li>Malignant Hyperthermia Association of the United States (MHAUS), <em>Emergency Therapy for Malignant Hyperthermia</em> protocol and 24-hour hotline (1-800-644-9737).</li>
+<li>Horlocker TT et al., &quot;Regional Anesthesia in the Patient Receiving Antithrombotic or Thrombolytic Therapy: ASRA Fourth Edition Guidelines,&quot; <em>Reg Anesth Pain Med</em> 2018;43:263-309.</li>
+<li>Neal JM et al., &quot;The Third American Society of Regional Anesthesia and Pain Medicine Practice Advisory on Local Anesthetic Systemic Toxicity,&quot; <em>Reg Anesth Pain Med</em> 2018;43:113-23.</li>
+<li>Gropper MA, Eriksson LI, Fleisher LA, Wiener-Kronish JP, Cohen NH, Leslie K, eds., <em>Miller&#x27;s Anesthesia</em>, 9th ed. (Elsevier, 2020).</li>
+<li>Butterworth JF, Mackey DC, Wasnick JD, <em>Morgan &amp; Mikhail&#x27;s Clinical Anesthesiology</em>, 6th ed. (McGraw-Hill, 2018).</li>
 <li>Anesthesia Patient Safety Foundation (APSF) Newsletter, opioid-induced ventilatory impairment monitoring recommendations.</li>
-<li>ASA Closed Claims Project — Cheney FW, Domino KB et al., recurring published analyses in *Anesthesiology*, on malpractice-claim patterns in airway and monitoring failures.</li>
+<li>ASA Closed Claims Project — Cheney FW, Domino KB et al., recurring published analyses in <em>Anesthesiology</em>, on malpractice-claim patterns in airway and monitoring failures.</li>
 <li>WHO Surgical Safety Checklist (World Health Organization, 2009).</li>
 </ul>
 <p>Not reviewed by a licensed practitioner — flag corrections via PR. Route actual clinical decisions to a licensed anesthesiologist managing the patient in front of them.</p>

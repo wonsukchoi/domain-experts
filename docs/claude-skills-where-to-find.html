@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Where to find Claude skills: marketplace, GitHub or a role library — Domain Experts</title>
+<meta name="description" content="Where to find Claude skills: Anthropic's plugin marketplaces, the anthropics/skills GitHub repo, or a role library. Commands, differences and how to choose.">
+<link rel="canonical" href="https://domainexperts.dev/claude-skills-where-to-find.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Where to find Claude skills — Domain Experts">
+<meta property="og:description" content="Anthropic marketplaces, the anthropics/skills repo or a role library: what each is, the install commands, and how to choose.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Domain Experts">
+<meta property="og:url" content="https://domainexperts.dev/claude-skills-where-to-find.html">
+<script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there an official Claude skills marketplace?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic runs a plugin marketplace for Claude Code, named claude-plugins-official, which Claude Code adds the first time you start an interactive terminal session. Plugins can bundle skills. Most of what it lists comes from partners and other authors; Anthropic maintains a smaller set itself."}}, {"@type": "Question", "name": "Where is the Claude skills GitHub repository?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic's public repository is github.com/anthropics/skills. Its README describes it as skills that demonstrate what is possible with Claude, and says they are provided for demonstration and educational purposes. In Claude Code you can add it with /plugin marketplace add anthropics/skills."}}, {"@type": "Question", "name": "Are marketplace plugins and skills reviewed?", "acceptedAnswer": {"@type": "Answer", "text": "Anthropic says it does not review third-party marketplaces. Its documentation tells you to read the plugin security and trust page before you add one. Skills in this library are all marked draft and have not been reviewed by a practitioner."}}, {"@type": "Question", "name": "Can I copy a skill folder by hand instead?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. In Claude Code a skill is a folder containing SKILL.md, loaded from ~/.claude/skills/<skill-name>/ for all your projects or .claude/skills/<skill-name>/ for one project."}}]}</script>
+</head>
+<body id="top">
+<a href="#main-content" class="skip-link">Skip to content</a>
+<header>
+  <p class="links"><a href="index.html" class="back-link">&larr; All roles</a></p>
+  <h1>Where to find Claude skills</h1>
+  <p class="tagline">Anthropic's marketplaces, GitHub, or a role library</p>
+</header>
+<main class="role-page" id="main-content">
+
+<p>There are three places to get Claude skills: Anthropic's plugin marketplaces (inside Claude Code), the <a href="https://github.com/anthropics/skills">anthropics/skills</a> repository on GitHub, and independent libraries such as this one. They differ in what they contain and who stands behind it. If you only want to know what a skill is, read <a href="claude-skills.html">What a Claude skill is and how to install one</a>.</p>
+
+<h2>1. Anthropic's plugin marketplaces</h2>
+<p>A marketplace is a catalog of plugins, and a plugin can include skills. Anthropic publishes an <a href="https://github.com/anthropics/claude-plugins-official">official</a> marketplace (<code>claude-plugins-official</code>) and a <a href="https://github.com/anthropics/claude-plugins-community">community</a> one (<code>claude-community</code>). Per <a href="https://code.claude.com/docs/en/plugins/anthropic-marketplaces.md">Anthropic's docs</a>, the official one holds &ldquo;plugins Anthropic maintains, plus plugins from partners and other authors&rdquo;, and the community one holds &ldquo;third-party plugins that their authors submitted to Anthropic&rdquo;.</p>
+<pre tabindex="0"><code>/plugin                                              # Discover tab: browse and search
+/plugin install commit-commands@claude-plugins-official
+/plugin marketplace add anthropics/claude-plugins-community</code></pre>
+<p>Claude Code adds the official marketplace for you the first time you start an interactive terminal session; the community one you add yourself. You can also search the web catalog at <a href="https://claude.com/marketplace/plugins">claude.com/marketplace</a> (<a href="https://code.claude.com/docs/en/plugins/anthropic-marketplaces.md">source</a>). Plugin skills are namespaced as <code>/plugin-name:skill-name</code> (<a href="https://code.claude.com/docs/en/skills">skills docs</a>).</p>
+<p>Many plugins are in no Anthropic marketplace at all, only in their authors' own. Anthropic states it &ldquo;doesn't review third-party marketplaces&rdquo; and points to <a href="https://code.claude.com/docs/en/plugins/security.md">Plugin security and trust</a> before you add one.</p>
+
+<h2>2. The anthropics/skills GitHub repository</h2>
+<p>Anthropic's <a href="https://github.com/anthropics/skills">anthropics/skills</a> README describes it as holding &ldquo;skills that demonstrate what&rsquo;s possible with Claude&rdquo;, from creative work to technical tasks and enterprise workflows. Many of them are Apache 2.0; the README also includes the document skills behind Claude's file creation (<code>docx</code>, <code>pdf</code>, <code>pptx</code>, <code>xlsx</code>). It says the skills are &ldquo;provided for demonstration and educational purposes only&rdquo; and should be tested before you rely on them. Install through Claude Code:</p>
+<pre tabindex="0"><code>/plugin marketplace add anthropics/skills
+/plugin install example-skills@anthropic-agent-skills</code></pre>
+<p>Any other GitHub repository of skills works as a source too: copy its skill folder into <code>~/.claude/skills/&lt;skill-name&gt;/</code> (all projects) or <code>.claude/skills/&lt;skill-name&gt;/</code> (one project), or add it with <code>/plugin marketplace add &lt;owner&gt;/&lt;repo&gt;</code> if it ships a <code>.claude-plugin/marketplace.json</code> (<a href="https://code.claude.com/docs/en/plugin-marketplaces">marketplace docs</a>). Anthropic does not review those either, so read the <code>SKILL.md</code> and any scripts first.</p>
+
+<h2>3. A role library: Domain Experts</h2>
+<p>This site's library is different in scope: instead of tool or file-format skills, each of its 956 skills is a job role (contracts lawyer, financial analyst, registered nurse) written as a <code>SKILL.md</code> with the judgment of that practitioner. Install one with <code>npx</code>:</p>
+<pre tabindex="0"><code>npx domain-experts add lawyer-contracts</code></pre>
+<p>Limits, stated plainly: all 956 roles are marked <code>draft</code>, none has been reviewed by a practitioner, and the evals cover some roles, not all (see <a href="about.html">About</a>). It is not an Anthropic product and is not listed in Anthropic's marketplaces. Browse the <a href="index.html">role index</a> to see whether your profession is there.</p>
+
+<h2>How to choose</h2>
+<ul>
+  <li><strong>You want a tool, integration or file-format skill</strong> (commit helpers, language servers, PDF or Word editing): start with the official marketplace or <code>anthropics/skills</code>.</li>
+  <li><strong>You want Claude to reason like a profession</strong> (reviewing a contract, a nursing handover): try a role library, and treat the output as a second opinion.</li>
+  <li><strong>You found a skill on a random GitHub repo or third-party marketplace</strong>: read it before installing. Anthropic does not review third-party marketplaces.</li>
+  <li><strong>Whatever the source</strong>: installing many skills costs context, because Claude Code lists every discovered skill. <code>/skill-doctor</code> reports unused skills and their cost (<a href="https://code.claude.com/docs/en/skills">docs</a>).</li>
+</ul>
+
+<h2>FAQ</h2>
+
+<h3>Is there an official Claude skills marketplace?</h3>
+<p>Anthropic runs a plugin marketplace for Claude Code, named claude-plugins-official, which Claude Code adds the first time you start an interactive terminal session. Plugins can bundle skills. Most of what it lists comes from partners and other authors; Anthropic maintains a smaller set itself.</p>
+
+<h3>Where is the Claude skills GitHub repository?</h3>
+<p>Anthropic's public repository is github.com/anthropics/skills. Its README describes it as skills that demonstrate what is possible with Claude, and says they are provided for demonstration and educational purposes. In Claude Code you can add it with /plugin marketplace add anthropics/skills.</p>
+
+<h3>Are marketplace plugins and skills reviewed?</h3>
+<p>Anthropic says it does not review third-party marketplaces. Its documentation tells you to read the plugin security and trust page before you add one. Skills in this library are all marked draft and have not been reviewed by a practitioner.</p>
+
+<h3>Can I copy a skill folder by hand instead?</h3>
+<p>Yes. In Claude Code a skill is a folder containing SKILL.md, loaded from ~/.claude/skills/&lt;skill-name&gt;/ for all your projects or .claude/skills/&lt;skill-name&gt;/ for one project.</p>
+
+</main>
+<footer>
+  <p>Open source, MIT licensed. <a href="https://github.com/wonsukchoi/domain-experts">Fork it on GitHub</a>.</p>
+  <p class="legal-links"><a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
+</footer>
+<a href="#top" class="to-top" id="to-top" aria-label="Back to top">&uarr;</a>
+<script src="to-top.js" defer></script>
+</body>
+</html>

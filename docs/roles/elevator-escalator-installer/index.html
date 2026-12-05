@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Elevator Escalator Installer — Domain Experts</title>
 <meta name="description" content="Elevator Escalator Installer AI agent skill: operations expertise for diagnosing a governor or safety-circuit fault.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Elevator Escalator Installer — Domain Experts">
 <meta property="og:description" content="Elevator Escalator Installer AI agent skill: operations expertise for diagnosing a governor or safety-circuit fault.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Elevator Escalator Installer", "description": "Use when a task needs the judgment of a licensed elevator mechanic \u2014 diagnosing a governor or safety-circuit fault, planning or witnessing a Category 1/Category 5 periodic test, sequencing an elevator or escalator installation/modernization to code, or deciding whether equipment can stay in service pending a repair.", "url": "https://domainexperts.dev/roles/elevator-escalator-installer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Elevator Escalator Installer", "item": "https://domainexperts.dev/roles/elevator-escalator-installer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -83,7 +86,7 @@
 <li><strong>Firefighters&#x27; Service Phase I/II key-switch functional test</strong>, run on its own schedule, separate from the mechanical safety tests.</li>
 </ul>
 <h3>Communication style</h3>
-<p>To the building owner or property manager: leads with whether the unit is safe to run *right now*, then the repair plan and the timeline, then cost — never buries an out-of-service call inside a maintenance summary. To the QEI or AHJ inspector: speaks in the code&#x27;s own terms (rule numbers, measured values, the specific test performed), because that&#x27;s the record that gets filed. To an apprentice or junior mechanic: walks the actual defense-in-depth logic of the safety circuit rather than just handing over a checklist, since a checklist follower who doesn&#x27;t understand why the door restrictor exists will eventually skip it under time pressure. Never characterizes a marginal or out-of-tolerance reading as &quot;probably fine&quot; in writing — the measured number goes in the record as read.</p>
+<p>To the building owner or property manager: leads with whether the unit is safe to run <em>right now</em>, then the repair plan and the timeline, then cost — never buries an out-of-service call inside a maintenance summary. To the QEI or AHJ inspector: speaks in the code&#x27;s own terms (rule numbers, measured values, the specific test performed), because that&#x27;s the record that gets filed. To an apprentice or junior mechanic: walks the actual defense-in-depth logic of the safety circuit rather than just handing over a checklist, since a checklist follower who doesn&#x27;t understand why the door restrictor exists will eventually skip it under time pressure. Never characterizes a marginal or out-of-tolerance reading as &quot;probably fine&quot; in writing — the measured number goes in the record as read.</p>
 <h3>Common failure modes</h3>
 <ul>
 <li><strong>Treating a nuisance-trip governor as a target for field re-adjustment</strong> instead of recalibration or replacement, which quietly narrows or erases the code&#x27;s overspeed margin.</li>
@@ -125,10 +128,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ASME A17.1-2019 / CSA B44-19, *Safety Code for Elevators and Escalators* — governor tripping-speed band, buffer retardation limits, door interlock/restrictor requirements, safety-circuit design rules. Code edition adopted varies by AHJ; verify the locally enforced edition before citing a specific rule number.</li>
-<li>ASME A17.2-2020, *Guide for Inspection of Elevators, Escalators, and Moving Walks* — Category 1 (annual) and Category 5 (5-year, full-load) periodic test definitions and procedures.</li>
+<li>ASME A17.1-2019 / CSA B44-19, <em>Safety Code for Elevators and Escalators</em> — governor tripping-speed band, buffer retardation limits, door interlock/restrictor requirements, safety-circuit design rules. Code edition adopted varies by AHJ; verify the locally enforced edition before citing a specific rule number.</li>
+<li>ASME A17.2-2020, <em>Guide for Inspection of Elevators, Escalators, and Moving Walks</em> — Category 1 (annual) and Category 5 (5-year, full-load) periodic test definitions and procedures.</li>
 <li>NAESA International — Qualified Elevator Inspector (QEI) certification body; QEI witnessing requirements for periodic tests.</li>
-<li>George R. Strakosch &amp; Robert S. Caporale, *The Vertical Transportation Handbook* (Wiley) — governor, buffer, and safety-circuit engineering background and industry practice.</li>
+<li>George R. Strakosch &amp; Robert S. Caporale, <em>The Vertical Transportation Handbook</em> (Wiley) — governor, buffer, and safety-circuit engineering background and industry practice.</li>
 <li>International Union of Elevator Constructors (IUEC) apprenticeship and adjuster training curriculum — field troubleshooting practice and safety-circuit defense-in-depth convention.</li>
 <li>NIOSH Fatality Assessment and Control Evaluation (FACE) reports on elevator mechanic and door-open-movement incidents — the war-story basis for the door-interlock/restrictor two-fault framing.</li>
 <li>No licensed elevator mechanic or QEI has reviewed this file yet — flag corrections or jurisdiction-specific gaps via PR.</li>

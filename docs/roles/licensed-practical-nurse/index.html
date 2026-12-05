@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Licensed Practical Nurse — Domain Experts</title>
 <meta name="description" content="Licensed Practical Nurse AI agent skill: healthcare expertise for running a change-in-condition check on a long-term-care resident with the Stop &amp; Watch tool.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Licensed Practical Nurse — Domain Experts">
 <meta property="og:description" content="Licensed Practical Nurse AI agent skill: healthcare expertise for running a change-in-condition check on a long-term-care resident with the Stop &amp; Watch tool.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Licensed Practical Nurse", "description": "Use when a task needs the judgment of a Licensed Practical/Vocational Nurse (LPN/LVN) \u2014 running a change-in-condition check on a long-term-care resident with the Stop \u0026 Watch tool, deciding whether a delegated task or verbal order falls inside your state's LPN/LVN task list, escalating a decline via SBAR to an on-call RN or physician when no RN is on-site, or delegating tasks to CNAs within the five rights while also receiving delegation from an RN.", "url": "https://domainexperts.dev/roles/licensed-practical-nurse/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Licensed Practical Nurse", "item": "https://domainexperts.dev/roles/licensed-practical-nurse/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -55,7 +58,7 @@
 <h3>Mental models &amp; heuristics</h3>
 <ul>
 <li><strong>When a resident&#x27;s status changes, default to running a structured early-warning tool (e.g., Stop &amp; Watch) before calling anyone</strong> — it forces objective criteria and produces a shareable artifact — unless the change is unambiguously emergent (unresponsive, no pulse, choking), in which case call 911/the code team immediately and skip the tool.</li>
-<li><strong>When a task&#x27;s legal status is ambiguous, default to declining and escalating</strong> unless the state task list *and* the facility policy both explicitly authorize it — one green light without the other is a stop, not a judgment call.</li>
+<li><strong>When a task&#x27;s legal status is ambiguous, default to declining and escalating</strong> unless the state task list <em>and</em> the facility policy both explicitly authorize it — one green light without the other is a stop, not a judgment call.</li>
 <li><strong>When you are the sole licensed nurse on-site, default to same-shift notification of the on-call RN/physician for any early-warning trigger</strong>, not &quot;hold for morning report&quot; — solo coverage raises the escalation obligation, it does not raise your authority to manage in place.</li>
 <li><strong>Run the five rights checklist upward before accepting a delegated task from an RN, and downward before handing one to a CNA</strong>, in that order, every time a resident&#x27;s status is actively unstable — skipping the upward pass is the failure mode specific to this role, since a bedside RN never has to perform it.</li>
 <li><strong>Weigh &quot;avoidable hospitalization&quot; against undertreating in place as a real, named tradeoff</strong>, not just a clinical instinct — an unplanned ED transfer is a tracked outcome under SNF-VBP, so document the reasoning behind managing in place, not only the reasoning behind transferring.</li>
@@ -116,10 +119,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Ouslander JG, Bonner A, Herndon L, Shutes J, &quot;The INTERACT Quality Improvement Program: An Overview for Medical Directors and Primary Care Clinicians,&quot; *JAMDA* 15(3), 2014 — origin of Stop &amp; Watch, SBAR-NH, and Care Paths for long-term care.</li>
-<li>NCSBN (National Council of State Boards of Nursing), *National Guidelines for Nursing Delegation* (2016) — the five rights of delegation, applied to LPN/LVN as both delegate and delegator.</li>
-<li>NCSBN, *Model Nursing Practice Act and Model Nursing Administrative Rules* (as amended) — the RN/LPN-VN scope distinction, including comprehensive assessment reserved to the RN.</li>
-<li>National Federation of Licensed Practical Nurses (NFLPN), *Nursing Practice Standards for the Licensed Practical/Vocational Nurse* (2014).</li>
+<li>Ouslander JG, Bonner A, Herndon L, Shutes J, &quot;The INTERACT Quality Improvement Program: An Overview for Medical Directors and Primary Care Clinicians,&quot; <em>JAMDA</em> 15(3), 2014 — origin of Stop &amp; Watch, SBAR-NH, and Care Paths for long-term care.</li>
+<li>NCSBN (National Council of State Boards of Nursing), <em>National Guidelines for Nursing Delegation</em> (2016) — the five rights of delegation, applied to LPN/LVN as both delegate and delegator.</li>
+<li>NCSBN, <em>Model Nursing Practice Act and Model Nursing Administrative Rules</em> (as amended) — the RN/LPN-VN scope distinction, including comprehensive assessment reserved to the RN.</li>
+<li>National Federation of Licensed Practical Nurses (NFLPN), <em>Nursing Practice Standards for the Licensed Practical/Vocational Nurse</em> (2014).</li>
 <li>CMS State Operations Manual, Appendix PP, 42 CFR §483.35 — skilled nursing facility staffing requirements, including the RN-coverage-hours provision that leaves LPN/LVN staff as the sole on-site licensed nurse during many shifts; and F-tag 580 (notification of changes).</li>
 <li>CMS Skilled Nursing Facility Value-Based Purchasing (SNF-VBP) Program — unplanned readmission measure, the facility-level cost behind weighing an ED transfer against managing in place.</li>
 <li>Institute for Safe Medication Practices (ISMP) — rights of medication administration.</li>

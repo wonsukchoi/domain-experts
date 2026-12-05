@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Wind Energy Engineer — Domain Experts</title>
 <meta name="description" content="Wind Energy Engineer AI agent skill: engineering expertise for estimating annual energy production (AEP) from a Weibull wind resource against a turbine power.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Wind Energy Engineer — Domain Experts">
 <meta property="og:description" content="Wind Energy Engineer AI agent skill: engineering expertise for estimating annual energy production (AEP) from a Weibull wind resource against a turbine power.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Wind Energy Engineer", "description": "Use when a task needs the judgment of a Wind Energy Engineer \u2014 estimating annual energy production (AEP) from a Weibull wind resource against a turbine power curve, running IEC 61400 design load cases on a tower/foundation, sizing wind farm turbine spacing against wake losses, matching turbine IEC wind class to site extremes, or reconciling a P50/P90 energy estimate for project financing. Distinct from a wind-turbine-technician (field service/repair of installed turbines), a wind-energy-operations-manager (post-COD asset/availability management), a wind-energy-development-manager (siting/permitting/financing gates \u2014 decides whether to fund this role's design work), and an energy-engineer (explicitly excludes wind \u2014 owns demand-side building/industrial efficiency).", "url": "https://domainexperts.dev/roles/wind-energy-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Wind Energy Engineer", "item": "https://domainexperts.dev/roles/wind-energy-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -108,12 +111,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>IEC 61400-1, *Wind turbines — Part 1: Design requirements* (ed. 4) — wind turbine classes, design load cases, partial safety factors.</li>
-<li>IEC 61400-12-1, *Power performance measurements of electricity producing wind turbines* — power curve test methodology and binning procedure.</li>
-<li>IEC 61400-13, *Measurement of mechanical loads* — fatigue and ultimate load measurement practice.</li>
+<li>IEC 61400-1, <em>Wind turbines — Part 1: Design requirements</em> (ed. 4) — wind turbine classes, design load cases, partial safety factors.</li>
+<li>IEC 61400-12-1, <em>Power performance measurements of electricity producing wind turbines</em> — power curve test methodology and binning procedure.</li>
+<li>IEC 61400-13, <em>Measurement of mechanical loads</em> — fatigue and ultimate load measurement practice.</li>
 <li>Betz, A. (1920), derivation of the 16/27 maximum power-extraction fraction for an ideal actuator disk — the theoretical basis for the Betz limit.</li>
-<li>Jensen, N.O. (1983), *A Note on Wind Generator Interaction*, Risø National Laboratory — the wake-deficit model (the &quot;Park model&quot; implementation is the industry-standard variant referenced here).</li>
-<li>Manwell, Mc­Gowan &amp; Rogers, *Wind Energy Explained* — Weibull-distribution AEP integration, Cp-λ curve behavior, and power-curve fundamentals referenced throughout.</li>
+<li>Jensen, N.O. (1983), <em>A Note on Wind Generator Interaction</em>, Risø National Laboratory — the wake-deficit model (the &quot;Park model&quot; implementation is the industry-standard variant referenced here).</li>
+<li>Manwell, Mc­Gowan &amp; Rogers, <em>Wind Energy Explained</em> — Weibull-distribution AEP integration, Cp-λ curve behavior, and power-curve fundamentals referenced throughout.</li>
 <li>AWEA/ACP and DNV wind-resource-assessment industry guidance on P50/P90 uncertainty-stacking practice — component ranges (resource, wake, availability, electrical) are commonly-applied heuristics; verify project-specific figures against a current resource-assessment report before financing.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/wind-energy-engineer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

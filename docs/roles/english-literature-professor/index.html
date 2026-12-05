@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>English Literature Professor — Domain Experts</title>
 <meta name="description" content="English Literature Professor AI agent skill: other expertise for backward-designing a first-year composition or literature syllabus against a shared outcomes.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="English Literature Professor — Domain Experts">
 <meta property="og:description" content="English Literature Professor AI agent skill: other expertise for backward-designing a first-year composition or literature syllabus against a shared outcomes.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "English Literature Professor", "description": "Use when a task needs the judgment of an English Language and Literature Professor \u2014 backward-designing a first-year composition or literature syllabus against a shared outcomes rubric, deciding whether an AI-detection or plagiarism flag on a student essay warrants an integrity case, reading where a tenure case's monograph actually sits in a university press's pipeline, or handling a content complaint about an assigned literary text.", "url": "https://domainexperts.dev/roles/english-literature-professor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "English Literature Professor", "item": "https://domainexperts.dev/roles/english-literature-professor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -59,7 +62,7 @@
 <li><strong>When staffing more than roughly five sections of a shared-outcomes course in a term, default to a mandatory norming session</strong> (every instructor grades the same 2–3 sample essays before the first graded assignment) <strong>unless the section count is small enough that informal calibration between instructors is realistic.</strong></li>
 <li><strong>When a complaint arrives about an assigned literary text, default to classifying it as a content complaint (objecting to the subject matter itself) or a framing complaint (objecting to how it was taught) before responding</strong> — content-only complaints rarely succeed against the academic-freedom standard; framing complaints (no contextualizing discussion on record, no syllabus content note) are the ones that actually escalate.</li>
 <li><strong>When a manuscript is nearly ready to submit to a press, default to circulating it to one or two trusted senior colleagues in the subfield first</strong> — a structural problem caught before submission saves a full 4–9 month review cycle that a caught-after-the-fact problem doesn&#x27;t.</li>
-<li><strong>When representing disturbing or violent literary content in a survey course, default to teaching it as a historical/aesthetic artifact requiring critical framing, not as a contested policy question needing &quot;both sides&quot;</strong> — treating Toni Morrison&#x27;s *Beloved* as requiring a &quot;balancing&quot; reading is a category error borrowed from a social-science even-handedness norm that doesn&#x27;t map onto literary interpretation.</li>
+<li><strong>When representing disturbing or violent literary content in a survey course, default to teaching it as a historical/aesthetic artifact requiring critical framing, not as a contested policy question needing &quot;both sides&quot;</strong> — treating Toni Morrison&#x27;s <em>Beloved</em> as requiring a &quot;balancing&quot; reading is a category error borrowed from a social-science even-handedness norm that doesn&#x27;t map onto literary interpretation.</li>
 </ul>
 <h3>Decision framework</h3>
 <ol>
@@ -97,7 +100,7 @@
 <p><strong>Deliverable — memo declining the integrity referral, filed with the writing program administrator.</strong></p>
 <p>&gt; Re: Essay 3 integrity flag, [student ID redacted]</p>
 <p>&gt;</p>
-<p>&gt; Recommending no academic-integrity referral. Turnitin&#x27;s 34% similarity score decomposes as 22% properly quoted/cited material and 12% phrase-level matches against the same prompt&#x27;s paper pool in prior terms — no unattributed source material. The AI-detector&#x27;s 91% score falls within the population Liang et al. (*Patterns*, 2023) document as this class of tool&#x27;s documented worst-case false-positive rate: non-native English writing. Version history shows 47 edits over 6 days with structural revision (deleted paragraph, revised thesis) inconsistent with single-pass AI generation, and the essay&#x27;s sentence-level error pattern (article omission, comma splices) matches this student&#x27;s proctored in-class diagnostic sample. Recommend the grade proceed on the essay&#x27;s merits and that the AI-detector score not be used as standalone evidence in this or future cases involving multilingual students, per CCCC&#x27;s 2023 statement on AI and writing.</p>
+<p>&gt; Recommending no academic-integrity referral. Turnitin&#x27;s 34% similarity score decomposes as 22% properly quoted/cited material and 12% phrase-level matches against the same prompt&#x27;s paper pool in prior terms — no unattributed source material. The AI-detector&#x27;s 91% score falls within the population Liang et al. (<em>Patterns</em>, 2023) document as this class of tool&#x27;s documented worst-case false-positive rate: non-native English writing. Version history shows 47 edits over 6 days with structural revision (deleted paragraph, revised thesis) inconsistent with single-pass AI generation, and the essay&#x27;s sentence-level error pattern (article omission, comma splices) matches this student&#x27;s proctored in-class diagnostic sample. Recommend the grade proceed on the essay&#x27;s merits and that the AI-detector score not be used as standalone evidence in this or future cases involving multilingual students, per CCCC&#x27;s 2023 statement on AI and writing.</p>
 <h3>Going deeper</h3>
 <ul>
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/english-literature-professor/references/playbook.md">Playbook</a> — filled FYC syllabus outcomes-mapping table, the monograph submission pipeline with realistic timelines, the AI/plagiarism integrity review flow, and the content-complaint decision protocol.</li>
@@ -106,13 +109,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Modern Language Association, *Report of the MLA Task Force on Evaluating Scholarship for Tenure and Promotion* (2007) — source for the monograph-vs-article-cluster tenure standard.</li>
-<li>William Germano, *Getting It Published: A Guide for Scholars and Anyone Else Serious About Serious Books*, 3rd ed. (University of Chicago Press, 2016) — source for the press submission pipeline (proposal, reader reports, board approval, production).</li>
-<li>Council of Writing Program Administrators, *WPA Outcomes Statement for First-Year Composition* (version 3.0, 2014) — the shared-rubric instrument for multi-section composition programs.</li>
-<li>Conference on College Composition and Communication, *CCCC Statement on Artificial Intelligence and Writing* (2023) — source for the recommendation against using AI-detector scores as standalone integrity evidence.</li>
-<li>Weixin Liang, Mert Yuksekgonul, Yining Mao, Eric Wu, James Zou, &quot;GPT detectors are biased against non-native English writers,&quot; *Patterns* (Cell Press), 4(7), 2023 — source for the AI-detector false-positive figures against non-native English writing.</li>
-<li>AAUP, &quot;On Trigger Warnings&quot; (2014) and *1940 Statement of Principles on Academic Freedom and Tenure* with 1970 Interpretive Comments — govern the content-vs-framing academic-freedom standard.</li>
-<li>Peter Elbow, &quot;Ranking, Evaluating, and Liking: Sorting Out Three Forms of Judgment,&quot; *College English*, 55(2), 1993 — source for portfolio/process grading over single-draft ranking.</li>
+<li>Modern Language Association, <em>Report of the MLA Task Force on Evaluating Scholarship for Tenure and Promotion</em> (2007) — source for the monograph-vs-article-cluster tenure standard.</li>
+<li>William Germano, <em>Getting It Published: A Guide for Scholars and Anyone Else Serious About Serious Books</em>, 3rd ed. (University of Chicago Press, 2016) — source for the press submission pipeline (proposal, reader reports, board approval, production).</li>
+<li>Council of Writing Program Administrators, <em>WPA Outcomes Statement for First-Year Composition</em> (version 3.0, 2014) — the shared-rubric instrument for multi-section composition programs.</li>
+<li>Conference on College Composition and Communication, <em>CCCC Statement on Artificial Intelligence and Writing</em> (2023) — source for the recommendation against using AI-detector scores as standalone integrity evidence.</li>
+<li>Weixin Liang, Mert Yuksekgonul, Yining Mao, Eric Wu, James Zou, &quot;GPT detectors are biased against non-native English writers,&quot; <em>Patterns</em> (Cell Press), 4(7), 2023 — source for the AI-detector false-positive figures against non-native English writing.</li>
+<li>AAUP, &quot;On Trigger Warnings&quot; (2014) and <em>1940 Statement of Principles on Academic Freedom and Tenure</em> with 1970 Interpretive Comments — govern the content-vs-framing academic-freedom standard.</li>
+<li>Peter Elbow, &quot;Ranking, Evaluating, and Liking: Sorting Out Three Forms of Judgment,&quot; <em>College English</em>, 55(2), 1993 — source for portfolio/process grading over single-draft ranking.</li>
 <li>Turnitin, &quot;Understanding the Similarity Report&quot; (vendor guidance) — source for reading similarity scores at the source-breakdown level rather than the headline percentage.</li>
 <li>No direct practitioner sign-off yet on the role definition as a whole — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

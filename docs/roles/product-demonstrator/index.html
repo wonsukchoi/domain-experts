@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Product Demonstrator — Domain Experts</title>
 <meta name="description" content="Product Demonstrator AI agent skill: marketing expertise for planning an in-store sampling event.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Product Demonstrator — Domain Experts">
 <meta property="og:description" content="Product Demonstrator AI agent skill: marketing expertise for planning an in-store sampling event.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Product Demonstrator", "description": "Use when a task needs the judgment of a product demonstrator or promoter \u2014 planning an in-store sampling event, writing or troubleshooting a demo pitch, reading shift results to decide whether a program should expand, handling a food-safety or compliance issue at a sampling table, or evaluating a brand-ambassador activation's real impact.", "url": "https://domainexperts.dev/roles/product-demonstrator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Product Demonstrator", "item": "https://domainexperts.dev/roles/product-demonstrator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -94,9 +97,9 @@
 <p><strong>Junior rep&#x27;s recap (as filed):</strong> &quot;Huge success — 288 samples served, store nearly sold out (34 of 40 bottles). Recommend expanding to all 40 stores in the chain next weekend.&quot;</p>
 <p><strong>Field lead&#x27;s re-read before it goes to the client.</strong></p>
 <ul>
-<li>*Sold out isn&#x27;t a demand signal here — it&#x27;s a stocking ceiling.* The store ordered only 40 bottles on a routine new-item allocation; 34/40 sold proves the shelf ran out, not that demand stopped. The true ceiling was never tested.</li>
-<li>*Sample-to-sale ratio, not sample count, is the comparison.* Incremental units = 34 sold − 6 baseline = 28. Ratio = 288 samples ÷ 28 sales ≈ 1:10.3 — inside the normal 1:6–15 range for a premium beverage, i.e. an ordinary result, not the standout the recap implies.</li>
-<li>*Cost math at scale:* rolling to 40 stores at $228/store = $9,120 committed on the strength of a single data point that was itself supply-constrained.</li>
+<li><em>Sold out isn&#x27;t a demand signal here — it&#x27;s a stocking ceiling.</em> The store ordered only 40 bottles on a routine new-item allocation; 34/40 sold proves the shelf ran out, not that demand stopped. The true ceiling was never tested.</li>
+<li><em>Sample-to-sale ratio, not sample count, is the comparison.</em> Incremental units = 34 sold − 6 baseline = 28. Ratio = 288 samples ÷ 28 sales ≈ 1:10.3 — inside the normal 1:6–15 range for a premium beverage, i.e. an ordinary result, not the standout the recap implies.</li>
+<li><em>Cost math at scale:</em> rolling to 40 stores at $228/store = $9,120 committed on the strength of a single data point that was itself supply-constrained.</li>
 </ul>
 <p><strong>Recommendation memo (as delivered):</strong></p>
 <p>&gt; <strong>Recommendation: do not roll to all 40 stores yet.</strong> Run a 5-store stratified pilot instead — mix of high- and low-traffic locations — with opening stock raised to at least 80 bottles/store so a sellout, if it happens, means something. The shift log also shows a competitor cold-brew table ran two aisles over from 1pm–2pm, right where this store&#x27;s pace visibly slowed — worth controlling for in the next pilot before crediting or blaming the table&#x27;s own performance.</p>
@@ -111,7 +114,7 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Paco Underhill, *Why We Buy: The Science of Shopping* (Simon &amp; Schuster, rev. 2009) — dwell-time and engagement-window research, the &quot;predatory pursuit&quot; pattern of chasing shoppers past their natural stopping point.</li>
+<li>Paco Underhill, <em>Why We Buy: The Science of Shopping</em> (Simon &amp; Schuster, rev. 2009) — dwell-time and engagement-window research, the &quot;predatory pursuit&quot; pattern of chasing shoppers past their natural stopping point.</li>
 <li>FDA Food Code — the temperature &quot;danger zone&quot; (41°F–135°F) and the cumulative 2-hour/4-hour discard rule governing any food-sampling table; ServSafe (National Restaurant Association) as the standard food-handler certification retailers commonly require.</li>
 <li>FTC Endorsement Guides, 16 CFR Part 255 — material-connection disclosure rules relevant when brand-ambassador work extends into social posting about the product.</li>
 <li>The staffing structure of the industry itself: Advantage Solutions/CDS (Club Demonstration Services, the exclusive in-club demo contractor at Costco), Mosaic North America, and Acosta — named because most demonstrators are agency-employed on a retailer&#x27;s floor, not employed by the retailer or the brand, which shapes who they report results to and who can pull them from an account.</li>

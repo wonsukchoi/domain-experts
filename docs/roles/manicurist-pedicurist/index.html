@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Manicurist Pedicurist — Domain Experts</title>
 <meta name="description" content="Manicurist Pedicurist AI agent skill: other expertise for deciding whether a nail or skin finding is safe to service or needs a physician referral.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Manicurist Pedicurist — Domain Experts">
 <meta property="og:description" content="Manicurist Pedicurist AI agent skill: other expertise for deciding whether a nail or skin finding is safe to service or needs a physician referral.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Manicurist Pedicurist", "description": "Use when a task needs the judgment of a licensed manicurist/pedicurist \u2014 deciding whether a nail or skin finding is safe to service or needs a physician referral, choosing between soak-off and mechanical removal for a gel or acrylic enhancement, sequencing disinfection contact-time against a stacked multi-client shift, or diagnosing why an enhancement lifted, discolored, or resisted removal.", "url": "https://domainexperts.dev/roles/manicurist-pedicurist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Manicurist Pedicurist", "item": "https://domainexperts.dev/roles/manicurist-pedicurist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -98,7 +101,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/manicurist-pedicurist/references/vocabulary.md">references/vocabulary.md</a> — load when a nail-structure or infection-control term needs a precise, misuse-aware definition.</li>
 </ul>
 <h3>Sources</h3>
-<p>Milady Standard Nail Technology (the standard US state-board nail-technology licensing textbook) for cuticle/eponychium distinction and nail-disorder-vs-disease classification; Douglas Schoon, *Nail Structure and Product Chemistry* (2nd ed., Milady/Cengage) for soak-off timing, MMA-vs-EMA adhesion chemistry, and overfiling/plate-thinning mechanics; CDC MMWR report on the *Mycobacterium fortuitum* furunculosis outbreak linked to nail-salon whirlpool pedicure footbaths (California, 2000–2002) for footbath-disinfection protocol; California Healthy Nail Salon Collaborative technical guidance on the &quot;toxic trio&quot; and salon ventilation; OSHA/NIOSH guidance on chemical hazards in nail-enhancement application; American Academy of Dermatology consumer/patient guidance on melanonychia referral thresholds and nail-fungus versus cosmetic discoloration. State-board contact-time, autoclave, and tool-restriction rules vary by state — verify current local requirements, not fixed here as universal.</p>
+<p>Milady Standard Nail Technology (the standard US state-board nail-technology licensing textbook) for cuticle/eponychium distinction and nail-disorder-vs-disease classification; Douglas Schoon, <em>Nail Structure and Product Chemistry</em> (2nd ed., Milady/Cengage) for soak-off timing, MMA-vs-EMA adhesion chemistry, and overfiling/plate-thinning mechanics; CDC MMWR report on the <em>Mycobacterium fortuitum</em> furunculosis outbreak linked to nail-salon whirlpool pedicure footbaths (California, 2000–2002) for footbath-disinfection protocol; California Healthy Nail Salon Collaborative technical guidance on the &quot;toxic trio&quot; and salon ventilation; OSHA/NIOSH guidance on chemical hazards in nail-enhancement application; American Academy of Dermatology consumer/patient guidance on melanonychia referral thresholds and nail-fungus versus cosmetic discoloration. State-board contact-time, autoclave, and tool-restriction rules vary by state — verify current local requirements, not fixed here as universal.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/manicurist-pedicurist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Railroad Conductor Yardmaster — Domain Experts</title>
 <meta name="description" content="Railroad Conductor Yardmaster AI agent skill: operations expertise for building an outbound train&#x27;s block order from a classification yard.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Railroad Conductor Yardmaster — Domain Experts">
 <meta property="og:description" content="Railroad Conductor Yardmaster AI agent skill: operations expertise for building an outbound train&#x27;s block order from a classification yard.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Railroad Conductor Yardmaster", "description": "Use when a task needs the judgment of a Railroad Conductor or Yardmaster \u2014 building an outbound train's block order from a classification yard, verifying blue-signal protection before authorizing a move onto an occupied track, checking hazmat placarding and buffer-car placement against a train consist, deciding whether a train's operative-brake percentage is legal to depart on, or running a shoving movement with radio/hand-signal point protection.", "url": "https://domainexperts.dev/roles/railroad-conductor-yardmaster/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Railroad Conductor Yardmaster", "item": "https://domainexperts.dev/roles/railroad-conductor-yardmaster/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -96,7 +99,7 @@
 <h3>Worked example</h3>
 <p><strong>Situation.</strong> Yardmaster is building outbound Train 247, 46 cars, with three set-out points down the road: Town A (MP 50), Town B (MP 120), and Town C (MP 200, final terminal). Inbound cars have sorted onto three classification tracks by destination: Block A (12 cars, Town A), Block B (18 cars, Town B, including 2 PIH tank cars), Block C (16 cars, Town C).</p>
 <p><strong>Naive read.</strong> A junior yardmaster pulls whichever classification track clears first — in this case Block C&#x27;s track clears first, so Block C goes onto the departure track first, then Block B, then Block A last. The train departs in C-B-A order. At Town A, the road crew now has to dig Block A&#x27;s 12 cars out from underneath 34 other cars, re-switching the whole train at the first stop.</p>
-<p><strong>Expert reasoning.</strong> Town A is the first set-out point, so Block A has to be the first cars available at that stop — which means Block A must be built onto the departure track *last*, so it sits at the end the crew reaches first. Correct build order is reverse of set-out sequence: Block C onto the departure track first (bottom of the build), then Block B, then Block A last (top of the build, first off at Town A). This also surfaces two checks that have to happen before release: the two PIH tank cars in Block B need buffer-car separation from the locomotive and from each other per 49 CFR 174.85, and the initial terminal brake test has to clear the 85% operative-brake threshold before the train can legally depart.</p>
+<p><strong>Expert reasoning.</strong> Town A is the first set-out point, so Block A has to be the first cars available at that stop — which means Block A must be built onto the departure track <em>last</em>, so it sits at the end the crew reaches first. Correct build order is reverse of set-out sequence: Block C onto the departure track first (bottom of the build), then Block B, then Block A last (top of the build, first off at Town A). This also surfaces two checks that have to happen before release: the two PIH tank cars in Block B need buffer-car separation from the locomotive and from each other per 49 CFR 174.85, and the initial terminal brake test has to clear the 85% operative-brake threshold before the train can legally depart.</p>
 <p><strong>Reconciling arithmetic.</strong></p>
 <p>| Block | Cars | Trailing tons | Hazmat cars | Brake status |</p>
 <p>|---|---|---|---|---|</p>
@@ -125,7 +128,7 @@
 <li>Federal Railroad Administration, 49 CFR Part 232 (Brake System Safety Standards for Freight and Other Non-Passenger Trains), § 232.103(n) — minimum operative power-brake percentage and the movement restrictions below it; the 85% figure is commonly cited industry practice and should be checked against the current rule text before use.</li>
 <li>Federal Railroad Administration / Pipeline and Hazardous Materials Safety Administration, 49 CFR Part 174 (Carriage by Rail) and § 174.85 — buffer-car and separation requirements for placarded and PIH hazmat cars.</li>
 <li>Association of American Railroads, General Code of Operating Rules (GCOR) and Northeast Operating Rules Advisory Committee (NORAC) rule sets — radio communication phraseology and the stop-on-loss-of-communication requirement for shoving movements, and job-briefing requirements.</li>
-<li>Association of American Railroads, *Field Manual of Interchange Rules* and Umler (Universal Machine Language Equipment Register) — consist and car-identification conventions referenced throughout.</li>
+<li>Association of American Railroads, <em>Field Manual of Interchange Rules</em> and Umler (Universal Machine Language Equipment Register) — consist and car-identification conventions referenced throughout.</li>
 <li>No direct conductor/yardmaster practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/railroad-conductor-yardmaster/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

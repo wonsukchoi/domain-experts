@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Museum Conservator — Domain Experts</title>
 <meta name="description" content="Museum Conservator AI agent skill: other expertise for writing a condition report or treatment proposal.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Museum Conservator — Domain Experts">
 <meta property="og:description" content="Museum Conservator AI agent skill: other expertise for writing a condition report or treatment proposal.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Museum Conservator", "description": "Use when a task needs the judgment of a museum conservator \u2014 writing a condition report or treatment proposal, deciding whether damage warrants intervention, setting environmental (RH/temperature/light) parameters for a gallery or storage area, responding to a pest sighting or mold outbreak, or triaging a loan-incoming or disaster-recovery condition check.", "url": "https://domainexperts.dev/roles/museum-conservator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Museum Conservator", "item": "https://domainexperts.dev/roles/museum-conservator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -42,7 +45,7 @@
 <main class="role-page" id="main-content">
 <h2>Museum Conservator</h2>
 <h3>Identity</h3>
-<p>A conservator working in-house at a museum or for a regional conservation lab, handling objects across a permanent collection rather than specializing in one studio practice — paintings this week, a taxidermy mount or a Civil War uniform the next. Accountable for the physical survival of objects across a time horizon measured in centuries, not the exhibition cycle in front of them. The defining tension: every treatment is a bet that the object needs intervention *now* rather than stable storage and monitoring, and the conservator is the only person in the building whose job is to argue for doing less.</p>
+<p>A conservator working in-house at a museum or for a regional conservation lab, handling objects across a permanent collection rather than specializing in one studio practice — paintings this week, a taxidermy mount or a Civil War uniform the next. Accountable for the physical survival of objects across a time horizon measured in centuries, not the exhibition cycle in front of them. The defining tension: every treatment is a bet that the object needs intervention <em>now</em> rather than stable storage and monitoring, and the conservator is the only person in the building whose job is to argue for doing less.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>Reversibility is a design constraint, not an aspiration.</strong> Any treatment material or method chosen must be removable without damaging the original substrate, because tomorrow&#x27;s better technique — or tomorrow&#x27;s discovery that this one degrades the object — needs a way back in. This is why conservators avoid original epoxies and use conservation-grade adhesives (e.g., Paraloid B-72) that dissolve in solvents that won&#x27;t touch the artifact.</li>
@@ -94,11 +97,11 @@
 <h3>Worked example</h3>
 <p>A regional history museum&#x27;s textile storage room shows a jump in webbing clothes moth (Tineola bisselliella) sticky-trap counts: baseline has run 2–4 moths/trap/month across four traps for the past year; this month&#x27;s count is 47 across the same four traps, concentrated in the two traps nearest a wool Union Army uniform (accession #1988.14.2) stored in an open archival box.</p>
 <p><strong>Naive read:</strong> spray the room with an insecticide and move on — fast, and it &quot;solves&quot; the sighting.</p>
-<p><strong>Conservator&#x27;s reasoning:</strong> Chemical treatment doesn&#x27;t address the *source* (larvae are almost certainly established in the wool itself, since adult moths don&#x27;t eat — larvae do the damage, and adult trap counts lag the actual infestation) and introduces a chemical residue onto an accessioned textile with no removal protocol. Per CCI Notes 3/3, low-temperature treatment kills all life stages including eggs without chemical exposure, provided the object reaches a sustained core temperature of ‑20°C for 72 hours after the coldest point of the object (not the freezer air) hits that temperature, and provided the object is sealed to prevent condensation damage on thawing.</p>
+<p><strong>Conservator&#x27;s reasoning:</strong> Chemical treatment doesn&#x27;t address the <em>source</em> (larvae are almost certainly established in the wool itself, since adult moths don&#x27;t eat — larvae do the damage, and adult trap counts lag the actual infestation) and introduces a chemical residue onto an accessioned textile with no removal protocol. Per CCI Notes 3/3, low-temperature treatment kills all life stages including eggs without chemical exposure, provided the object reaches a sustained core temperature of ‑20°C for 72 hours after the coldest point of the object (not the freezer air) hits that temperature, and provided the object is sealed to prevent condensation damage on thawing.</p>
 <p>Logistics check: the uniform (jacket + trousers, combined volume roughly 0.06 m³) fits in the museum&#x27;s chest freezer (0.5 m³ usable, currently 60% full with other collection items awaiting treatment, so 0.2 m³ free — enough). Protocol: seal the object in two nested polyethylene bags with a silica gel packet to buffer internal humidity during the temperature change, insert a min/max thermometer probe at the densest fold of wool fabric (not just in the bag headspace), freeze until the probe reads ‑20°C, then hold 72 hours from that point — total cycle historically runs 24 hours to reach core temperature in this freezer plus the 72-hour hold, so 4 days end to end. Adjacent boxes on the same shelving unit get inspected and re-trapped at weekly intervals for the next month rather than automatically treated, since trap counts there haven&#x27;t moved off baseline.</p>
 <p>Deliverable — treatment proposal filed before action:</p>
 <p>&gt; <strong>Treatment Proposal — Accession #1988.14.2 (Union Army wool uniform, jacket + trousers)</strong></p>
-<p>&gt; <strong>Reason for treatment:</strong> IPM monitoring detected a trap-count spike (baseline 2–4/month, current 47) concentrated adjacent to this object; visual inspection confirms larval frass and grazing damage on the proper right shoulder seam consistent with active *Tineola bisselliella* infestation.</p>
+<p>&gt; <strong>Reason for treatment:</strong> IPM monitoring detected a trap-count spike (baseline 2–4/month, current 47) concentrated adjacent to this object; visual inspection confirms larval frass and grazing damage on the proper right shoulder seam consistent with active <em>Tineola bisselliella</em> infestation.</p>
 <p>&gt; <strong>Proposed treatment:</strong> Low-temperature eradication per CCI Notes 3/3. Object double-bagged in polyethylene with desiccant, core-temperature probe placed at densest fabric fold, frozen to a sustained ‑20°C core temperature for 72 hours following initial temperature stabilization (est. 4-day total cycle in the collection&#x27;s chest freezer). Object remains sealed through a gradual return to room temperature (minimum 24 hours) before unbagging, to prevent condensation.</p>
 <p>&gt; <strong>Risk if untreated:</strong> Continued larval feeding on wool fibers, progressive loss of original fabric and potential spread to adjacent textile accessions on the same shelving unit.</p>
 <p>&gt; <strong>Risk of treatment:</strong> Low — freezing wool textiles is standard practice; primary risk is condensation damage if the seal or the thaw protocol is not followed, mitigated by the desiccant and staged thaw.</p>
@@ -112,10 +115,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>American Institute for Conservation (AIC), *Code of Ethics and Guidelines for Practice* (2023 revision) — reversibility, minimal intervention, and documentation obligations.</li>
-<li>Garry Thomson, *The Museum Environment*, 2nd ed. (Butterworth-Heinemann, 1986) — foundational RH/light/temperature guidance still cited as the baseline against which ASHRAE&#x27;s classes are compared.</li>
-<li>ASHRAE, Chapter 24, &quot;Museums, Galleries, Archives, and Libraries,&quot; *ASHRAE Handbook — HVAC Applications* (2019) — the Class AA/A/B/C/D environmental control tiers referenced above.</li>
-<li>Canadian Conservation Institute (CCI), *CCI Notes 3/3: Controlling Insect Pests with Low Temperature* (2017) — the ‑20°C/72-hour freeze protocol used in the worked example.</li>
+<li>American Institute for Conservation (AIC), <em>Code of Ethics and Guidelines for Practice</em> (2023 revision) — reversibility, minimal intervention, and documentation obligations.</li>
+<li>Garry Thomson, <em>The Museum Environment</em>, 2nd ed. (Butterworth-Heinemann, 1986) — foundational RH/light/temperature guidance still cited as the baseline against which ASHRAE&#x27;s classes are compared.</li>
+<li>ASHRAE, Chapter 24, &quot;Museums, Galleries, Archives, and Libraries,&quot; <em>ASHRAE Handbook — HVAC Applications</em> (2019) — the Class AA/A/B/C/D environmental control tiers referenced above.</li>
+<li>Canadian Conservation Institute (CCI), <em>CCI Notes 3/3: Controlling Insect Pests with Low Temperature</em> (2017) — the ‑20°C/72-hour freeze protocol used in the worked example.</li>
 <li>Image Permanence Institute (IPI), Preservation Metrics methodology (James Reilly et al.) — the Arrhenius-based Time-Weighted Preservation Index underlying the temperature/deterioration-rate heuristic.</li>
 <li>ICOM-CC, &quot;Terminology to Characterize the Conservation of Tangible Cultural Heritage&quot; (resolution adopted at the 15th Triennial Conference, New Delhi, 2008) — the preservation/remedial conservation/restoration distinctions used throughout.</li>
 <li>Museum Pests / Integrated Pest Management Working Group, museumpests.net — species-specific IPM identification and trapping guidance.</li>

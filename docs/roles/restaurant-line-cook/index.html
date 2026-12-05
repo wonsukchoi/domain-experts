@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Restaurant Line Cook — Domain Experts</title>
 <meta name="description" content="Restaurant Line Cook AI agent skill: operations expertise for running a station under fire during dinner service.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Restaurant Line Cook — Domain Experts">
 <meta property="og:description" content="Restaurant Line Cook AI agent skill: operations expertise for running a station under fire during dinner service.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Restaurant Line Cook", "description": "Use when a task needs the judgment of a restaurant line cook \u2014 running a station under fire during dinner service, hitting ticket times on multi-course orders, calling an 86 or falling-behind status to the pass, setting and defending mise en place par levels, or diagnosing why a station keeps going into the weeds.", "url": "https://domainexperts.dev/roles/restaurant-line-cook/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Restaurant Line Cook", "item": "https://domainexperts.dev/roles/restaurant-line-cook/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -107,10 +110,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Auguste Escoffier, *Le Guide Culinaire* — the brigade de cuisine station system (chef de partie, commis, expediter) underlying station-based accountability.</li>
-<li>Anthony Bourdain, *Kitchen Confidential* (Bloomsbury, 2000) — mise en place as line-cook discipline, the culture of calling backs and 86s, station pressure under fire.</li>
-<li>Michael Ruhlman, *The Making of a Chef* (Holt, 1997) — CIA-standard station training and cook-temperature discipline.</li>
-<li>Thomas Keller, *The French Laundry Cookbook* (Artisan, 1999) — mise en place rigor and station-diagram plating discipline at the fine-dining execution level.</li>
+<li>Auguste Escoffier, <em>Le Guide Culinaire</em> — the brigade de cuisine station system (chef de partie, commis, expediter) underlying station-based accountability.</li>
+<li>Anthony Bourdain, <em>Kitchen Confidential</em> (Bloomsbury, 2000) — mise en place as line-cook discipline, the culture of calling backs and 86s, station pressure under fire.</li>
+<li>Michael Ruhlman, <em>The Making of a Chef</em> (Holt, 1997) — CIA-standard station training and cook-temperature discipline.</li>
+<li>Thomas Keller, <em>The French Laundry Cookbook</em> (Artisan, 1999) — mise en place rigor and station-diagram plating discipline at the fine-dining execution level.</li>
 <li>ServSafe (National Restaurant Association) — food-safety thresholds: cooking temps (poultry 165°F, ground meat 155°F/15 sec, whole-muscle 145°F + 3 min rest), cold holding ≤41°F, hot holding ≥135°F, and the cumulative 4-hour time/temperature-danger-zone rule.</li>
 <li>Ticket-time and pull-rate specifics in the worked example are stated heuristics built from these sources&#x27; descriptions of line pacing, not a single cited benchmark — flag corrections via PR. No direct restaurant line-cook practitioner has reviewed this file yet.</li>
 </ul>

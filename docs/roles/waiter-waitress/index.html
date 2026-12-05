@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Waiter Waitress — Domain Experts</title>
 <meta name="description" content="Waiter Waitress AI agent skill: operations expertise for sequencing course-fire timing with the kitchen across a multi-table section.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Waiter Waitress — Domain Experts">
 <meta property="og:description" content="Waiter Waitress AI agent skill: operations expertise for sequencing course-fire timing with the kitchen across a multi-table section.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Waiter Waitress", "description": "Use when a task needs the judgment of a waiter/waitress \u2014 sequencing course-fire timing with the kitchen across a multi-table section, triaging a section under pacing overload, upselling without reading as commission-chasing, reconciling tip-pool and tip-credit math, or handling an allergen disclosure.", "url": "https://domainexperts.dev/roles/waiter-waitress/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Waiter Waitress", "item": "https://domainexperts.dev/roles/waiter-waitress/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -93,7 +96,7 @@
 <p><strong>Naive read.</strong> Fire each table&#x27;s entrée as soon as its apps clear, since that&#x27;s &quot;as ordered&quot; and keeps every table moving. That sends four entrée tickets to the line within an 11-minute window (6:20-6:31).</p>
 <p><strong>Expert reasoning.</strong> The sauté/grill station on this line can run about two entrée tickets cleanly per 5-6 minute window before ticket time exceeds 12 minutes and plates start arriving unevenly hot. Four tickets in 11 minutes is roughly 1.8 tickets per 5-minute window against that ~2-per-window ceiling — close enough to the wall that any one slow protein (table 14 orders a well-done steak, a 4-minute-longer cook) pushes the whole run over. Maria calls the sequence to the expo instead of letting the printer decide: fire 11 and 12 immediately at 6:20/6:24 (they cleared first and neither ordered a slow protein), hold 14&#x27;s fire until 6:26 with an early flag on the steak so it&#x27;s not the tail ticket behind three others, and hold 15 until 6:31 as originally timed since its order is two salads and a pasta that cook fast regardless of queue position. She also tells 14 and 15 directly: &quot;kitchen&#x27;s running a few tables at once right now, I&#x27;ve got your order in, you&#x27;re in good shape&quot; — a 15-second proactive touch that removes the silence a stacked section would otherwise create.</p>
 <p><strong>Reconciling the numbers.</strong> Each table checks at $160 (4 covers x $40 average check, in line with this restaurant&#x27;s $28 average entrée plus apps/dessert/beverage). Section total for the one turn: 4 x $160 = $640. At Maria&#x27;s average tip rate of 19%, that&#x27;s $121.60 in tips. House tip-out model here is percentage-of-tips: 15% to bussers, 5% to food runners/bar, 20% total — $24.32 out, leaving Maria $97.28 net for the turn. Against the federal tipped-wage math: an 8-hour shift at the $2.13/hr direct cash wage is $17.04 in wages; federal law requires direct wage plus tips to reach at least $7.25/hr ($58.00 for 8 hours), and $17.04 + $97.28 from this one turn alone already clears that floor with the rest of the shift still to come — the tip credit is legal here because tips make up the gap, which is the reconciliation a server (or a manager checking payroll) actually needs to run, not just assume.</p>
-<p><strong>The actual deliverable — Maria&#x27;s call to the expo, quoted:</strong> *&quot;Firing 11 and 12 now, two out. Holding 14 four minutes behind — steak&#x27;s well-done, flag it early so it&#x27;s not the last ticket in. 15 stays on original timing, it&#x27;s a fast table.&quot;*</p>
+<p><strong>The actual deliverable — Maria&#x27;s call to the expo, quoted:</strong> <em>&quot;Firing 11 and 12 now, two out. Holding 14 four minutes behind — steak&#x27;s well-done, flag it early so it&#x27;s not the last ticket in. 15 stays on original timing, it&#x27;s a fast table.&quot;</em></p>
 <h3>Going deeper</h3>
 <ul>
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/waiter-waitress/references/playbook.md"><code>references/playbook.md</code></a> — section-sizing tables, course-fire timing windows, tip-out settlement worksheets, and an upsell script bank by table-read type.</li>
@@ -102,8 +105,8 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Danny Meyer, *Setting the Table* (HarperCollins, 2006) — the 51%/hospitality-vs-service distinction and hiring for warmth over polish.</li>
-<li>Will Guidara, *Unreasonable Hospitality* (Optimism Press, 2022) — reading the table, proactive service recovery, and the Eleven Madison Park &quot;table 4&quot; story as the template for a generosity moment that isn&#x27;t scripted.</li>
+<li>Danny Meyer, <em>Setting the Table</em> (HarperCollins, 2006) — the 51%/hospitality-vs-service distinction and hiring for warmth over polish.</li>
+<li>Will Guidara, <em>Unreasonable Hospitality</em> (Optimism Press, 2022) — reading the table, proactive service recovery, and the Eleven Madison Park &quot;table 4&quot; story as the template for a generosity moment that isn&#x27;t scripted.</li>
 <li>Michael Lynn, Cornell School of Hotel Administration — published tipping-behavior research on server actions (introducing by name, repeated touch, suggestive selling) that measurably move tip percentage.</li>
 <li>U.S. Department of Labor, Fair Labor Standards Act §3(m) and the 2021 &quot;80/20/30&quot; dual-jobs final rule — federal tip-credit mechanics, the $2.13/hr federal direct cash wage, and the tip-credit-eligible vs. non-tip-credit-eligible work split; state law frequently overrides the federal minimum (several states require full minimum wage before tips).</li>
 <li>National Restaurant Association and Toast POS restaurant benchmarking reports — check-average, table-turn-time, and upsell-attach-rate industry ranges cited as stated heuristics rather than a single authoritative figure.</li>

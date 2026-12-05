@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Slaughterer Meat Packer — Domain Experts</title>
 <meta name="description" content="Slaughterer Meat Packer AI agent skill: operations expertise for verifying stunning effectiveness per animal rather than trusting equipment operating normally.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Slaughterer Meat Packer — Domain Experts">
 <meta property="og:description" content="Slaughterer Meat Packer AI agent skill: operations expertise for verifying stunning effectiveness per animal rather than trusting equipment operating normally.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Slaughterer Meat Packer", "description": "Use when a task needs the judgment of a Slaughterer and Meat Packer \u2014 verifying stunning effectiveness per animal rather than trusting equipment operating normally, treating evisceration technique as the primary contamination control rather than relying on post-cut inspection, confirming actual carcass deep-tissue temperature within the required chilling window rather than chiller setpoint alone, or matching line speed to what inspection at each station can actually support.", "url": "https://domainexperts.dev/roles/slaughterer-meat-packer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Slaughterer Meat Packer", "item": "https://domainexperts.dev/roles/slaughterer-meat-packer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -84,7 +87,7 @@
 <h3>Worked example</h3>
 <p>A USDA-regulated beef slaughter operation&#x27;s HACCP plan requires carcasses to reach an internal deep-tissue temperature of <strong>41°F within 24 hours</strong> of slaughter, with a chiller setpoint of <strong>34°F</strong>.</p>
 <p><strong>Naive read:</strong> the quality technician verifies chiller air temperature reads 34°F (matching setpoint) at the 24-hour mark and considers the chilling requirement met, without directly probing carcass deep-tissue temperature.</p>
-<p><strong>Expert approach:</strong> chiller air temperature reaching setpoint doesn&#x27;t confirm carcass *internal* temperature has actually reached 41°F within 24 hours — a large carcass, or one loaded densely in a chiller position with reduced airflow, can have its surface cool quickly while deep muscle/bone-adjacent tissue lags significantly behind. Directly probing a sample of carcasses at the deep-tissue/bone-adjacent location (the slowest-cooling point) at the 24-hour mark finds one carcass — from a particularly large animal, densely loaded in a corner position with reduced airflow — reading <strong>46°F internal, 5°F above the 41°F requirement</strong>, despite chiller air correctly reading 34°F setpoint.</p>
+<p><strong>Expert approach:</strong> chiller air temperature reaching setpoint doesn&#x27;t confirm carcass <em>internal</em> temperature has actually reached 41°F within 24 hours — a large carcass, or one loaded densely in a chiller position with reduced airflow, can have its surface cool quickly while deep muscle/bone-adjacent tissue lags significantly behind. Directly probing a sample of carcasses at the deep-tissue/bone-adjacent location (the slowest-cooling point) at the 24-hour mark finds one carcass — from a particularly large animal, densely loaded in a corner position with reduced airflow — reading <strong>46°F internal, 5°F above the 41°F requirement</strong>, despite chiller air correctly reading 34°F setpoint.</p>
 <p>Reconciling: the naive approach would have released this carcass (and potentially others in similarly positioned chiller locations) for further processing believing chilling was complete, while its actual internal temperature remained in a range supporting continued bacterial growth beyond the HACCP plan&#x27;s 24-hour cold-chain assumption. The expert approach catches this specific carcass, extends its chilling time by an additional 4 hours, re-verifies at <strong>40°F</strong> (now within spec) before releasing it for further processing, and flags the specific chiller position&#x27;s loading/airflow issue to prevent recurrence.</p>
 <p><strong>Deliverable (food safety/quality log entry):</strong></p>
 <p>&gt; Carcass #C-8842, Chilling Verification. HACCP requirement: 41°F internal deep-tissue within 24 hrs (chiller setpoint 34°F). At 24-hr mark: chiller air temp confirmed 34°F (setpoint met), BUT deep-tissue probe (bone-adjacent, slowest-cooling location) measured 46°F — 5°F above requirement, despite correct air temp. Root cause: dense loading + reduced airflow at chiller position C-14. Corrective action: extended chilling 4 additional hrs, re-probed at 40°F — within spec. Carcass released. Chiller position C-14 flagged for loading/airflow review to prevent recurrence. Note: chiller air temperature alone does NOT confirm chilling requirement met — deep-tissue probe verification required per carcass/sampling plan, not inferred from setpoint.</p>

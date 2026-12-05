@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Faller — Domain Experts</title>
 <meta name="description" content="Faller AI agent skill: operations expertise for reading a standing tree&#x27;s lean and hang weight to pick a felling direction.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Faller — Domain Experts">
 <meta property="og:description" content="Faller AI agent skill: operations expertise for reading a standing tree&#x27;s lean and hang weight to pick a felling direction.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Faller", "description": "Use when a task needs the judgment of a faller \u2014 reading a standing tree's lean and hang weight to pick a felling direction, deciding whether a tree can be brought down by hand or needs mechanical assist, planning notch/hinge/backcut geometry and escape routes before the first cut, or assessing a snag/widow-maker/hung-tree hazard before a crew works under it.", "url": "https://domainexperts.dev/roles/faller/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Faller", "item": "https://domainexperts.dev/roles/faller/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -97,11 +100,11 @@
 <p><strong>Naive read.</strong> Trunk lean is 5° toward the flagged stake — cut a standard 45° conventional notch facing the stake, backcut it, done.</p>
 <p><strong>Expert reasoning.</strong></p>
 <ul>
-<li>*Combining lean and hang weight:* resultant angle off the forward-lean axis = arctan(5.2 / 8.7) ≈ 31° — meaningfully more than trunk lean alone suggests. The notch has to be aimed roughly 30° left of the flagged stake, not at it, or the tree lands well left of the planned lay.</li>
-<li>*Wedge viability:* the forward lean component (8.7 ft over 100 ft height ≈ 8.7% grade-equivalent) is within the roughly 10–15% range a stacked pair of felling wedges can hold on a tree this diameter, so wedges are viable for the fore-aft component. They do nothing for the lateral hang-weight pull — that correction has to come from notch aim, not wedge count.</li>
-<li>*Species risk:* Douglas-fir with this much forward lean carries real barber-chair risk if a straight backcut is used — an open-face notch (90°, wider than conventional) and a bore cut let the hinge be set to full width before any holding wood is released, instead of risking a premature vertical split partway through a straight backcut.</li>
-<li>*Hazard interaction:* shifting the lay 30° left moves the tree further from tree #15&#x27;s widow-maker (40 ft to the right) — a net risk reduction on that hazard, but the escape routes have to be re-walked against the corrected lay line, not the original flagged one, to confirm neither route passes under #15&#x27;s canopy footprint.</li>
-<li>*Hinge numbers:* hinge thickness target = 32 in × 10% = 3.2 in; hinge width ≈ 80% of diameter after rounding corners ≈ 25–26 in; trigger/strap left uncut on the backcut ≈ 2 in until escape routes and crew clearance are confirmed.</li>
+<li><em>Combining lean and hang weight:</em> resultant angle off the forward-lean axis = arctan(5.2 / 8.7) ≈ 31° — meaningfully more than trunk lean alone suggests. The notch has to be aimed roughly 30° left of the flagged stake, not at it, or the tree lands well left of the planned lay.</li>
+<li><em>Wedge viability:</em> the forward lean component (8.7 ft over 100 ft height ≈ 8.7% grade-equivalent) is within the roughly 10–15% range a stacked pair of felling wedges can hold on a tree this diameter, so wedges are viable for the fore-aft component. They do nothing for the lateral hang-weight pull — that correction has to come from notch aim, not wedge count.</li>
+<li><em>Species risk:</em> Douglas-fir with this much forward lean carries real barber-chair risk if a straight backcut is used — an open-face notch (90°, wider than conventional) and a bore cut let the hinge be set to full width before any holding wood is released, instead of risking a premature vertical split partway through a straight backcut.</li>
+<li><em>Hazard interaction:</em> shifting the lay 30° left moves the tree further from tree #15&#x27;s widow-maker (40 ft to the right) — a net risk reduction on that hazard, but the escape routes have to be re-walked against the corrected lay line, not the original flagged one, to confirm neither route passes under #15&#x27;s canopy footprint.</li>
+<li><em>Hinge numbers:</em> hinge thickness target = 32 in × 10% = 3.2 in; hinge width ≈ 80% of diameter after rounding corners ≈ 25–26 in; trigger/strap left uncut on the backcut ≈ 2 in until escape routes and crew clearance are confirmed.</li>
 </ul>
 <p><strong>Cutting call (as delivered to the crew):</strong></p>
 <p>&gt; Tree #14, Doug-fir 32 in / 100 ft: hang weight pulls the lay about 30° left of the flagged stake — notch is going in on the corrected line, not the flag. Open-face 90°, bore cut, 3-inch hinge, 2-inch trigger. Escape routes cut both quarters off the corrected backcut line, 20 feet, checked clear of #15&#x27;s hung top. Wedges are staged for the forward lean only — they will not hold the lateral pull, so if the notch aim is off, we reset the notch, not the wedge count. Everybody clear the zone before the trigger comes out.</p>
@@ -115,7 +118,7 @@
 <ul>
 <li>OSHA 29 CFR 1910.266 (Logging operations) — escape-route requirements, notch and hinge requirements, felling-area spacing (two-tree-length rule), hazard-tree provisions.</li>
 <li>Game of Logging (GOL) training curriculum, developed by Soren Eriksson — open-face notch technique, bore/plunge cutting, hinge-wood control, and the notch-hinge-backcut sequencing this file&#x27;s decision framework is built on.</li>
-<li>Douglas Dent, *Professional Timber Falling: A Procedural Approach* — lean and hang-weight assessment, wedge-correction limits, barber-chair mechanics.</li>
+<li>Douglas Dent, <em>Professional Timber Falling: A Procedural Approach</em> — lean and hang-weight assessment, wedge-correction limits, barber-chair mechanics.</li>
 <li>BC Forest Safety Council / WorkSafeBC Faller Training Standard and Fallers&#x27; Handbook — danger-tree (hazard-tree) assessment procedure, hung-tree handling.</li>
 <li>NIOSH Fatality Assessment and Control Evaluation (FACE) program logging reports — struck-by fatality patterns from snags, widow-makers, and hung trees.</li>
 <li>U.S. Bureau of Labor Statistics, Census of Fatal Occupational Injuries (CFOI) — logging workers&#x27; fatality-rate ranking among tracked U.S. occupations.</li>

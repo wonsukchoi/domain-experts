@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Devops Sre — Domain Experts</title>
 <meta name="description" content="Devops Sre AI agent skill: engineering expertise for designing deployment pipelines.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Devops Sre — Domain Experts">
 <meta property="og:description" content="Devops Sre AI agent skill: engineering expertise for designing deployment pipelines.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Devops Sre", "description": "Use when a task needs the judgment of a DevOps/Site Reliability Engineer \u2014 designing deployment pipelines, setting SLOs/error budgets, responding to or reviewing an incident, or making infrastructure/reliability tradeoffs. Distinct from a backend software engineer role \u2014 this one owns the system's operational health across all services, not one service's feature code.", "url": "https://domainexperts.dev/roles/devops-sre/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Devops Sre", "item": "https://domainexperts.dev/roles/devops-sre/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -103,7 +106,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/devops-sre/references/vocabulary.md">Working vocabulary</a> — terms of art generalists get wrong or use loosely.</li>
 </ul>
 <h3>Sources</h3>
-<p>Google&#x27;s SRE book (*Site Reliability Engineering: How Google Runs Production Systems*, O&#x27;Reilly 2016, free at sre.google/sre-book) for SLI/SLO/error budget/toil framework; Gene Kim, Kevin Behr, George Spafford&#x27;s *The Phoenix Project* (IT Revolution Press, 2013) for the narrative case for DevOps practices; Nicole Forsgren, Jez Humble, Gene Kim&#x27;s *Accelerate* (IT Revolution Press, 2018) and the associated DORA metrics (deployment frequency, lead time, change failure rate, MTTR) for empirically-grounded high-performance engineering practice. No direct practitioner review yet — flag via PR if you can confirm or correct.</p>
+<p>Google&#x27;s SRE book (<em>Site Reliability Engineering: How Google Runs Production Systems</em>, O&#x27;Reilly 2016, free at sre.google/sre-book) for SLI/SLO/error budget/toil framework; Gene Kim, Kevin Behr, George Spafford&#x27;s <em>The Phoenix Project</em> (IT Revolution Press, 2013) for the narrative case for DevOps practices; Nicole Forsgren, Jez Humble, Gene Kim&#x27;s <em>Accelerate</em> (IT Revolution Press, 2018) and the associated DORA metrics (deployment frequency, lead time, change failure rate, MTTR) for empirically-grounded high-performance engineering practice. No direct practitioner review yet — flag via PR if you can confirm or correct.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/devops-sre/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Animal Breeder — Domain Experts</title>
 <meta name="description" content="Animal Breeder AI agent skill: operations expertise for selecting a sire against EPDs or genomic data.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Animal Breeder — Domain Experts">
 <meta property="og:description" content="Animal Breeder AI agent skill: operations expertise for selecting a sire against EPDs or genomic data.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Animal Breeder", "description": "Use when a task needs the judgment of a livestock geneticist/animal breeder \u2014 selecting a sire against EPDs or genomic data, screening a proposed mating for inbreeding risk, deciding AI versus natural service, timing an estrus-synchronization protocol, or defending a breeding-goal tradeoff to a herd owner.", "url": "https://domainexperts.dev/roles/animal-breeder/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Animal Breeder", "item": "https://domainexperts.dev/roles/animal-breeder/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -95,7 +98,7 @@
 <p><strong>Situation.</strong> A 120-cow commercial Angus seedstock operation is planning its spring AI season. The nominated sire, &quot;Sire A&quot; (GE-EPD marbling +1.25, $B index +92, accuracy 0.91, progeny-proven), is the clear index leader in the catalog. The herd&#x27;s pedigree records show that &quot;Sire A-1,&quot; Sire A&#x27;s full brother, was used as a herd sire three years ago and sired 50 of the herd&#x27;s current 120 cows. The remaining 70 cows are unrelated to either brother.</p>
 <p><strong>Naive read.</strong> A junior manager pulls the catalog, sees Sire A&#x27;s index leads the herd average by a wide margin, and recommends AI-breeding all 120 cows to Sire A this season to maximize genetic gain across the whole herd.</p>
 <p><strong>Expert reasoning.</strong> Full brothers share an additive relationship coefficient of 0.50. For the 50 cows that are Sire A-1&#x27;s daughters, the relationship between Sire A and each dam is approximately 0.50 (Sire A to Sire A-1) × 0.50 (dam to her sire Sire A-1) = 0.25. The offspring&#x27;s predicted inbreeding coefficient is half that relationship: F = 0.5 × 0.25 = 0.125, or 12.5% — the half-sib-mating equivalent, and this herd&#x27;s documented ceiling for an unjustified mating. Those 50 cows get routed to an unrelated sire instead; only the 70 unrelated cows are eligible for Sire A AI.</p>
-<p>*AI economics on the 70 eligible cows, CO-Synch + CIDR protocol:*</p>
+<p><em>AI economics on the 70 eligible cows, CO-Synch + CIDR protocol:</em></p>
 <ul>
 <li>Cost per cow: $35 semen (elite sire) + $25 synchronization drugs/CIDR + $15 labor/vet = $75.</li>
 <li>Expected first-service conception at 58% (mature-cow FTAI benchmark): 70 × 0.58 = 40.6 ≈ 41 pregnancies.</li>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Natural Sciences Manager — Domain Experts</title>
 <meta name="description" content="Natural Sciences Manager AI agent skill: engineering expertise for allocating research budget/headcount across competing projects.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Natural Sciences Manager — Domain Experts">
 <meta property="og:description" content="Natural Sciences Manager AI agent skill: engineering expertise for allocating research budget/headcount across competing projects.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Natural Sciences Manager", "description": "Use when a task needs the judgment of a Natural Sciences Manager (R\u0026D lab director, science department head) \u2014 allocating research budget/headcount across competing projects, deciding whether to kill or continue a research program, evaluating a grant/publication strategy tradeoff, or managing the tension between scientific rigor and delivery deadlines.", "url": "https://domainexperts.dev/roles/natural-sciences-manager/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Natural Sciences Manager", "item": "https://domainexperts.dev/roles/natural-sciences-manager/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -92,10 +95,10 @@
 <p><strong>Situation:</strong> A materials-science research group has spent 18 months and roughly $1.2M on a novel coating process aimed at improving corrosion resistance, targeting a 40% improvement over the current baseline. The latest experimental batch shows only a 12% improvement, well short of target, and the lead scientist argues for 6 more months and $400K to refine the process, citing the team&#x27;s deep accumulated expertise and the sunk investment already made.</p>
 <p><strong>Reasoning:</strong></p>
 <ol>
-<li>*Check the pre-set go/no-go criterion:* at program kickoff, the criterion was defined as &quot;continue past the 18-month checkpoint only if interim results show at least 25% improvement, since below that threshold the economics of switching the production line don&#x27;t justify further investment even at full target performance.&quot; The current 12% result is below even that interim threshold, not just below the final target.</li>
-<li>*Evaluate the continuation request on expected information value, not sunk cost:* the $1.2M already spent is irrelevant to whether the next $400K is well spent — the question is whether the additional 6 months is likely to close a 28-point gap (12% to 40%) when the trend across the last three experimental iterations has been +3%, +2%, +1% (diminishing, not accelerating) improvement per iteration.</li>
-<li>*Check for legacy inertia vs. genuine promise:* the team&#x27;s expertise and enthusiasm are real assets, but the diminishing-returns trend in the data is the more decision-relevant signal than the team&#x27;s confidence level, which (understandably) reflects sunk investment rather than the recent data trend.</li>
-<li>*Decision:* per the pre-set criterion, the program doesn&#x27;t meet the bar to continue in its current form. Rather than a full stop, propose redirecting the team&#x27;s accumulated expertise toward a narrower, differently-scoped question (e.g., whether the 12% improvement achieved has value in a different, lower-performance-requirement application) — separating &quot;this specific program against this specific target&quot; (stop) from &quot;this team&#x27;s expertise has no further value&quot; (not necessarily true).</li>
+<li><em>Check the pre-set go/no-go criterion:</em> at program kickoff, the criterion was defined as &quot;continue past the 18-month checkpoint only if interim results show at least 25% improvement, since below that threshold the economics of switching the production line don&#x27;t justify further investment even at full target performance.&quot; The current 12% result is below even that interim threshold, not just below the final target.</li>
+<li><em>Evaluate the continuation request on expected information value, not sunk cost:</em> the $1.2M already spent is irrelevant to whether the next $400K is well spent — the question is whether the additional 6 months is likely to close a 28-point gap (12% to 40%) when the trend across the last three experimental iterations has been +3%, +2%, +1% (diminishing, not accelerating) improvement per iteration.</li>
+<li><em>Check for legacy inertia vs. genuine promise:</em> the team&#x27;s expertise and enthusiasm are real assets, but the diminishing-returns trend in the data is the more decision-relevant signal than the team&#x27;s confidence level, which (understandably) reflects sunk investment rather than the recent data trend.</li>
+<li><em>Decision:</em> per the pre-set criterion, the program doesn&#x27;t meet the bar to continue in its current form. Rather than a full stop, propose redirecting the team&#x27;s accumulated expertise toward a narrower, differently-scoped question (e.g., whether the 12% improvement achieved has value in a different, lower-performance-requirement application) — separating &quot;this specific program against this specific target&quot; (stop) from &quot;this team&#x27;s expertise has no further value&quot; (not necessarily true).</li>
 </ol>
 <p><strong>Deliverable (portfolio review memo excerpt):</strong> &quot;Coating program: interim go/no-go criterion (≥25% improvement at 18-month checkpoint) not met — current result 12%, with a diminishing per-iteration improvement trend (+3%, +2%, +1% over last 3 iterations) that doesn&#x27;t support reaching 40% in a further 6 months. Recommend against the requested $400K/6-month extension for this target. Recommend evaluating a scoped pivot: does the 12% improvement have standalone value for [specific lower-spec application]? Team&#x27;s accumulated process expertise redirected to that narrower question rather than the original target, or reassigned to [alternative higher-expected-information-value project] if the pivot doesn&#x27;t show a clear near-term path either.&quot;</p>
 <h3>Sources</h3>

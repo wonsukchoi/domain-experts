@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Warehouse Order Filler — Domain Experts</title>
 <meta name="description" content="Warehouse Order Filler AI agent skill: operations expertise for reading a pick list against warehouse slotting logic.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Warehouse Order Filler — Domain Experts">
 <meta property="og:description" content="Warehouse Order Filler AI agent skill: operations expertise for reading a pick list against warehouse slotting logic.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Warehouse Order Filler", "description": "Use when a task needs the judgment of a Stocker or Order Filler \u2014 reading a pick list against warehouse slotting logic, sequencing a multi-line batch pick, applying FIFO/FEFO rotation on dated inventory, checking a lift against ergonomic lifting-index thresholds, or deciding whether a pace-vs-accuracy tradeoff should be flagged before it ships as a customer-facing error.", "url": "https://domainexperts.dev/roles/warehouse-order-filler/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Warehouse Order Filler", "item": "https://domainexperts.dev/roles/warehouse-order-filler/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -111,10 +114,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Waters, T.R., Putz-Anderson, V., Garg, A. — *Applications Manual for the Revised NIOSH Lifting Equation*, NIOSH Publication No. 94-110 (1994) — RWL formula, the six task multipliers, and the Lifting Index thresholds (LI &gt; 1.0 elevated risk, LI &gt; 3.0 high risk) used throughout.</li>
-<li>Edward Frazelle, *World-Class Warehousing and Material Handling* (McGraw-Hill) — velocity-based/ABC slotting, cube-per-order index, and the golden-zone placement principle.</li>
-<li>James A. Tompkins et al., *Facilities Planning* (Wiley) — warehouse layout and slotting fundamentals underlying pick-path sequencing.</li>
-<li>Warehousing Education and Research Council (WERC), annual *DC Measures* benchmarking report — pick-rate (lines/hour) and pick-accuracy benchmarks across paper, RF, voice, and pick-to-light methods.</li>
+<li>Waters, T.R., Putz-Anderson, V., Garg, A. — <em>Applications Manual for the Revised NIOSH Lifting Equation</em>, NIOSH Publication No. 94-110 (1994) — RWL formula, the six task multipliers, and the Lifting Index thresholds (LI &gt; 1.0 elevated risk, LI &gt; 3.0 high risk) used throughout.</li>
+<li>Edward Frazelle, <em>World-Class Warehousing and Material Handling</em> (McGraw-Hill) — velocity-based/ABC slotting, cube-per-order index, and the golden-zone placement principle.</li>
+<li>James A. Tompkins et al., <em>Facilities Planning</em> (Wiley) — warehouse layout and slotting fundamentals underlying pick-path sequencing.</li>
+<li>Warehousing Education and Research Council (WERC), annual <em>DC Measures</em> benchmarking report — pick-rate (lines/hour) and pick-accuracy benchmarks across paper, RF, voice, and pick-to-light methods.</li>
 <li>FDA Food Code (2022 edition) — date-marking and stock-rotation requirements for time/temperature-control-for-safety foods, basis for the FIFO/FEFO distinction; GS1 US lot and date-coding standards for how lot/date codes are structured in practice.</li>
 <li>The &quot;prevent-catch-ship&quot; cost-escalation heuristic (a version of the cost-of-quality &quot;1-10-100 rule&quot; popularized in quality-management literature, e.g., Labovitz &amp; Chang) — applied here as a stated heuristic for the pick-vs-ship error-cost comparison, not a facility-specific measured figure.</li>
 <li>Bureau of Labor Statistics, Survey of Occupational Injuries and Illnesses, warehousing (NAICS 493) sector data — basis for musculoskeletal-disorder/overexertion injuries being a leading injury category in high-volume manual order filling.</li>

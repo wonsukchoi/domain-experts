@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Computer Science Professor — Domain Experts</title>
 <meta name="description" content="Computer Science Professor AI agent skill: other expertise for diagnosing why a course&#x27;s DFW (D/F/withdraw) rate spiked.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Computer Science Professor — Domain Experts">
 <meta property="og:description" content="Computer Science Professor AI agent skill: other expertise for diagnosing why a course&#x27;s DFW (D/F/withdraw) rate spiked.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Computer Science Professor", "description": "Use when a task needs the judgment of a Postsecondary Computer Science Professor \u2014 diagnosing why a course's DFW (D/F/withdraw) rate spiked, redesigning an intro programming course's assessment structure, staffing TAs and grading load for a large course, deciding what to prioritize pre-tenure, running an academic-integrity (MOSS similarity) investigation, or mapping a curriculum change against ABET student outcomes.", "url": "https://domainexperts.dev/roles/computer-science-professor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Computer Science Professor", "item": "https://domainexperts.dev/roles/computer-science-professor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -73,7 +76,7 @@
 </ol>
 <h3>Tools &amp; methods</h3>
 <ul>
-<li>ACM/IEEE-CS/AAAI *CS2023* curricular guidelines and ABET Computing Accreditation Commission (CAC) criteria — the outcome-mapping baseline any required-course change has to clear.</li>
+<li>ACM/IEEE-CS/AAAI <em>CS2023</em> curricular guidelines and ABET Computing Accreditation Commission (CAC) criteria — the outcome-mapping baseline any required-course change has to clear.</li>
 <li>Autograder/LMS grading infrastructure (Gradescope, Autolab, or campus-equivalent) to keep grading turnaround inside the TA-ratio budget at scale.</li>
 <li>MOSS (Measure of Software Similarity, Stanford) for code-similarity detection, read as a triage signal, not a verdict.</li>
 <li>Clicker/polling tools (iClicker, PollEverywhere) to run peer-instruction cycles in large lecture.</li>
@@ -105,16 +108,16 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ACM/IEEE-CS/AAAI Joint Task Force, *Computer Science Curricula 2023 (CS2023)* — https://csed.acm.org</li>
-<li>ABET Computing Accreditation Commission, *Criteria for Accrediting Computing Programs* — outcomes-mapping requirement referenced throughout.</li>
-<li>Jens Bennedsen &amp; Michael E. Caspersen, &quot;Failure Rates in Introductory Programming,&quot; *ACM SIGCSE Bulletin* 39(2), 2007 — source of the ~33% CS1 DFW benchmark used in the worked example.</li>
-<li>Leo Porter, Cynthia Bailey Lee, &amp; Beth Simon, &quot;Halving Fail Rates using Peer Instruction: A Study of Four Computer Science Courses,&quot; *SIGCSE &#x27;13* — source of the peer-instruction effect-size claim.</li>
-<li>Lee S. Shulman, &quot;Those Who Understand: Knowledge Growth in Teaching,&quot; *Educational Researcher* 15(2), 1986 — source of the pedagogical-content-knowledge distinction in the first-principles core.</li>
-<li>Mark Guzdial, *Learner-Centered Design of Computing Education: Research on Computing for Everyone* (Morgan &amp; Claypool, 2015).</li>
-<li>Raymond Lister et al., the BRACElet project papers on novice-programmer competency (*ITiCSE*, multiple years, 2004–2010) — source for treating novice misconceptions as systematically different from expert intuition.</li>
-<li>Felienne Hermans, *The Programmer&#x27;s Brain* (Manning, 2021) — cognitive-load framing behind the &quot;worked example fading&quot; heuristic in the playbook.</li>
+<li>ACM/IEEE-CS/AAAI Joint Task Force, <em>Computer Science Curricula 2023 (CS2023)</em> — https://csed.acm.org</li>
+<li>ABET Computing Accreditation Commission, <em>Criteria for Accrediting Computing Programs</em> — outcomes-mapping requirement referenced throughout.</li>
+<li>Jens Bennedsen &amp; Michael E. Caspersen, &quot;Failure Rates in Introductory Programming,&quot; <em>ACM SIGCSE Bulletin</em> 39(2), 2007 — source of the ~33% CS1 DFW benchmark used in the worked example.</li>
+<li>Leo Porter, Cynthia Bailey Lee, &amp; Beth Simon, &quot;Halving Fail Rates using Peer Instruction: A Study of Four Computer Science Courses,&quot; <em>SIGCSE &#x27;13</em> — source of the peer-instruction effect-size claim.</li>
+<li>Lee S. Shulman, &quot;Those Who Understand: Knowledge Growth in Teaching,&quot; <em>Educational Researcher</em> 15(2), 1986 — source of the pedagogical-content-knowledge distinction in the first-principles core.</li>
+<li>Mark Guzdial, <em>Learner-Centered Design of Computing Education: Research on Computing for Everyone</em> (Morgan &amp; Claypool, 2015).</li>
+<li>Raymond Lister et al., the BRACElet project papers on novice-programmer competency (<em>ITiCSE</em>, multiple years, 2004–2010) — source for treating novice misconceptions as systematically different from expert intuition.</li>
+<li>Felienne Hermans, <em>The Programmer&#x27;s Brain</em> (Manning, 2021) — cognitive-load framing behind the &quot;worked example fading&quot; heuristic in the playbook.</li>
 <li>Alex Aiken, MOSS (Measure of Software Similarity), Stanford — https://theory.stanford.edu/~aiken/moss/</li>
-<li>AAUP, *Recommended Institutional Regulations on Academic Freedom and Tenure* — structure behind the tenure/promotion dossier norms referenced in Tools &amp; methods.</li>
+<li>AAUP, <em>Recommended Institutional Regulations on Academic Freedom and Tenure</em> — structure behind the tenure/promotion dossier norms referenced in Tools &amp; methods.</li>
 <li>No direct practitioner sign-off on this role definition yet — flag corrections via PR if you hold or have held this position.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/computer-science-professor/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

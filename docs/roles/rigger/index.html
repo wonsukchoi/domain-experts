@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Rigger — Domain Experts</title>
 <meta name="description" content="Rigger AI agent skill: operations expertise for writing an engineered lift plan for a critical or tandem-crane pick.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Rigger — Domain Experts">
 <meta property="og:description" content="Rigger AI agent skill: operations expertise for writing an engineered lift plan for a critical or tandem-crane pick.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Rigger", "description": "Use when a task needs the judgment of a rigger \u2014 writing an engineered lift plan for a critical or tandem-crane pick, calculating load share and center of gravity for an asymmetric multi-point lift, selecting and derating slings/shackles for hitch type and D/d ratio, setting an exclusion zone and tag-line plan for a suspended-load lift, or inspecting rigging gear against numeric rejection criteria before use.", "url": "https://domainexperts.dev/roles/rigger/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Rigger", "item": "https://domainexperts.dev/roles/rigger/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -123,10 +126,10 @@
 <li>ASME B30.26 (Rigging Hardware) — shackle, master link, and hardware rating and D/d guidance.</li>
 <li>ASME P30.1-2019 (Planning for Load Handling Activities) — critical-lift definition and engineered lift-plan content requirements.</li>
 <li>OSHA 29 CFR 1926 Subpart CC (Cranes and Derricks in Construction), specifically §1926.1425 (rigging below the hook) and §1926.251 (rigging equipment inspection/rejection criteria).</li>
-<li>Wire Rope Technical Board, *Wire Rope Sling Users Manual* — D/d ratio efficiency tables.</li>
+<li>Wire Rope Technical Board, <em>Wire Rope Sling Users Manual</em> — D/d ratio efficiency tables.</li>
 <li>The Crosby Group, Rigging Guide (&quot;Blue Book&quot;) — hitch-type and choke-angle derating tables, a standard field reference.</li>
 <li>NCCCO Rigger Level I/II certification standards — practical qualification basis for hitch selection and signaling.</li>
-<li>Jay O. Shapiro, *Cranes and Derricks* — engineering treatment of multi-crane load-share and lift-plan math.</li>
+<li>Jay O. Shapiro, <em>Cranes and Derricks</em> — engineering treatment of multi-crane load-share and lift-plan math.</li>
 <li>No direct rigger practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/rigger/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

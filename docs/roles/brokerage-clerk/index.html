@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Brokerage Clerk — Domain Experts</title>
 <meta name="description" content="Brokerage Clerk AI agent skill: finance expertise for resolving a trade-break/reconciliation exception before settlement.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Brokerage Clerk — Domain Experts">
 <meta property="og:description" content="Brokerage Clerk AI agent skill: finance expertise for resolving a trade-break/reconciliation exception before settlement.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Brokerage Clerk", "description": "Use when a task needs the judgment of a brokerage clerk \u2014 resolving a trade-break/reconciliation exception before settlement, recomputing a weighted-average execution price across partial fills, processing a corporate action's effect on share count and cost basis, or responding to a DK (don't-know) notice from a contra broker.", "url": "https://domainexperts.dev/roles/brokerage-clerk/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Brokerage Clerk", "item": "https://domainexperts.dev/roles/brokerage-clerk/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -91,7 +94,7 @@
 <p>| 1 | 5,000 | $17.75 | $88,750.00 |</p>
 <p>| 2 | 3,000 | $18.00 | $54,000.00 |</p>
 <p>| <strong>Total</strong> | <strong>8,000</strong> | — | <strong>$142,750.00</strong> |</p>
-<p>Weighted-average price = $142,750.00 ÷ 8,000 = $17.84375. The blotter&#x27;s $17.875 is the *simple* average of the two print prices — (17.75 + 18.00) ÷ 2 — not the share-weighted average. Because the larger fill (5,000 shares) executed at the lower price, a simple average overstates the true cost by exactly $250.00 (8,000 × ($17.875 − $17.84375)).</p>
+<p>Weighted-average price = $142,750.00 ÷ 8,000 = $17.84375. The blotter&#x27;s $17.875 is the <em>simple</em> average of the two print prices — (17.75 + 18.00) ÷ 2 — not the share-weighted average. Because the larger fill (5,000 shares) executed at the lower price, a simple average overstates the true cost by exactly $250.00 (8,000 × ($17.875 − $17.84375)).</p>
 <p>The contra confirmation at $142,750.00 was correct. The break isn&#x27;t a pricing dispute — it&#x27;s a booking-formula error on our side.</p>
 <p><strong>Resolution memo (quoted):</strong></p>
 <p>&gt; Trade-break resolution — MNO Inc., trade date 06/12, 8,000 sh buy.</p>

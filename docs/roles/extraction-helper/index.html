@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Extraction Helper — Domain Experts</title>
 <meta name="description" content="Extraction Helper AI agent skill: operations expertise for racking and tallying drill pipe on a trip.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Extraction Helper — Domain Experts">
 <meta property="og:description" content="Extraction Helper AI agent skill: operations expertise for racking and tallying drill pipe on a trip.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Extraction Helper", "description": "Use when a task needs the judgment of a drilling-rig floorhand or quarry/mine extraction helper \u2014 racking and tallying drill pipe on a trip, staging tools and reading hand signals on the rig floor or at a blast site, verifying gas-monitor and PPE status before a task starts, or deciding whether a task is inside the helper's trained/certified scope versus must wait for the derrickhand, driller, or shot firer.", "url": "https://domainexperts.dev/roles/extraction-helper/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Extraction Helper", "item": "https://domainexperts.dev/roles/extraction-helper/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -111,11 +114,11 @@
 <h3>Sources</h3>
 <ul>
 <li>OSHA 29 CFR 1910.146 (Permit-Required Confined Spaces), 1910.1000 Table Z (H2S exposure limits), and the OSHA Oil and Gas Well Drilling and Servicing eTool — governing gas monitoring, confined-space entry, and rig-floor hazard categories.</li>
-<li>API RP 54, *Occupational Safety for Oil and Gas Well Drilling and Servicing Operations* (American Petroleum Institute) — the standard reference for rig-floor task and PPE practice.</li>
+<li>API RP 54, <em>Occupational Safety for Oil and Gas Well Drilling and Servicing Operations</em> (American Petroleum Institute) — the standard reference for rig-floor task and PPE practice.</li>
 <li>MSHA 30 CFR Part 46 (surface and small underground mine training) and Part 48 (underground and surface metal/nonmetal mine training) — new-miner and task-specific training hour requirements.</li>
-<li>U.S. Bureau of Mines RI 8507 (Siskind et al., 1980), *Structure Response and Damage Produced by Ground Vibration from Surface Mine Blasting* — the scaled-distance methodology underlying state blasting exclusion-zone rules (30 CFR 816.67 and equivalents).</li>
-<li>Norton J. Lapeyrouse, *Formulas and Calculations for Drilling, Production and Workover* (Gulf Professional Publishing, current edition) — standard oilfield reference for pipe tally, stand length, and hole-depth calculations.</li>
-<li>Petroleum Extension (PETEX), University of Texas at Austin — *Rotary Drilling Series* / rig floor and derrickhand training curriculum used across land-rig crews.</li>
+<li>U.S. Bureau of Mines RI 8507 (Siskind et al., 1980), <em>Structure Response and Damage Produced by Ground Vibration from Surface Mine Blasting</em> — the scaled-distance methodology underlying state blasting exclusion-zone rules (30 CFR 816.67 and equivalents).</li>
+<li>Norton J. Lapeyrouse, <em>Formulas and Calculations for Drilling, Production and Workover</em> (Gulf Professional Publishing, current edition) — standard oilfield reference for pipe tally, stand length, and hole-depth calculations.</li>
+<li>Petroleum Extension (PETEX), University of Texas at Austin — <em>Rotary Drilling Series</em> / rig floor and derrickhand training curriculum used across land-rig crews.</li>
 <li>IADC (International Association of Drilling Contractors) RigPass and WellCAP orientation programs — the common cross-operator baseline safety orientation for new rig-floor personnel.</li>
 <li>BLS Census of Fatal Occupational Injuries (CFOI), oil and gas extraction sector fatality-rate reporting, and NIOSH Fatality Assessment and Control Evaluation (FACE) reports — basis for the fatality-rate comparison and several red-flag thresholds.</li>
 <li>OSHA respirable crystalline silica standard, 29 CFR 1910.1053 / 1926.1153 — PEL and action-level figures for dust-generating extraction tasks.</li>

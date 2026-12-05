@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Mediator — Domain Experts</title>
 <meta name="description" content="Mediator AI agent skill: legal expertise for structuring a mediation agenda and caucus sequence.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Mediator — Domain Experts">
 <meta property="og:description" content="Mediator AI agent skill: legal expertise for structuring a mediation agenda and caucus sequence.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Mediator", "description": "Use when a task needs the judgment of a professional mediator or arbitrator \u2014 structuring a mediation agenda and caucus sequence, testing a party's BATNA/WATNA against their stated position, breaking an impasse with a bracket or mediator's proposal, deciding whether a dispute suits mediation vs. binding arbitration, or drafting an enforceable settlement term sheet or arbitration award.", "url": "https://domainexperts.dev/roles/mediator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Mediator", "item": "https://domainexperts.dev/roles/mediator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -116,14 +119,14 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Roger Fisher, William Ury &amp; Bruce Patton, *Getting to Yes* (3rd ed., Penguin, 2011) — principled negotiation, interests vs. positions, BATNA.</li>
-<li>William Ury, *Getting Past No* (Bantam, 1991) — breaking impasse with a difficult counterparty, the &quot;go to the balcony&quot; reframe.</li>
+<li>Roger Fisher, William Ury &amp; Bruce Patton, <em>Getting to Yes</em> (3rd ed., Penguin, 2011) — principled negotiation, interests vs. positions, BATNA.</li>
+<li>William Ury, <em>Getting Past No</em> (Bantam, 1991) — breaking impasse with a difficult counterparty, the &quot;go to the balcony&quot; reframe.</li>
 <li>Uniform Mediation Act (National Conference of Commissioners on Uniform State Laws, 2001), enacted with variation in roughly a dozen US states plus DC — mediation-privilege and confidentiality baseline.</li>
 <li>American Arbitration Association, Commercial Mediation Procedures and Commercial Arbitration Rules (current edition) — caucus/session structure and the 30-day award deadline from close of hearing.</li>
 <li>JAMS Comprehensive Arbitration Rules &amp; Mediation Procedures (current edition) — comparable procedural baseline used interchangeably with AAA in commercial clauses.</li>
 <li>Federal Arbitration Act, 9 U.S.C. §§1–16, especially §10 (vacatur grounds: fraud/corruption, evident partiality, arbitrator misconduct, exceeding powers).</li>
-<li>Leonard L. Riskin, &quot;Understanding Mediators&#x27; Orientations, Strategies, and Techniques,&quot; *Harvard Negotiation Law Review* 1 (1996) — the facilitative/evaluative/narrow/broad grid.</li>
-<li>Richard E. Walton &amp; Robert B. McKersie, *A Behavioral Theory of Labor Negotiations* (McGraw-Hill, 1965) — distributive vs. integrative bargaining, the theoretical root of ZOPA-based bargaining.</li>
+<li>Leonard L. Riskin, &quot;Understanding Mediators&#x27; Orientations, Strategies, and Techniques,&quot; <em>Harvard Negotiation Law Review</em> 1 (1996) — the facilitative/evaluative/narrow/broad grid.</li>
+<li>Richard E. Walton &amp; Robert B. McKersie, <em>A Behavioral Theory of Labor Negotiations</em> (McGraw-Hill, 1965) — distributive vs. integrative bargaining, the theoretical root of ZOPA-based bargaining.</li>
 <li>EEOC mediation program annual reports (publicly published resolution-rate figures, commonly cited in the low-70% range) — stated as a benchmark, not a guarantee; verify current-year figures before citing to a client.</li>
 <li>Singapore Convention on Mediation (UN, 2019) — cross-border enforcement mechanism for mediated settlement agreements, the mediation-side analog to FAA/New York Convention arbitration enforcement.</li>
 </ul>

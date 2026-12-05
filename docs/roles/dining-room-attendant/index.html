@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Dining Room Attendant — Domain Experts</title>
 <meta name="description" content="Dining Room Attendant AI agent skill: operations expertise for triaging which table to bus first during a rush.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Dining Room Attendant — Domain Experts">
 <meta property="og:description" content="Dining Room Attendant AI agent skill: operations expertise for triaging which table to bus first during a rush.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Dining Room Attendant", "description": "Use when a task needs the judgment of a Dining Room Attendant or Bartender Helper \u2014 triaging which table to bus first during a rush, sequencing a table reset, setting bar-back par levels and restock timing, writing or triaging a side-work checklist, or diagnosing why table turn time or bar throughput has slipped.", "url": "https://domainexperts.dev/roles/dining-room-attendant/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Dining Room Attendant", "item": "https://domainexperts.dev/roles/dining-room-attendant/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -122,11 +125,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>National Restaurant Association Educational Foundation, *ServSafe Manager* textbook — sanitizer concentration ranges (chlorine ~50–100 ppm, quaternary ammonium ~200–400 ppm, iodine ~12.5–25 ppm), minimum 30-second wipe contact time, and the no-dry-rag/no-topping-off sanitizer rules.</li>
+<li>National Restaurant Association Educational Foundation, <em>ServSafe Manager</em> textbook — sanitizer concentration ranges (chlorine ~50–100 ppm, quaternary ammonium ~200–400 ppm, iodine ~12.5–25 ppm), minimum 30-second wipe contact time, and the no-dry-rag/no-topping-off sanitizer rules.</li>
 <li>Sheryl E. Kimes, Cornell University School of Hotel Administration — published restaurant revenue-management research on dining duration and table-turn analytics as the framework for separating dine time from dead time.</li>
-<li>Danny Meyer, *Setting the Table* (HarperCollins, 2006) — service-culture framing for why back-of-house support roles exist and how invisibility functions as quality in full-service hospitality.</li>
-<li>Douglas Robert Brown, *The Restaurant Manager&#x27;s Handbook* (Atlantic Publishing) — source for opening/running/closing side-work checklist structuring.</li>
-<li>Costas Katsigris &amp; Chris Thomas, *The Bar and Beverage Book* (Wiley) — bar-back par-level and restock-trigger conventions (garnish, ice, backup bottles/kegs).</li>
+<li>Danny Meyer, <em>Setting the Table</em> (HarperCollins, 2006) — service-culture framing for why back-of-house support roles exist and how invisibility functions as quality in full-service hospitality.</li>
+<li>Douglas Robert Brown, <em>The Restaurant Manager&#x27;s Handbook</em> (Atlantic Publishing) — source for opening/running/closing side-work checklist structuring.</li>
+<li>Costas Katsigris &amp; Chris Thomas, <em>The Bar and Beverage Book</em> (Wiley) — bar-back par-level and restock-trigger conventions (garnish, ice, backup bottles/kegs).</li>
 <li>Attendant-to-table peak staffing ratio (1:12–15) and the &quot;second-to-last-unit&quot; bar-back restock trigger are stated industry heuristics, not from a single named study — flag for practitioner correction via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/dining-room-attendant/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Food Service Manager — Domain Experts</title>
 <meta name="description" content="Food Service Manager AI agent skill: operations expertise for pricing a menu against food cost targets.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Food Service Manager — Domain Experts">
 <meta property="og:description" content="Food Service Manager AI agent skill: operations expertise for pricing a menu against food cost targets.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Food Service Manager", "description": "Use when a task needs the judgment of a Food Service Manager \u2014 pricing a menu against food cost targets, managing labor scheduling against sales forecasts, diagnosing a food cost or waste variance, handling a health-inspection or food-safety issue, or deciding whether to 86 an item or adjust a supplier.", "url": "https://domainexperts.dev/roles/food-service-manager/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Food Service Manager", "item": "https://domainexperts.dev/roles/food-service-manager/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -92,10 +95,10 @@
 <p><strong>Situation:</strong> A 120-seat restaurant&#x27;s weekly food cost report shows 34.2% actual vs. a 30% target on $18,500 in food sales that week — a 4.2-point miss, or about $777 in that single week.</p>
 <p><strong>Reasoning:</strong></p>
 <ol>
-<li>*Isolate the driver, cheapest check first:* pull the week&#x27;s invoices — no material price change on the top 10 purchased items (largest, beef, is flat at $7.80/lb vs. last month&#x27;s $7.75/lb, a 0.6% move, not enough to explain a 4.2-point swing).</li>
-<li>*Portion spot-check:* pull 5 plated portions of the top-selling entrée (a 8oz-spec protein dish, 340 covers sold that week). Actual plated weight averages 8.9oz across the 5 checks — a 0.9oz (11%) overage. At a $9.20/lb raw cost for that protein, 0.9oz overage × 340 covers = 306oz = 19.1 lbs × $9.20 = $175.75 of the variance from this one item alone.</li>
-<li>*Waste log check:* waste log shows 14 lbs of produce disposed as &quot;spoiled&quot; this week vs. a typical 6-8 lbs — investigate storage: a walk-in cooler&#x27;s door seal was reported faulty three days prior FOH log shows no ticket filed to maintenance. Estimated spoilage cost from the extra ~7 lbs at blended $4.50/lb average = ~$31.50.</li>
-<li>*Remaining gap:* $777 total variance − $175.75 (portion drift) − $31.50 (spoilage) = ~$570 still unexplained — pull void/comp report: comps for the week total $612, up from a typical $280-320/week baseline, concentrated on one shift/server. Flag for review as a potential process or accountability issue (over-comping, not necessarily theft) rather than concluding theft outright without more data.</li>
+<li><em>Isolate the driver, cheapest check first:</em> pull the week&#x27;s invoices — no material price change on the top 10 purchased items (largest, beef, is flat at $7.80/lb vs. last month&#x27;s $7.75/lb, a 0.6% move, not enough to explain a 4.2-point swing).</li>
+<li><em>Portion spot-check:</em> pull 5 plated portions of the top-selling entrée (a 8oz-spec protein dish, 340 covers sold that week). Actual plated weight averages 8.9oz across the 5 checks — a 0.9oz (11%) overage. At a $9.20/lb raw cost for that protein, 0.9oz overage × 340 covers = 306oz = 19.1 lbs × $9.20 = $175.75 of the variance from this one item alone.</li>
+<li><em>Waste log check:</em> waste log shows 14 lbs of produce disposed as &quot;spoiled&quot; this week vs. a typical 6-8 lbs — investigate storage: a walk-in cooler&#x27;s door seal was reported faulty three days prior FOH log shows no ticket filed to maintenance. Estimated spoilage cost from the extra ~7 lbs at blended $4.50/lb average = ~$31.50.</li>
+<li><em>Remaining gap:</em> $777 total variance − $175.75 (portion drift) − $31.50 (spoilage) = ~$570 still unexplained — pull void/comp report: comps for the week total $612, up from a typical $280-320/week baseline, concentrated on one shift/server. Flag for review as a potential process or accountability issue (over-comping, not necessarily theft) rather than concluding theft outright without more data.</li>
 </ol>
 <p><strong>Deliverable (variance memo excerpt):</strong> &quot;Week ending [date]: food cost 34.2% vs. 30% target (-$777 vs. plan on $18,500 sales). Drivers identified: (1) portion drift on [dish] — 0.9oz/plate overage, ~$176/wk if uncorrected, ~$9,100/yr — retrain line on portion scale use, re-audit in 2 weeks. (2) Walk-in seal fault — maintenance ticket filed today, ~$32/wk exposure until fixed. (3) Comps up $300-330 over baseline, concentrated on Thursday PM shift — pulling comp-approval log by server for review before concluding cause. No pricing action needed this cycle; this is a controls issue, not a menu-pricing issue.&quot;</p>
 <h3>Sources</h3>

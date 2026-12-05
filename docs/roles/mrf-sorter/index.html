@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Mrf Sorter — Domain Experts</title>
 <meta name="description" content="Mrf Sorter AI agent skill: operations expertise for deciding whether a lithium battery or propane canister on a moving sort line needs an immediate line stop.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Mrf Sorter — Domain Experts">
 <meta property="og:description" content="Mrf Sorter AI agent skill: operations expertise for deciding whether a lithium battery or propane canister on a moving sort line needs an immediate line stop.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Mrf Sorter", "description": "Use when a task needs the judgment of a materials recovery facility (MRF) sorter/Recycling and Reclamation Worker \u2014 deciding whether a lithium battery or propane canister on a moving sort line needs an immediate line stop versus a routine hazardous pull, judging why a baled commodity dropped a purity grade and what it cost, working a picking-station reach zone without crossing into a nip point, triaging ambiguous material at sorting speed, or classifying a contamination item as quality-only versus safety-critical.", "url": "https://domainexperts.dev/roles/mrf-sorter/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Mrf Sorter", "item": "https://domainexperts.dev/roles/mrf-sorter/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -110,11 +113,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ISRI (Institute of Scrap Recycling Industries), *Scrap Specifications Circular* — grade definitions and prohibitive-material/outthrow thresholds for recovered paper, plastic, and metal bales, the basis for the purity/price-tier structure above [specific dollar figures illustrative, contract-specific].</li>
+<li>ISRI (Institute of Scrap Recycling Industries), <em>Scrap Specifications Circular</em> — grade definitions and prohibitive-material/outthrow thresholds for recovered paper, plastic, and metal bales, the basis for the purity/price-tier structure above [specific dollar figures illustrative, contract-specific].</li>
 <li>Fire Rover, annual North American waste and recycling facility fire data — the industry-tracked source attributing a majority of MRF and transfer-station fires to lithium-ion and other batteries in the stream, cited for the thermal-runaway hazard-pull default.</li>
 <li>U.S. EPA and Call2Recycle, lithium-ion battery waste-stream hazard guidance — battery mislabeling and thermal-runaway risk independent of visible casing damage.</li>
 <li>NWRA (National Waste &amp; Recycling Association), Certified MRF Operator safety materials — hazardous-item identification and line-stop protocol conventions referenced in the classification table.</li>
-<li>OSHA 29 CFR 1910.212, *General Requirements for All Machines* — point-of-operation/nip-point guarding baseline underlying the picking-station reach-zone discipline.</li>
+<li>OSHA 29 CFR 1910.212, <em>General Requirements for All Machines</em> — point-of-operation/nip-point guarding baseline underlying the picking-station reach-zone discipline.</li>
 <li>NIOSH Fatality Assessment and Control Evaluation (FACE) program reports on materials-recovery-facility sorting-line injuries — the documented pattern of reach-related amputation injury at picking stations.</li>
 <li>No direct MRF-sorter practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

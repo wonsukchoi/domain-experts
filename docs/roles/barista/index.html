@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Barista — Domain Experts</title>
 <meta name="description" content="Barista AI agent skill: operations expertise for dialing in a new bag of espresso.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Barista — Domain Experts">
 <meta property="og:description" content="Barista AI agent skill: operations expertise for dialing in a new bag of espresso.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Barista", "description": "Use when a task needs the judgment of a barista \u2014 dialing in a new bag of espresso, diagnosing a sour or bitter shot, steaming milk to a target texture and temperature, managing a rush-hour drink queue, or deciding when a grind adjustment (versus a distribution or equipment problem) is the actual fix.", "url": "https://domainexperts.dev/roles/barista/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Barista", "item": "https://domainexperts.dev/roles/barista/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -108,9 +111,9 @@
 <h3>Sources</h3>
 <ul>
 <li>Specialty Coffee Association (SCA), Golden Cup Standard and Coffee Brewing Control Chart (methodology traces to the MIT/Coffee Brewing Institute chart, 1950s–60s, since refined by the SCA) — 18–22% extraction yield target and the TDS/EY relationship used in the worked example.</li>
-<li>Scott Rao, *The Professional Barista&#x27;s Handbook* (2008) and *Everything but Espresso* (2010) — dose/yield/ratio discipline, distribution technique, and staling behavior of ground coffee.</li>
+<li>Scott Rao, <em>The Professional Barista&#x27;s Handbook</em> (2008) and <em>Everything but Espresso</em> (2010) — dose/yield/ratio discipline, distribution technique, and staling behavior of ground coffee.</li>
 <li>Matt Perger, published extraction-theory essays and Barista Hustle training materials (~2013–2018) — refractometer-based dial-in method and the case for distribution (WDT) over tamp pressure as the channeling fix.</li>
-<li>James Hoffmann, *The World Atlas of Coffee* (2014; updated 2018) and published milk-steaming/espresso-ratio guidance — ristretto/normale/lungo conventions and milk temperature targets.</li>
+<li>James Hoffmann, <em>The World Atlas of Coffee</em> (2014; updated 2018) and published milk-steaming/espresso-ratio guidance — ristretto/normale/lungo conventions and milk temperature targets.</li>
 <li>VST refractometer methodology — the TDS × (yield ÷ dose) extraction-yield calculation used throughout.</li>
 <li>No direct barista practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

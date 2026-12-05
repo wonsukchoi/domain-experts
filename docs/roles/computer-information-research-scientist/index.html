@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Computer Information Research Scientist — Domain Experts</title>
 <meta name="description" content="Computer Information Research Scientist AI agent skill: engineering expertise for designing an ablation to attribute an empirical gain.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Computer Information Research Scientist — Domain Experts">
 <meta property="og:description" content="Computer Information Research Scientist AI agent skill: engineering expertise for designing an ablation to attribute an empirical gain.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Computer Information Research Scientist", "description": "Use when a task needs the judgment of a Computer and Information Research Scientist \u2014 designing an ablation to attribute an empirical gain, budgeting an NSF CISE proposal against page and content limits, deciding what reproducibility artifacts to release with a paper, screening a draft for mathiness or terminology misuse, or scoping the consent/ethics review needed before running an experiment on real users.", "url": "https://domainexperts.dev/roles/computer-information-research-scientist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Computer Information Research Scientist", "item": "https://domainexperts.dev/roles/computer-information-research-scientist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -114,11 +117,11 @@
 <ul>
 <li>NSF Proposal &amp; Award Policies &amp; Procedures Guide (PAPPG) and CISE-specific solicitations — nsf.gov/policies/pappg. Page caps, Broader Impacts/Intellectual Merit requirement, CISE FY2024 funding rate (22% overall; 15–33% by division; ~18–22% for CAREER).</li>
 <li>ACM Artifact Review and Badging Policy, current version — acm.org/publications/policies/artifact-review-and-badging-current. Badge ladder and the post-NISO terminology revision (reproduced vs. replicated).</li>
-<li>Zachary C. Lipton &amp; Jacob Steinhardt, &quot;Troubling Trends in Machine Learning Scholarship,&quot; arXiv:1807.03341, and *ACM Queue* 17(1), pp. 45–77, 2019 — the four scholarship failure modes (speculation-as-explanation, misattributed gains, mathiness, terminology misuse).</li>
-<li>Joelle Pineau et al., &quot;Improving Reproducibility in Machine Learning Research,&quot; *JMLR* 22, 2021 — NeurIPS reproducibility checklist adoption (2019) and reviewer-usefulness data (34% in 2019 vs. 69–70% reported for the 2025 checklist).</li>
+<li>Zachary C. Lipton &amp; Jacob Steinhardt, &quot;Troubling Trends in Machine Learning Scholarship,&quot; arXiv:1807.03341, and <em>ACM Queue</em> 17(1), pp. 45–77, 2019 — the four scholarship failure modes (speculation-as-explanation, misattributed gains, mathiness, terminology misuse).</li>
+<li>Joelle Pineau et al., &quot;Improving Reproducibility in Machine Learning Research,&quot; <em>JMLR</em> 22, 2021 — NeurIPS reproducibility checklist adoption (2019) and reviewer-usefulness data (34% in 2019 vs. 69–70% reported for the 2025 checklist).</li>
 <li>Aggregated ML reproducibility studies, 2023–2025 (arXiv:2312.06633 and an NTNU study of 400 algorithms across two top venues) — 63.5% reproducibility rate in a 255-paper 2012–2017 sample, 14.03% exact score-match rate and 59.2% worse-than-claimed rate in a large reproduction-attempt analysis, ~6% code-release / ~33% data-release rate in the NTNU sample; Nature&#x27;s 2016 survey of 1,576 researchers (52% agreeing on a &quot;reproducibility crisis,&quot; &gt;70% who&#x27;d failed to reproduce another&#x27;s experiment).</li>
-<li>Kramer, Guillory &amp; Hancock, &quot;Experimental evidence of massive-scale emotional contagion through social networks,&quot; *PNAS*, June 17, 2014 (N = 689,003), and the subsequent PNAS Editorial Expression of Concern over informed-consent norms.</li>
-<li>Nancy Leveson &amp; Clark Turner, &quot;An Investigation of the Therac-25 Accidents,&quot; *IEEE Computer*, 1993 — at least 6 overdose incidents (1985–1987), 3 deaths, root-caused to a software race condition after a hardware interlock was treated as redundant.</li>
+<li>Kramer, Guillory &amp; Hancock, &quot;Experimental evidence of massive-scale emotional contagion through social networks,&quot; <em>PNAS</em>, June 17, 2014 (N = 689,003), and the subsequent PNAS Editorial Expression of Concern over informed-consent norms.</li>
+<li>Nancy Leveson &amp; Clark Turner, &quot;An Investigation of the Therac-25 Accidents,&quot; <em>IEEE Computer</em>, 1993 — at least 6 overdose incidents (1985–1987), 3 deaths, root-caused to a software race condition after a hardware interlock was treated as redundant.</li>
 <li>Richard Hamming, &quot;You and Your Research,&quot; Bellcore Colloquium talk, March 7, 1986 — the open-door/closed-door framing.</li>
 <li>Research-scientist vs. research-engineer track and compensation comparison, aggregator source (not independently verified) [heuristic — needs practitioner check].</li>
 </ul>

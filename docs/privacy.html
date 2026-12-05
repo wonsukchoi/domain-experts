@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Privacy Policy — Domain Experts</title>
 <meta name="description" content="Domain Experts privacy policy: what data this site collects, what it doesn't, and why.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <meta property="og:title" content="Privacy Policy — Domain Experts">
 <meta property="og:description" content="What this site collects, what it doesn't, and why.">
@@ -21,13 +21,16 @@
 <meta property="og:site_name" content="Domain Experts">
 <meta property="og:url" content="https://domainexperts.dev/privacy.html">
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
 <header>
   <p class="links"><a href="index.html" class="back-link">&larr; All roles</a></p>
   <h1>Privacy Policy</h1>
-  <p class="tagline">Last updated 2026-09-29</p>
+  <p class="tagline">Last updated 2026-11-30</p>
 </header>
 <main class="role-page" id="main-content">
 
@@ -35,6 +38,10 @@
 
 <h2>Analytics</h2>
 <p>This site uses <a href="https://umami.is">Umami</a>, a self-hosted, open source analytics tool, running at <code>analytics.wonsukchoi.com</code>. Umami does not use cookies and does not track you across other sites. It records anonymized, aggregate counts — page views and referrers — without collecting IP addresses, device fingerprints, or any other personally identifying information.</p>
+<p>We use Google Analytics 4 to count page views. It runs in cookieless mode (analytics storage is denied, so it sets no cookies), with Google signals and ad personalization turned off. Google processes this data under <a href="https://policies.google.com/privacy">its own privacy policy</a>.</p>
+
+<h2>Error reports</h2>
+<p>When the site breaks, an error report (page address, browser type, the error message) is sent to our own error-tracking server (GlitchTip). It is not shared with third parties.</p>
 
 <h2>Fonts</h2>
 <p>Page text uses the Inter and JetBrains Mono typefaces, loaded from Google Fonts (<code>fonts.googleapis.com</code>, <code>fonts.gstatic.com</code>). Loading a font from Google's servers exposes your IP address and browser details to Google in the same way any third-party resource request does; Google's font-serving endpoint does not set cookies. See <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts' own privacy FAQ</a> for details.</p>

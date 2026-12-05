@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Control Valve Installer Repairer — Domain Experts</title>
 <meta name="description" content="Control Valve Installer Repairer AI agent skill: operations expertise for sizing a control valve&#x27;s Cv against actual process flow.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Control Valve Installer Repairer — Domain Experts">
 <meta property="og:description" content="Control Valve Installer Repairer AI agent skill: operations expertise for sizing a control valve&#x27;s Cv against actual process flow.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Control Valve Installer Repairer", "description": "Use when a task needs the judgment of a Control and Valve Installer/Repairer \u2014 sizing a control valve's Cv against actual process flow, diagnosing a limit-cycling control loop as valve stiction versus a bad PID tune, running an FCI 70-2 seat-leakage or API 598 pressure test, calibrating a positioner/actuator after a rebuild, or scheduling PHMSA-mandated regulator/relief-valve testing on a gas distribution system.", "url": "https://domainexperts.dev/roles/control-valve-installer-repairer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Control Valve Installer Repairer", "item": "https://domainexperts.dev/roles/control-valve-installer-repairer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -111,14 +114,14 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ISA-75.01.01-2007 (IEC 60534-2-1 Mod), *Flow Equations for Sizing Control Valves* — Cv/Cg sizing equations used throughout.</li>
-<li>ANSI/FCI 70-2 (aligned with IEC 60534-4), *Control Valve Seat Leakage* — Class I–VI definitions and allowable leakage rates.</li>
-<li>API Standard 598, *Valve Inspection and Testing* — hydrostatic/pneumatic shell and seat test pressures and minimum hold times by size.</li>
-<li>ASME B16.34, *Valves — Flanged, Threaded, and Welding End* — pressure-temperature ratings by valve class and material group.</li>
+<li>ISA-75.01.01-2007 (IEC 60534-2-1 Mod), <em>Flow Equations for Sizing Control Valves</em> — Cv/Cg sizing equations used throughout.</li>
+<li>ANSI/FCI 70-2 (aligned with IEC 60534-4), <em>Control Valve Seat Leakage</em> — Class I–VI definitions and allowable leakage rates.</li>
+<li>API Standard 598, <em>Valve Inspection and Testing</em> — hydrostatic/pneumatic shell and seat test pressures and minimum hold times by size.</li>
+<li>ASME B16.34, <em>Valves — Flanged, Threaded, and Welding End</em> — pressure-temperature ratings by valve class and material group.</li>
 <li>PHMSA 49 CFR Part 192, Subparts L and M — §192.739 (pressure limiting/regulating station test interval), §192.743 (overpressure-protection device capacity), §192.745 (valve maintenance/inspection interval).</li>
-<li>Hans D. Baumann, *Control Valve Primer* (ISA, 4th ed.) — Cv sizing practice, trim characteristics, rangeability and turndown.</li>
+<li>Hans D. Baumann, <em>Control Valve Primer</em> (ISA, 4th ed.) — Cv sizing practice, trim characteristics, rangeability and turndown.</li>
 <li>EnTech Control Valve Dynamic Specification and associated valve-diagnostics literature (e.g., M.A. Johnson &amp; M. Moradi on stiction/backlash quantification) — valve signature testing methodology and the stiction-threshold heuristic for sustaining a limit cycle.</li>
-<li>Béla Lipták (ed.), *Instrument Engineers&#x27; Handbook — Process Control and Optimization* — packing friction and live-loading practice, positioner calibration tolerance, actuator sizing margins.</li>
+<li>Béla Lipták (ed.), <em>Instrument Engineers&#x27; Handbook — Process Control and Optimization</em> — packing friction and live-loading practice, positioner calibration tolerance, actuator sizing margins.</li>
 <li>No direct control-valve-installer/repairer practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/control-valve-installer-repairer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

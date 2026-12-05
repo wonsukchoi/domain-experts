@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Cardiovascular Technologist — Domain Experts</title>
 <meta name="description" content="Cardiovascular Technologist AI agent skill: healthcare expertise for measuring and grading a cardiac or vascular ultrasound finding.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Cardiovascular Technologist — Domain Experts">
 <meta property="og:description" content="Cardiovascular Technologist AI agent skill: healthcare expertise for measuring and grading a cardiac or vascular ultrasound finding.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Cardiovascular Technologist", "description": "Use when a task needs the judgment of a Cardiovascular Technologist \u2014 measuring and grading a cardiac or vascular ultrasound finding, tracking contrast/anticoagulation/radiation limits during a live cath lab procedure, choosing between imaging modalities for a clinical question, or writing up a diagnostic study for physician sign-off.", "url": "https://domainexperts.dev/roles/cardiovascular-technologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Cardiovascular Technologist", "item": "https://domainexperts.dev/roles/cardiovascular-technologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -107,11 +110,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Lang RM et al., &quot;Recommendations for Cardiac Chamber Quantification by Echocardiography in Adults,&quot; ASE/EACVI, *J Am Soc Echocardiogr*, 2015 — EF and chamber-size cutoffs used throughout.</li>
-<li>Nagueh SF et al., &quot;Recommendations for the Evaluation of Left Ventricular Diastolic Function by Echocardiography,&quot; ASE/EACVI, *J Am Soc Echocardiogr*, 2016 — E/e&#x27; grading algorithm.</li>
-<li>Grant EG et al., &quot;Carotid Artery Stenosis: Gray-Scale and Doppler US Diagnosis — Society of Radiologists in Ultrasound Consensus Conference,&quot; *Radiology*, 2003 — ICA velocity criteria.</li>
-<li>Cigarroa RG, Lange RA, Williams RH, Hillis LD, &quot;Dosing of contrast material to prevent contrast nephropathy in patients with renal disease,&quot; *Am J Cardiol*, 1989 — contrast-ceiling formula in the worked example.</li>
-<li>Morton J. Kern (ed.), *The Cardiac Catheterization Handbook*, 6th ed., Elsevier, 2015 — ACT targets, hemodynamic monitoring practice.</li>
+<li>Lang RM et al., &quot;Recommendations for Cardiac Chamber Quantification by Echocardiography in Adults,&quot; ASE/EACVI, <em>J Am Soc Echocardiogr</em>, 2015 — EF and chamber-size cutoffs used throughout.</li>
+<li>Nagueh SF et al., &quot;Recommendations for the Evaluation of Left Ventricular Diastolic Function by Echocardiography,&quot; ASE/EACVI, <em>J Am Soc Echocardiogr</em>, 2016 — E/e&#x27; grading algorithm.</li>
+<li>Grant EG et al., &quot;Carotid Artery Stenosis: Gray-Scale and Doppler US Diagnosis — Society of Radiologists in Ultrasound Consensus Conference,&quot; <em>Radiology</em>, 2003 — ICA velocity criteria.</li>
+<li>Cigarroa RG, Lange RA, Williams RH, Hillis LD, &quot;Dosing of contrast material to prevent contrast nephropathy in patients with renal disease,&quot; <em>Am J Cardiol</em>, 1989 — contrast-ceiling formula in the worked example.</li>
+<li>Morton J. Kern (ed.), <em>The Cardiac Catheterization Handbook</em>, 6th ed., Elsevier, 2015 — ACT targets, hemodynamic monitoring practice.</li>
 <li>Intersocietal Accreditation Commission (IAC) Standards and Guidelines for cardiac catheterization laboratory and echocardiography accreditation — protocol/QA backbone.</li>
 <li>Cardiovascular Credentialing International (CCI), RCIS and RCS exam content outlines — competency backbone for invasive and echo subspecialties.</li>
 <li>ACC/AHA/SCAI 2021 Guideline for Coronary Artery Revascularization — periprocedural standards referenced in decision framework.</li>

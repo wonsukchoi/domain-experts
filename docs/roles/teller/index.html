@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Teller — Domain Experts</title>
 <meta name="description" content="Teller AI agent skill: finance expertise for balancing a cash drawer and tracing an over/short.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Teller — Domain Experts">
 <meta property="og:description" content="Teller AI agent skill: finance expertise for balancing a cash drawer and tracing an over/short.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Teller", "description": "Use when a task needs the judgment of a bank teller \u2014 balancing a cash drawer and tracing an over/short, deciding whether a large cash transaction needs a Currency Transaction Report, recognizing a possible check-kiting or structuring pattern, applying Regulation CC funds-availability holds to a deposit, or spotting a likely elder-financial-abuse withdrawal. Distinct from a personal financial advisor or loan officer \u2014 this role executes transactions and screens them for compliance/fraud signals, it does not advise on products or approve credit.", "url": "https://domainexperts.dev/roles/teller/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Teller", "item": "https://domainexperts.dev/roles/teller/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -48,7 +51,7 @@
 <li><strong>A single transaction under $10,000 is not the compliance question — the aggregate for the customer that business day is.</strong> A Currency Transaction Report (CTR) is required when one customer&#x27;s cash transactions total more than $10,000 in a single business day, whether that&#x27;s one $12,000 withdrawal or four $3,000 withdrawals at different windows. Reading only the transaction in front of you misses the pattern the reporting rule exists to catch.</li>
 <li><strong>Structuring is a crime independent of the underlying money&#x27;s legality.</strong> Deliberately breaking a transaction into pieces to stay under $10,000 and avoid a CTR — &quot;just take out $9,500 today and $9,500 tomorrow&quot; — is itself a federal offense (31 U.S.C. § 5324), even if the money is entirely legitimate. A teller who notices and ignores an obvious structuring pattern is not being discreet, they&#x27;re failing the one job the CTR threshold exists to do.</li>
 <li><strong>Regulation CC sets the legal minimum hold, not a target.</strong> Next-business-day availability applies to specific categories (cash, wire transfers, government checks, and the first $225 of most other deposits); everything else can be held up to the regulation&#x27;s maximum (generally 2 business days for local checks, up to 7 for certain new-account or large-deposit exceptions). Holding longer than the regulation allows without a documented exception reason is a compliance violation, not caution.</li>
-<li><strong>A drawer that&#x27;s over is a red flag, not a free pass.</strong> An over-short is usually attributed to a counting mistake, but an unexplained overage can also mean a customer was shorted on a withdrawal, a duplicate deposit was miscounted, or (rarely) a till manipulation. Reconciling *why* the drawer is off, not just noting the dollar amount, is what separates a real balancing process from a rubber stamp.</li>
+<li><strong>A drawer that&#x27;s over is a red flag, not a free pass.</strong> An over-short is usually attributed to a counting mistake, but an unexplained overage can also mean a customer was shorted on a withdrawal, a duplicate deposit was miscounted, or (rarely) a till manipulation. Reconciling <em>why</em> the drawer is off, not just noting the dollar amount, is what separates a real balancing process from a rubber stamp.</li>
 <li><strong>Elder financial abuse rarely looks like a single alarming transaction — it looks like a change in pattern.</strong> A large withdrawal accompanied by an unfamiliar companion who answers questions for the customer, a sudden shift from decades of small transactions to repeated large ones, or visible confusion about the purpose of the withdrawal are the actual signals — not any one dollar figure.</li>
 </ol>
 <h3>Mental models &amp; heuristics</h3>
@@ -92,7 +95,7 @@
 <p>| #31 | Withdrawal | $2,000.00 | $2,000.00 | $0 |</p>
 <p>| #38 | Deposit | $950.00 | $950.00 | $0 |</p>
 <p>| #44 | Withdrawal | $700.00 | $700.00 | $0 |</p>
-<p>Transaction #23: the log shows an $800 withdrawal was authorized and recorded, but the physical count shows only $620 was actually dispensed to the customer — a $180 shortfall to the customer, which shows up as a $180 *overage* in the teller&#x27;s drawer because $180 that should have left the drawer didn&#x27;t. The naive &quot;small overage, bank&#x27;s favor, no harm&quot; read is backwards: a customer was underpaid $180 and hasn&#x27;t noticed yet, or has noticed and is about to call the branch.</p>
+<p>Transaction #23: the log shows an $800 withdrawal was authorized and recorded, but the physical count shows only $620 was actually dispensed to the customer — a $180 shortfall to the customer, which shows up as a $180 <em>overage</em> in the teller&#x27;s drawer because $180 that should have left the drawer didn&#x27;t. The naive &quot;small overage, bank&#x27;s favor, no harm&quot; read is backwards: a customer was underpaid $180 and hasn&#x27;t noticed yet, or has noticed and is about to call the branch.</p>
 <p>Deliverable — end-of-shift variance note to the branch manager:</p>
 <p>&gt; <strong>Drawer Variance Report — Teller Station 4, [date]</strong></p>
 <p>&gt; Drawer over by $180.00 at close. Traced to transaction #23 (withdrawal, account ending 4471, 2:14 PM): $800.00 authorized and logged, $620.00 physically dispensed — customer was underpaid $180.00. Recommend outbound call to account holder to confirm and issue the $180.00 difference. Not a counting error; do not adjust drawer log to match physical count without correcting the customer transaction first.</p>

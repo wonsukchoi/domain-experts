@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Agricultural Grader Sorter — Domain Experts</title>
 <meta name="description" content="Agricultural Grader Sorter AI agent skill: operations expertise for calling a defect grade on a moving packing line.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Agricultural Grader Sorter — Domain Experts">
 <meta property="og:description" content="Agricultural Grader Sorter AI agent skill: operations expertise for calling a defect grade on a moving packing line.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Agricultural Grader Sorter", "description": "Use when a task needs the judgment of an Agricultural Grader/Sorter \u2014 calling a defect grade on a moving packing line, deciding whether a lot with a marginal QC sample gets accepted, hand re-sorted, downgraded, or held, choosing where to station a human grader relative to an optical sorter, or diagnosing why a lot's cull rate or customer chargebacks spiked.", "url": "https://domainexperts.dev/roles/agricultural-grader-sorter/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Agricultural Grader Sorter", "item": "https://domainexperts.dev/roles/agricultural-grader-sorter/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -117,13 +120,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>USDA AMS, *United States Standards for Grades of Apples*, 7 CFR 51.300 et seq. — nested defect/serious-damage/decay tolerance structure by grade tier.</li>
-<li>USDA AMS, *United States Standards for Grades of Potatoes*, 7 CFR 51.1540 et seq. — the same nested-tolerance pattern applied to a different commodity, confirming it as a standard USDA template rather than an apple-specific quirk.</li>
-<li>USDA AMS, *Egg-Grading Manual*, Agricultural Handbook 75 (revised 2000) — Haugh unit and air-cell-depth thresholds separating Grade AA/A/B.</li>
+<li>USDA AMS, <em>United States Standards for Grades of Apples</em>, 7 CFR 51.300 et seq. — nested defect/serious-damage/decay tolerance structure by grade tier.</li>
+<li>USDA AMS, <em>United States Standards for Grades of Potatoes</em>, 7 CFR 51.1540 et seq. — the same nested-tolerance pattern applied to a different commodity, confirming it as a standard USDA template rather than an apple-specific quirk.</li>
+<li>USDA AMS, <em>Egg-Grading Manual</em>, Agricultural Handbook 75 (revised 2000) — Haugh unit and air-cell-depth thresholds separating Grade AA/A/B.</li>
 <li>FDA, Food Safety Modernization Act Produce Safety Rule, 21 CFR Part 112 — traceability/recordkeeping expectations behind the lot-disposition-log practice.</li>
-<li>ANSI/ASQ Z1.4-2003, *Sampling Procedures and Tables for Inspection by Attributes* — the acceptance-sampling plan (code letters, Ac/Re numbers) used in the worked example.</li>
-<li>Florkowski, Shewfelt, Brueckner &amp; Prussia (eds.), *Postharvest Handling: A Systems Approach*, 3rd ed. (Academic Press, 2014) — packing-line QC practice and throughput/accuracy tradeoffs.</li>
-<li>USDA Agriculture Handbook 66, *The Commercial Storage of Fruits, Vegetables, and Florist and Nursery Stocks* — postharvest decay behavior and storage-related cross-contamination risk.</li>
+<li>ANSI/ASQ Z1.4-2003, <em>Sampling Procedures and Tables for Inspection by Attributes</em> — the acceptance-sampling plan (code letters, Ac/Re numbers) used in the worked example.</li>
+<li>Florkowski, Shewfelt, Brueckner &amp; Prussia (eds.), <em>Postharvest Handling: A Systems Approach</em>, 3rd ed. (Academic Press, 2014) — packing-line QC practice and throughput/accuracy tradeoffs.</li>
+<li>USDA Agriculture Handbook 66, <em>The Commercial Storage of Fruits, Vegetables, and Florist and Nursery Stocks</em> — postharvest decay behavior and storage-related cross-contamination risk.</li>
 <li>Optical-sorting vendor technical literature (TOMRA, Compac, Key Technology/Duravant) on NIR/camera sorter capability, throughput, and known blind spots on fresh mechanical damage.</li>
 <li>No direct grader/sorter practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

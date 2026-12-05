@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Hr Assistant — Domain Experts</title>
 <meta name="description" content="Hr Assistant AI agent skill: operations expertise for processing new-hire paperwork and I-9/E-Verify timing.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Hr Assistant — Domain Experts">
 <meta property="og:description" content="Hr Assistant AI agent skill: operations expertise for processing new-hire paperwork and I-9/E-Verify timing.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Hr Assistant", "description": "Use when a task needs the judgment of an HR assistant \u2014 processing new-hire paperwork and I-9/E-Verify timing, maintaining personnel files and HRIS data accuracy, coordinating background checks and interview scheduling, or triaging an employee's question into \"answer it\" versus \"route it to the HR specialist.\" Distinct from hr-specialist (owns the compliance/leave/accommodation judgment calls this role executes and escalates into) and hr-people-manager (owns comp, discipline, and org decisions) \u2014 this role owns the transactional and records layer underneath both.", "url": "https://domainexperts.dev/roles/hr-assistant/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Hr Assistant", "item": "https://domainexperts.dev/roles/hr-assistant/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -119,13 +122,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>USCIS, *Handbook for Employers M-274* — I-9 Section 1/Section 2 timing rules and reverification requirements.</li>
-<li>U.S. Department of Homeland Security / SSA, *E-Verify User Manual for Employers* — 3-business-day case-creation rule tied to hire date.</li>
+<li>USCIS, <em>Handbook for Employers M-274</em> — I-9 Section 1/Section 2 timing rules and reverification requirements.</li>
+<li>U.S. Department of Homeland Security / SSA, <em>E-Verify User Manual for Employers</em> — 3-business-day case-creation rule tied to hire date.</li>
 <li>EEOC recordkeeping requirements, 29 CFR §1602.14 — personnel/employment record retention periods.</li>
 <li>ADA regulations, 29 CFR §1630.14(c)(1) — medical information confidentiality and separate-file requirement.</li>
 <li>DOL/FLSA recordkeeping, 29 CFR Part 516 — 3-year payroll record retention.</li>
 <li>Fair Credit Reporting Act, 15 U.S.C. §1681b(b)(3) — pre-adverse/adverse action notice sequencing for background checks.</li>
-<li>Max Muller, *The Manager&#x27;s Guide to HR*, 2nd ed. (AMACOM, 2013) — practitioner reference on HR administrative procedure design.</li>
+<li>Max Muller, <em>The Manager&#x27;s Guide to HR</em>, 2nd ed. (AMACOM, 2013) — practitioner reference on HR administrative procedure design.</li>
 <li>SHRM, &quot;Records Retention Guidelines&quot; toolkit and the aPHR/PHR Body of Applied Skills &amp; Knowledge (BASK) — scopes the HR-assistant competency level this role sits at, distinct from the specialist/generalist level.</li>
 <li>Professional Background Screening Association (PBSA) standards — adverse-action sequencing coordination practice.</li>
 <li>No direct HR-assistant practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Hoist Winch Operator — Domain Experts</title>
 <meta name="description" content="Hoist Winch Operator AI agent skill: operations expertise for reading a winch drum&#x27;s layer-specific line-pull rating instead of the bare-drum nameplate figure.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Hoist Winch Operator — Domain Experts">
 <meta property="og:description" content="Hoist Winch Operator AI agent skill: operations expertise for reading a winch drum&#x27;s layer-specific line-pull rating instead of the bare-drum nameplate figure.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Hoist Winch Operator", "description": "Use when a task needs the judgment of a Hoist and Winch Operator \u2014 reading a winch drum's layer-specific line-pull rating instead of the bare-drum nameplate figure for a load near the top of a multi-layer wind, verifying an anti-two-block device is functional and not bypassed before a hoist that brings the block near the boom tip or headframe sheave, confirming brake holding capacity before leaving a load suspended on the hook, checking fleet angle and drum spooling before a lift, or choosing the operating discipline that applies to a mine hoist, a marine cargo/mooring winch, or a construction material hoist.", "url": "https://domainexperts.dev/roles/hoist-winch-operator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Hoist Winch Operator", "item": "https://domainexperts.dev/roles/hoist-winch-operator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -94,7 +97,7 @@
 <h3>Worked example</h3>
 <p><strong>Situation.</strong> A base-mounted electric wire-rope hoist, nameplate-rated 10,000 lb at bare drum (layer 1), is set up to raise a precast stair unit weighing 8,200 lb up an 85 ft mast on a mid-rise job. The drum barrel diameter is 10 in (radius 5.0 in), the wire rope diameter is 0.5 in, and the usable drum width is 14 in.</p>
 <p><strong>Naive read.</strong> The crew checks the load against the nameplate: 8,200 lb against a 10,000 lb rated capacity is a comfortable 18% margin. Hoist-up begins.</p>
-<p><strong>Expert reasoning.</strong> The nameplate figure is the layer-1 rating only. As the load rises, rope winds onto the drum, and effective radius grows by roughly one rope diameter per layer (centered on the wrap). Because the hoist is torque-limited, line-pull capacity scales inversely with radius: capacity at layer *n* ≈ capacity at layer 1 × (radius at layer 1 ÷ radius at layer *n*). Usable width (14 in) ÷ rope diameter (0.5 in) gives about 28 wraps per layer; circumference at layer 1 (2π × 5.25 in ≈ 33 in ≈ 2.75 ft) means roughly 77 ft of rope pays onto the first layer before the wind moves to layer 2. The 85 ft lift therefore finishes on layer 4 — the point with the least capacity, reached at the *top* of the lift, not the start, which is the opposite of the naive assumption that a lift which starts fine will finish fine.</p>
+<p><strong>Expert reasoning.</strong> The nameplate figure is the layer-1 rating only. As the load rises, rope winds onto the drum, and effective radius grows by roughly one rope diameter per layer (centered on the wrap). Because the hoist is torque-limited, line-pull capacity scales inversely with radius: capacity at layer <em>n</em> ≈ capacity at layer 1 × (radius at layer 1 ÷ radius at layer <em>n</em>). Usable width (14 in) ÷ rope diameter (0.5 in) gives about 28 wraps per layer; circumference at layer 1 (2π × 5.25 in ≈ 33 in ≈ 2.75 ft) means roughly 77 ft of rope pays onto the first layer before the wind moves to layer 2. The 85 ft lift therefore finishes on layer 4 — the point with the least capacity, reached at the <em>top</em> of the lift, not the start, which is the opposite of the naive assumption that a lift which starts fine will finish fine.</p>
 <p><strong>Reconciling arithmetic.</strong></p>
 <p>| Layer | Effective radius (5.0 in + 0.5 in × (n − 0.5)) | Capacity = 10,000 lb × (5.25 ÷ radius) | Rope paid on this layer (cumulative) |</p>
 <p>|---|---|---|---|</p>

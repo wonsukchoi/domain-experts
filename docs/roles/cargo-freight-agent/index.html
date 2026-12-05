@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Cargo Freight Agent — Domain Experts</title>
 <meta name="description" content="Cargo Freight Agent AI agent skill: operations expertise for quoting a shipment across air/ocean/ground modes.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Cargo Freight Agent — Domain Experts">
 <meta property="og:description" content="Cargo Freight Agent AI agent skill: operations expertise for quoting a shipment across air/ocean/ground modes.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Cargo Freight Agent", "description": "Use when a task needs the judgment of a cargo/freight agent \u2014 quoting a shipment across air/ocean/ground modes, calculating dimensional weight vs actual weight for billing, classifying freight by NMFC density class, preparing bill-of-lading/customs documentation, or processing a cargo-damage claim.", "url": "https://domainexperts.dev/roles/cargo-freight-agent/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Cargo Freight Agent", "item": "https://domainexperts.dev/roles/cargo-freight-agent/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -87,9 +90,9 @@
 <p>A shipper asks for a quote on one palletized shipment of packaging foam inserts, domestic U.S., needed within 5 business days. They report the weight as &quot;about 380 lbs&quot; and give pallet dimensions of 48in × 40in × 60in.</p>
 <p><strong>Naive read:</strong> Quote based on the stated actual weight of 380 lbs using an LTL ground rate of $0.85/lb: 380 × $0.85 = $323.00, with a 5-day ground transit that meets the deadline. Quote sent: $323.00.</p>
 <p><strong>Correct analysis:</strong></p>
-<p>*Step 1 — cubic volume and density check.* Volume = 48 × 40 × 60 = 115,200 in³ = 115,200 ÷ 1,728 = 66.67 ft³. Density = 380 lbs ÷ 66.67 ft³ = 5.70 lbs/ft³. At this density, foam packaging inserts fall in NMFC class ~175 (low-density, bulky commodity) rather than a denser class — this changes the per-pound LTL rate from the naive $0.85/lb (a mid-density-class rate) to a class-175 rate of roughly $1.35/lb.</p>
-<p>*Step 2 — DIM weight check for the air alternative.* If air freight were considered instead, DIM weight (domestic air divisor 166) = 115,200 ÷ 166 = 694.0 lbs, rounded to 694 lbs — nearly double the actual weight, because the shipment is bulky relative to its weight. Air would bill on 694 lbs, not 380 lbs.</p>
-<p>*Step 3 — reconciled quote.* Ground LTL at the correct class-175 rate: 380 × $1.35 = $513.00, still within the 5-day deadline, with a ground transit time of 4-5 business days. Air freight at DIM weight: 694 × $2.10/lb (air rate) = $1,457.40, with 1-2 day transit — unnecessary given the shipper&#x27;s 5-day window. <strong>Ground at the correct class is the right recommendation, but at $513.00, not the naive $323.00</strong> — a $190.00 (58.8%) understatement if quoted off the naive read.</p>
+<p><em>Step 1 — cubic volume and density check.</em> Volume = 48 × 40 × 60 = 115,200 in³ = 115,200 ÷ 1,728 = 66.67 ft³. Density = 380 lbs ÷ 66.67 ft³ = 5.70 lbs/ft³. At this density, foam packaging inserts fall in NMFC class ~175 (low-density, bulky commodity) rather than a denser class — this changes the per-pound LTL rate from the naive $0.85/lb (a mid-density-class rate) to a class-175 rate of roughly $1.35/lb.</p>
+<p><em>Step 2 — DIM weight check for the air alternative.</em> If air freight were considered instead, DIM weight (domestic air divisor 166) = 115,200 ÷ 166 = 694.0 lbs, rounded to 694 lbs — nearly double the actual weight, because the shipment is bulky relative to its weight. Air would bill on 694 lbs, not 380 lbs.</p>
+<p><em>Step 3 — reconciled quote.</em> Ground LTL at the correct class-175 rate: 380 × $1.35 = $513.00, still within the 5-day deadline, with a ground transit time of 4-5 business days. Air freight at DIM weight: 694 × $2.10/lb (air rate) = $1,457.40, with 1-2 day transit — unnecessary given the shipper&#x27;s 5-day window. <strong>Ground at the correct class is the right recommendation, but at $513.00, not the naive $323.00</strong> — a $190.00 (58.8%) understatement if quoted off the naive read.</p>
 <p><strong>Deliverable — quote email to shipper:</strong></p>
 <p>&quot;Quote for your palletized foam-insert shipment (48×40×60in, ~380 lbs, domestic ground):</p>
 <p>Based on the shipment&#x27;s dimensions, this freight classifies as NMFC class 175 (low-density/bulky), which is priced at $1.35/lb rather than a standard mid-density rate — bulky, lightweight freight is billed for the space it occupies, not just its scale weight. At 380 lbs and class 175, the ground LTL rate is $513.00, with a 4-5 business day transit that meets your 5-day deadline.</p>

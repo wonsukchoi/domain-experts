@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Craft Artist — Domain Experts</title>
 <meta name="description" content="Craft Artist AI agent skill: design expertise for pricing a handmade piece for retail.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Craft Artist — Domain Experts">
 <meta property="og:description" content="Craft Artist AI agent skill: design expertise for pricing a handmade piece for retail.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Craft Artist", "description": "Use when a task needs the judgment of a Craft Artist \u2014 pricing a handmade piece for retail, wholesale, or consignment, deciding whether to accept a gallery or boutique's terms, preparing a jury submission for a craft show, handling a wholesale account that stopped reordering, or repricing a line after a material-cost move.", "url": "https://domainexperts.dev/roles/craft-artist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Craft Artist", "item": "https://domainexperts.dev/roles/craft-artist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -107,8 +110,8 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Meg Mateo Ilasco, *Craft, Inc.: Turn Your Creative Hobby into a Business* (Chronicle Books, 2007) — source of the cost-times-two-times-two wholesale/retail pricing convention and the materials-plus-labor costing method.</li>
-<li>Kari Chapin, *The Handmade Marketplace* (Storey Publishing, 2009; 2nd ed. 2014) — wholesale, consignment, and craft-show-circuit practice, including line sheet structure and consignment agreement terms.</li>
+<li>Meg Mateo Ilasco, <em>Craft, Inc.: Turn Your Creative Hobby into a Business</em> (Chronicle Books, 2007) — source of the cost-times-two-times-two wholesale/retail pricing convention and the materials-plus-labor costing method.</li>
+<li>Kari Chapin, <em>The Handmade Marketplace</em> (Storey Publishing, 2009; 2nd ed. 2014) — wholesale, consignment, and craft-show-circuit practice, including line sheet structure and consignment agreement terms.</li>
 <li>American Craft Council (craftcouncil.org) — juried show structure and categories (ceramics, fiber, glass, jewelry, leather, metal, mixed media, paper, wood/furniture); jury-fee and booth-fee ranges cited as stated by ACC show applications, current program details verified against the ACC site at time of writing.</li>
 <li>Society of North American Goldsmiths (snagmetalsmith.org) and general metalsmithing-business practice — the spot-price repricing convention for artists working in precious metal.</li>
 <li>Etsy Seller Handbook and published fee schedule (etsy.com/seller-handbook, etsy.com/legal/fees) — marketplace listing fee, transaction fee, and payment-processing fee structure referenced in vocabulary and red flags.</li>

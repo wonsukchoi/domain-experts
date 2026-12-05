@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Library Assistant Clerical — Domain Experts</title>
 <meta name="description" content="Library Assistant Clerical AI agent skill: other expertise for running a circulation-desk shift (checkout, checkin, holds).">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Library Assistant Clerical — Domain Experts">
 <meta property="og:description" content="Library Assistant Clerical AI agent skill: other expertise for running a circulation-desk shift (checkout, checkin, holds).">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Library Assistant Clerical", "description": "Use when a task needs the judgment of a Library Assistant, Clerical \u2014 running a circulation-desk shift (checkout, checkin, holds), triaging a patron question into locate-it-yourself vs escalate-to-the-librarian, diagnosing a shelf-reading accuracy problem, or applying the fine/fee schedule to a dispute.", "url": "https://domainexperts.dev/roles/library-assistant-clerical/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Library Assistant Clerical", "item": "https://domainexperts.dev/roles/library-assistant-clerical/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -98,7 +101,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/library-assistant-clerical/references/vocabulary.md">references/vocabulary.md</a> — terms of art generalists misuse (call number vs. Cutter number, weeding, in-transit status, ready-reference vs. research question).</li>
 </ul>
 <h3>Sources</h3>
-<p>ALA-APA Library Support Staff Certification (LSSC) competency standards; *CREW: A Weeding Manual for Modern Libraries* (Texas State Library and Archives Commission) for the weeding-authority boundary this role defers upward; RUSA reference-behavior guidelines for the locate-vs-research triage line; common public-library hold-pickup-window practice (5-7 day windows are typical, not universal). Shelf-reading error-rate thresholds (2-3% target) are a stated practitioner heuristic common in public-library shelving-accuracy programs, not a single-source constant — local policy should set the exact figure. No direct practitioner review yet.</p>
+<p>ALA-APA Library Support Staff Certification (LSSC) competency standards; <em>CREW: A Weeding Manual for Modern Libraries</em> (Texas State Library and Archives Commission) for the weeding-authority boundary this role defers upward; RUSA reference-behavior guidelines for the locate-vs-research triage line; common public-library hold-pickup-window practice (5-7 day windows are typical, not universal). Shelf-reading error-rate thresholds (2-3% target) are a stated practitioner heuristic common in public-library shelving-accuracy programs, not a single-source constant — local policy should set the exact figure. No direct practitioner review yet.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/library-assistant-clerical/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

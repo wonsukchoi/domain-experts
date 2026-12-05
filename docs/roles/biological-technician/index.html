@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Biological Technician — Domain Experts</title>
 <meta name="description" content="Biological Technician AI agent skill: healthcare expertise for troubleshooting a failed assay or contaminated culture.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Biological Technician — Domain Experts">
 <meta property="og:description" content="Biological Technician AI agent skill: healthcare expertise for troubleshooting a failed assay or contaminated culture.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Biological Technician", "description": "Use when a task needs the judgment of a Biological Technician \u2014 troubleshooting a failed assay or contaminated culture, deciding whether a batch of lab data is trustworthy enough to report, auditing a bench's SOP/QC discipline, or diagnosing calibration and reagent-lot problems behind inconsistent results.", "url": "https://domainexperts.dev/roles/biological-technician/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Biological Technician", "item": "https://domainexperts.dev/roles/biological-technician/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -74,7 +77,7 @@
 <h3>Tools &amp; methods</h3>
 <ul>
 <li>ELN/LIMS (Benchling, LabArchives, STARLIMS) kept to ALCOA+ discipline — attributable, legible, contemporaneous, original, accurate.</li>
-<li>Biosafety cabinet, NSF/ANSI 49–certified annually and after any relocation, blower/filter service, or 12-month certification lapse; autoclave validated with *Geobacillus stearothermophilus* biological-indicator spore tests weekly at minimum, daily under heavy multi-load use.</li>
+<li>Biosafety cabinet, NSF/ANSI 49–certified annually and after any relocation, blower/filter service, or 12-month certification lapse; autoclave validated with <em>Geobacillus stearothermophilus</em> biological-indicator spore tests weekly at minimum, daily under heavy multi-load use.</li>
 <li>qPCR thermocycler (software-reported slope, efficiency, R² per standard curve); plate reader/spectrophotometer for A260/280 and A260/230 purity checks.</li>
 <li>Pipette fleet on a gravimetric calibration program, typically quarterly; an out-of-tolerance pipette is pulled from service and every result on it since last-good-cal is flagged.</li>
 <li>Chain-of-custody/sample log for regulated or clinical specimens, kept independent of the general ELN.</li>
@@ -114,12 +117,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>CDC/NIH, *Biosafety in Microbiological and Biomedical Laboratories (BMBL)*, 6th ed. — biosafety cabinet certification cadence and BSL work practice.</li>
-<li>NSF/ANSI 49-2024, *Biosafety Cabinetry: Design, Construction, Performance* — annual and event-triggered BSC certification requirements.</li>
+<li>CDC/NIH, <em>Biosafety in Microbiological and Biomedical Laboratories (BMBL)</em>, 6th ed. — biosafety cabinet certification cadence and BSL work practice.</li>
+<li>NSF/ANSI 49-2024, <em>Biosafety Cabinetry: Design, Construction, Performance</em> — annual and event-triggered BSC certification requirements.</li>
 <li>U.S. FDA, 21 CFR Part 58 — Good Laboratory Practice for Nonclinical Laboratory Studies; source for ALCOA+ documentation discipline and chain-of-custody expectations.</li>
-<li>ASM Press, *Clinical Microbiology Procedures Handbook*, 5th ed. — specimen handling, QC, and chain-of-custody discipline in a working bench lab.</li>
+<li>ASM Press, <em>Clinical Microbiology Procedures Handbook</em>, 5th ed. — specimen handling, QC, and chain-of-custody discipline in a working bench lab.</li>
 <li>Thermo Fisher Scientific (Gibco), &quot;Aseptic Laboratory Techniques and Safety in Cell Culture&quot; — aseptic technique and contamination-source taxonomy. https://www.thermofisher.com/us/en/home/references/gibco-cell-culture-basics/aseptic-technique.html</li>
-<li>Svec, Tichopad, Novosadova, Pfaffl &amp; Kubista, &quot;How good is a PCR efficiency estimate: Recommendations for precise and robust qPCR efficiency assessments,&quot; *Biomolecular Detection and Quantification*, 2015 — standard curve efficiency/R² acceptance criteria and pipetting-error propagation into apparent efficiency.</li>
+<li>Svec, Tichopad, Novosadova, Pfaffl &amp; Kubista, &quot;How good is a PCR efficiency estimate: Recommendations for precise and robust qPCR efficiency assessments,&quot; <em>Biomolecular Detection and Quantification</em>, 2015 — standard curve efficiency/R² acceptance criteria and pipetting-error propagation into apparent efficiency.</li>
 <li>CDC sterilization guidance on biological-indicator (spore test) frequency for steam sterilizers.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner sign-off yet on the role definition as a whole — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

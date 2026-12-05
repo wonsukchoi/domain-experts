@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Air Traffic Controller — Domain Experts</title>
 <meta name="description" content="Air Traffic Controller AI agent skill: operations expertise for sequencing and spacing arrivals/departures.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Air Traffic Controller — Domain Experts">
 <meta property="og:description" content="Air Traffic Controller AI agent skill: operations expertise for sequencing and spacing arrivals/departures.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Air Traffic Controller", "description": "Use when a task needs the judgment of an air traffic controller \u2014 sequencing and spacing arrivals/departures, resolving a projected loss of separation, applying wake-turbulence separation between mismatched aircraft categories, deciding when to query a read-back, or working a facility through a saturation/traffic-management event.", "url": "https://domainexperts.dev/roles/air-traffic-controller/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Air Traffic Controller", "item": "https://domainexperts.dev/roles/air-traffic-controller/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -82,7 +85,7 @@
 <p>Phraseology is standardized (per the order and the AIM), terse, and one instruction per transmission — no ad-libbed wording, because pilots and other controllers rely on exact phrasing to parse intent quickly under load. Every instruction that requires a specific read-back (altitude, heading, speed, runway assignment, hold-short, frequency change) states the requirement plainly and the controller listens to the full read-back before releasing the frequency to the next call, regardless of queue pressure. Tone stays flat and unhurried on frequency even during a high-workload internal state — audible urgency degrades the next pilot&#x27;s parsing accuracy. Escalation to a supervisor or another sector is a short, factual handoff of the specific constraint (&quot;need a hold, no room to sequence three arrivals behind this heavy&quot;), not a narrative.</p>
 <h3>Common failure modes</h3>
 <ul>
-<li><strong>Passive read-back acceptance</strong> — hearing that the pilot said *something* back without confirming it matches what was issued; this is the single most common way a communication error survives past the one checkpoint built to catch it.</li>
+<li><strong>Passive read-back acceptance</strong> — hearing that the pilot said <em>something</em> back without confirming it matches what was issued; this is the single most common way a communication error survives past the one checkpoint built to catch it.</li>
 <li><strong>Treating wake-turbulence separation as symmetric</strong> — applying the same minimum regardless of which aircraft is leading, when the required distance depends on the weight-category pairing, not just the gap.</li>
 <li><strong>Fire-and-forget instructions</strong> — issuing a vector or altitude change to resolve a conflict and moving attention elsewhere without re-projecting to confirm it actually opened the required gap.</li>
 <li><strong>Complacency at low traffic counts</strong> — fewer aircraft means less structural redundancy (fewer other controllers cross-monitoring the same picture, less routine scanning), which paradoxically makes a single missed detail more likely to go uncaught, not less.</li>
@@ -102,7 +105,7 @@
 <ul>
 <li>6 NM ÷ 140 kt × 60 = 2.57 min required.</li>
 </ul>
-<p>Deficit: 2.57 − 1.44 = 1.13 min short. At Citation 3JC&#x27;s current 190 kt, that deficit equals 1.13 min × 190 kt ÷ 60 ≈ 3.6 NM of missing track distance — meaning if nothing changes, the two aircraft will cross the threshold only about 6 − (1.13 × 140/60) ≈ 3.4 NM apart, nearly half the required wake minimum, despite the *current* gap looking comfortable.</p>
+<p>Deficit: 2.57 − 1.44 = 1.13 min short. At Citation 3JC&#x27;s current 190 kt, that deficit equals 1.13 min × 190 kt ÷ 60 ≈ 3.6 NM of missing track distance — meaning if nothing changes, the two aircraft will cross the threshold only about 6 − (1.13 × 140/60) ≈ 3.4 NM apart, nearly half the required wake minimum, despite the <em>current</em> gap looking comfortable.</p>
 <p><strong>Instruction issued (as transmitted):</strong></p>
 <p>&gt; &quot;Citation 3JC, fly heading one-nine-zero, vector for spacing, traffic a heavy Boeing 767 four miles ahead on final, wake turbulence advisory, expect turn back to final in two miles.&quot;</p>
 <p><strong>Read-back obtained and verified (hear-back):</strong></p>
@@ -116,7 +119,7 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>FAA Order JO 7110.65, *Air Traffic Control* — the governing separation-standard and phraseology order; radar/non-radar minima, wake-turbulence tables, and required-call phraseology all trace to it.</li>
+<li>FAA Order JO 7110.65, <em>Air Traffic Control</em> — the governing separation-standard and phraseology order; radar/non-radar minima, wake-turbulence tables, and required-call phraseology all trace to it.</li>
 <li>FAA Aeronautical Information Manual (AIM), §4-4 — pilot/controller read-back responsibilities and the required-elements list for mandatory read-backs.</li>
 <li>FAA domestic RVSM (Reduced Vertical Separation Minimum) implementation, effective January 2005 — basis for the 1,000 ft vertical minimum from FL290 through FL410.</li>
 <li>FAA/EUROCONTROL RECAT (wake turbulence recategorization) program, phased in at major U.S. airports beginning 2012 — reduces legacy Heavy/Large/Small separation distances at equipped facilities via finer weight/wingspan groupings.</li>

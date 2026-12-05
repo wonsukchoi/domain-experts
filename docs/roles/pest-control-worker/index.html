@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pest Control Worker — Domain Experts</title>
 <meta name="description" content="Pest Control Worker AI agent skill: operations expertise for diagnosing a pest or wood-destroying-organism (WDO) infestation.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Pest Control Worker — Domain Experts">
 <meta property="og:description" content="Pest Control Worker AI agent skill: operations expertise for diagnosing a pest or wood-destroying-organism (WDO) infestation.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Pest Control Worker", "description": "Use when a task needs the judgment of a licensed pest control technician/PCO \u2014 diagnosing a pest or wood-destroying-organism (WDO) infestation, calculating a legal termiticide or insecticide application rate, writing a WDO/NPMA-33 inspection report for a real estate transaction, deciding between trench-and-treat vs. rod injection vs. bait, or evaluating a termite retreatment/repair warranty claim.", "url": "https://domainexperts.dev/roles/pest-control-worker/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Pest Control Worker", "item": "https://domainexperts.dev/roles/pest-control-worker/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -97,10 +100,10 @@
 <p><strong>Naive read.</strong> A generalist technician treats the 125 accessible linear feet as &quot;the job,&quot; notes the 40 feet under the patio as &quot;inaccessible, not our fault,&quot; and closes the ticket as a completed retreatment.</p>
 <p><strong>Expert reasoning.</strong> A gap in the barrier isn&#x27;t a partial treatment, it&#x27;s an open door — termites route around whatever wasn&#x27;t treated. The 40 feet under the slab has to be treated by rod injection/drilling through the slab at the same finished rate per linear foot, not skipped. The joist damage is real but a PCO doesn&#x27;t scope structural repair; it gets referred to a structural evaluator and noted as observed-not-assessed on the record, keeping the retreatment guarantee (chemical) and any repair-guarantee question (structural) legally separate.</p>
 <p><strong>Application math.</strong></p>
-<p>*Trenchable section:* 125 ft × 4 ft depth × 0.4 gal/(ft·ft) = 200 gallons finished dilution.</p>
-<p>*Rod-injected section (same rate, different delivery):* 40 ft × 4 ft depth × 0.4 gal/(ft·ft) = 64 gallons finished dilution.</p>
-<p>*Total finished dilution:* 200 + 64 = 264 gallons.</p>
-<p>*Concentrate required at 0.08% finished, 9.1% AI concentrate:*</p>
+<p><em>Trenchable section:</em> 125 ft × 4 ft depth × 0.4 gal/(ft·ft) = 200 gallons finished dilution.</p>
+<p><em>Rod-injected section (same rate, different delivery):</em> 40 ft × 4 ft depth × 0.4 gal/(ft·ft) = 64 gallons finished dilution.</p>
+<p><em>Total finished dilution:</em> 200 + 64 = 264 gallons.</p>
+<p><em>Concentrate required at 0.08% finished, 9.1% AI concentrate:</em></p>
 <p>oz concentrate per gallon of finished dilution = (0.08 ÷ 9.1) × 128 oz/gal ≈ 1.13 oz/gal.</p>
 <p>264 gal × 1.13 oz/gal ≈ 298 oz ≈ 2.33 gallons of concentrate — just over one standard 2.5-gallon jug, so the technician orders a second partial container rather than stretching one jug thin to &quot;make it stretch,&quot; which would silently drop the finished % below label minimum.</p>
 <p><strong>Deliverable (service ticket, as filed):</strong></p>
@@ -121,7 +124,7 @@
 <ul>
 <li>FIFRA, 7 U.S.C. §136 et seq., specifically §12(a)(2)(G) (label-inconsistent use is unlawful) and §14 (civil/criminal penalty structure); state lead agencies (e.g., California DPR, Florida DACS, Texas Dept of Agriculture) enforce under FIFRA §23 cooperative agreements.</li>
 <li>EPA IPM principles (inspect/monitor → identify → threshold → least-hazardous control → evaluate); applied versions from university extension programs (UC Statewide IPM Program, Purdue and Ohio State urban entomology).</li>
-<li>*Mallis Handbook of Pest Control* (GIE Media/Questex, 11th+ ed.) — the standing industry reference text.</li>
+<li><em>Mallis Handbook of Pest Control</em> (GIE Media/Questex, 11th+ ed.) — the standing industry reference text.</li>
 <li>NPMA (National Pest Management Association) training materials and the NPMA-33 Wood Destroying Insect Inspection Report format; NPMA&#x27;s ACE (Associate Certified Entomologist) credential vs. ESA&#x27;s BCE (Board Certified Entomologist) credential.</li>
 <li>Bobby Corrigan (RMC Pest Management Consulting) — rodent inspection/monitoring protocols widely cited in NPMA training.</li>
 <li>Liquid termiticide label conventions (e.g., fipronil-based SC formulations) for finished-dilution ranges and the trench/rod linear-foot-per-foot-of-depth rate; sulfuryl fluoride (structural fumigation) clearance procedure. Product-specific figures vary by registration and state — verify against the label in hand, not this file, before any application.</li>

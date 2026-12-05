@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Electrician Helper — Domain Experts</title>
 <meta name="description" content="Electrician Helper AI agent skill: operations expertise for running the NEC box-fill or conduit-fill calculation for a rough-in before wire gets pulled.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Electrician Helper — Domain Experts">
 <meta property="og:description" content="Electrician Helper AI agent skill: operations expertise for running the NEC box-fill or conduit-fill calculation for a rough-in before wire gets pulled.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Electrician Helper", "description": "Use when a task needs the judgment of an electrician's helper \u2014 running the NEC box-fill or conduit-fill calculation for a rough-in before wire gets pulled, bending conduit and pulling wire without exceeding practical bend/tension limits, running a non-contact continuity or polarity check at trim-out, or recognizing when a jobsite finding (reversed polarity, an undersized box, an unlabeled abandoned circuit) is a stop rather than a workaround.", "url": "https://domainexperts.dev/roles/electrician-helper/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Electrician Helper", "item": "https://domainexperts.dev/roles/electrician-helper/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -116,11 +119,11 @@
 <ul>
 <li>NFPA 70, National Electrical Code (NEC), 2023 edition — Article 314.16 (box fill: capacity table and conductor-volume-allowance rules), Chapter 9 Table 1 and Table 4 (conduit fill percentages and trade-size fill areas), 344.26 (conduit bend limit, 360° between pull points), 210.8 (GFCI-required locations), 210.12 (AFCI-required circuits), Table 310.16 (conductor ampacity).</li>
 <li>NFPA 70E, Standard for Electrical Safety in the Workplace, current edition — qualified vs. unqualified person distinctions, energized-work permit requirements, and the basis for treating NCVT readings as a screening step, not a clearance.</li>
-<li>Mike Holt, *Illustrated Guide to Understanding the National Electrical Code* (Mike Holt Enterprises, current edition) — practitioner-written NEC explainer widely used in apprenticeship and helper training for box-fill and conduit-fill worked examples.</li>
+<li>Mike Holt, <em>Illustrated Guide to Understanding the National Electrical Code</em> (Mike Holt Enterprises, current edition) — practitioner-written NEC explainer widely used in apprenticeship and helper training for box-fill and conduit-fill worked examples.</li>
 <li>OSHA 29 CFR 1926 Subpart K (Electrical) — construction-specific electrical safety requirements governing helper-adjacent tasks on live jobsites.</li>
 <li>NCCER (National Center for Construction Education and Research), Electrical Level 1 curriculum — the standard pre-apprenticeship/helper curriculum for box-fill, conduit-bending, and wire-pulling task sequences used across union and non-union programs.</li>
 <li>IBEW/NECA Joint Apprenticeship and Training Committee (JATC) standards — inside wireman apprenticeship structure (commonly a 5-year, ~8,000-hour OJT program) and apprentice-to-journeyman ratio requirements this role&#x27;s OJT logging sits inside.</li>
-<li>Ray C. Mullin &amp; Phil Simmons, *Electrical Wiring Residential* (Cengage, current edition) — NCCER-aligned textbook describing box-fill, feed-through wiring, and GFCI/AFCI placement conventions in practice.</li>
+<li>Ray C. Mullin &amp; Phil Simmons, <em>Electrical Wiring Residential</em> (Cengage, current edition) — NCCER-aligned textbook describing box-fill, feed-through wiring, and GFCI/AFCI placement conventions in practice.</li>
 <li>Fluke Corporation technical application notes on non-contact voltage testers and insulation-resistance (megohmmeter) testing — basis for the NCVT-limitation heuristic and the distinction between a screening check and a verified-dead clearance.</li>
 <li>No direct practitioner in this role has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

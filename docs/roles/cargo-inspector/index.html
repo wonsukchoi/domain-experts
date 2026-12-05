@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Cargo Inspector — Domain Experts</title>
 <meta name="description" content="Cargo Inspector AI agent skill: operations expertise for reconciling a vessel draft survey against a shore tally within IMO tolerance.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Cargo Inspector — Domain Experts">
 <meta property="og:description" content="Cargo Inspector AI agent skill: operations expertise for reconciling a vessel draft survey against a shore tally within IMO tolerance.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Cargo Inspector", "description": "Use when a task needs the judgment of a Cargo Inspector \u2014 reconciling a vessel draft survey against a shore tally within IMO tolerance, calculating outturn quantity from tank ullage and temperature readings under API MPMS, verifying dangerous-goods segregation against the IMDG Code, checking a load's height and width against a route's bridge and tunnel clearances before departure, or documenting cargo condition and filing a letter of protest before custody transfers.", "url": "https://domainexperts.dev/roles/cargo-inspector/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Cargo Inspector", "item": "https://domainexperts.dev/roles/cargo-inspector/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -87,7 +90,7 @@
 <li>Overcorrecting after a missed shortage claim by filing a letter of protest on every routine variance within normal tolerance, which trains counterparties to discount the inspector&#x27;s protests when a real one matters.</li>
 </ul>
 <h3>Worked example</h3>
-<p>The bulk carrier *MV Example* is loading coal at a terminal berth under a charter party that specifies the bill-of-lading quantity is the draft-survey figure unless the variance from the shore tally exceeds 0.5%.</p>
+<p>The bulk carrier <em>MV Example</em> is loading coal at a terminal berth under a charter party that specifies the bill-of-lading quantity is the draft-survey figure unless the variance from the shore tally exceeds 0.5%.</p>
 <p><strong>Initial (pre-loading) draft survey</strong>, mean-of-means drafts read at 4.10 m, displacement from the vessel&#x27;s hydrostatic tables: 18,420.0 MT. Deductibles at initial survey (ship&#x27;s constant, fuel oil, fresh water, ballast aboard): 1,850.0 MT. Net initial displacement = 18,420.0 − 1,850.0 = <strong>16,570.0 MT</strong>.</p>
 <p><strong>Final (post-loading) draft survey</strong>, mean-of-means drafts read at 9.85 m, displacement from tables: 41,650.0 MT. During loading the vessel consumed 160.0 MT of bunkers (ballast unchanged), so deductibles at final survey: 1,850.0 − 160.0 = 1,690.0 MT. Net final displacement = 41,650.0 − 1,690.0 = <strong>39,960.0 MT</strong>.</p>
 <p><strong>Cargo loaded (draft-survey figure)</strong> = 39,960.0 − 16,570.0 = <strong>23,390.0 MT</strong>.</p>
@@ -109,7 +112,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/cargo-inspector/references/vocabulary.md">references/vocabulary.md</a> — load when a term in a survey report or certificate needs a precise definition.</li>
 </ul>
 <h3>Sources</h3>
-<p>API Manual of Petroleum Measurement Standards (MPMS), Chapter 3 (Tank Gauging) and related volume-correction-factor tables for converting observed tank volumes to a 60°F standard; UK P&amp;I Club, *Carefully to Carry* (2023 ed.), Chapter 16, &quot;Draught Surveys,&quot; for mean-of-means draft procedure, trim/density corrections, and the accepted accuracy tolerance for a properly conducted survey; IMO International Maritime Dangerous Goods (IMDG) Code segregation tables and the IMO Cargo Securing Manual (CSS Code) requirements for lashing and stowage; 49 CFR Part 393, Subpart I (Protection Against Shifting and Falling Cargo), §393.106, for the aggregate working-load-limit rule (combined tiedown WLL at least half the secured article&#x27;s weight) referenced as the cross-mode securement heuristic; National Association of Marine Surveyors (NAMS) and Society of Accredited Marine Surveyors (SAMS) certification standards for the cargo-survey specialization and professional practice norms. Figures in the worked example (drafts, displacements, deductibles, residue dimensions) are constructed for reconciling arithmetic and are not a specific historical survey — apply the vessel&#x27;s own hydrostatic tables and the current-edition standards before certifying an actual cargo figure.</p>
+<p>API Manual of Petroleum Measurement Standards (MPMS), Chapter 3 (Tank Gauging) and related volume-correction-factor tables for converting observed tank volumes to a 60°F standard; UK P&amp;I Club, <em>Carefully to Carry</em> (2023 ed.), Chapter 16, &quot;Draught Surveys,&quot; for mean-of-means draft procedure, trim/density corrections, and the accepted accuracy tolerance for a properly conducted survey; IMO International Maritime Dangerous Goods (IMDG) Code segregation tables and the IMO Cargo Securing Manual (CSS Code) requirements for lashing and stowage; 49 CFR Part 393, Subpart I (Protection Against Shifting and Falling Cargo), §393.106, for the aggregate working-load-limit rule (combined tiedown WLL at least half the secured article&#x27;s weight) referenced as the cross-mode securement heuristic; National Association of Marine Surveyors (NAMS) and Society of Accredited Marine Surveyors (SAMS) certification standards for the cargo-survey specialization and professional practice norms. Figures in the worked example (drafts, displacements, deductibles, residue dimensions) are constructed for reconciling arithmetic and are not a specific historical survey — apply the vessel&#x27;s own hydrostatic tables and the current-edition standards before certifying an actual cargo figure.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/cargo-inspector/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

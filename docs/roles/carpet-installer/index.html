@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Carpet Installer — Domain Experts</title>
 <meta name="description" content="Carpet Installer AI agent skill: operations expertise for testing a slab for moisture before glue-down.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Carpet Installer — Domain Experts">
 <meta property="og:description" content="Carpet Installer AI agent skill: operations expertise for testing a slab for moisture before glue-down.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Carpet Installer", "description": "Use when a task needs the judgment of a carpet installer \u2014 testing a slab for moisture before glue-down, laying out seam and pattern-match placement for a room wider than the goods roll, deciding stretch-in vs direct-glue method, diagnosing a wrinkled or peaking installation, or pricing a moisture-mitigation or re-stretch change order.", "url": "https://domainexperts.dev/roles/carpet-installer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Carpet Installer", "item": "https://domainexperts.dev/roles/carpet-installer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -110,12 +113,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Carpet and Rug Institute, *CRI 104: Standard for Installation of Commercial Carpet* — power-stretch procedure, seam and tackless-strip specification.</li>
-<li>Carpet and Rug Institute, *CRI 105: Standard for Installation of Residential Carpet* — cushion-seam offset rule, power-stretch and knee-kicker roles.</li>
-<li>ASTM F1869, *Standard Test Method for Measuring Moisture Vapor Emission Rate of Concrete Subfloor Using Anhydrous Calcium Chloride* — the calcium chloride test protocol and location count cited in the worked example.</li>
-<li>ASTM F2170, *Standard Test Method for Determining Relative Humidity in Concrete Floor Slabs Using In Situ Probes* — the RH probe method and 40%-depth reading.</li>
+<li>Carpet and Rug Institute, <em>CRI 104: Standard for Installation of Commercial Carpet</em> — power-stretch procedure, seam and tackless-strip specification.</li>
+<li>Carpet and Rug Institute, <em>CRI 105: Standard for Installation of Residential Carpet</em> — cushion-seam offset rule, power-stretch and knee-kicker roles.</li>
+<li>ASTM F1869, <em>Standard Test Method for Measuring Moisture Vapor Emission Rate of Concrete Subfloor Using Anhydrous Calcium Chloride</em> — the calcium chloride test protocol and location count cited in the worked example.</li>
+<li>ASTM F2170, <em>Standard Test Method for Determining Relative Humidity in Concrete Floor Slabs Using In Situ Probes</em> — the RH probe method and 40%-depth reading.</li>
 <li>Adhesive manufacturers&#x27; data sheets (commonly cross-referencing ASTM F710&#x27;s 3 lb MVER / 75% RH thresholds) — the specific pass/fail limits an installer checks a test result against; a given adhesive&#x27;s own sheet always governs over the general threshold.</li>
-<li>Certified Floorcovering Installers (CFI), *Carpet Training Student Book* — power-stretcher technique, knee-kicker-as-positioning-tool distinction, extension-tube use on wide rooms.</li>
+<li>Certified Floorcovering Installers (CFI), <em>Carpet Training Student Book</em> — power-stretcher technique, knee-kicker-as-positioning-tool distinction, extension-tube use on wide rooms.</li>
 <li>No direct carpet installer practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/carpet-installer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

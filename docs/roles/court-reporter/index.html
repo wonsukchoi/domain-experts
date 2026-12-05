@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Court Reporter — Domain Experts</title>
 <meta name="description" content="Court Reporter AI agent skill: legal expertise for producing a realtime or CART feed during a deposition or trial.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Court Reporter — Domain Experts">
 <meta property="og:description" content="Court Reporter AI agent skill: legal expertise for producing a realtime or CART feed during a deposition or trial.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Court Reporter", "description": "Use when a task needs the judgment of a Court Reporter \u2014 producing a realtime or CART feed during a deposition or trial, triaging a QC pass on a draft transcript before certification, drafting or applying an errata sheet under FRCP 30(e), reading back testimony from steno notes on a judge's request, or handling a sealed-record or in-camera confidentiality flag.", "url": "https://domainexperts.dev/roles/court-reporter/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Court Reporter", "item": "https://domainexperts.dev/roles/court-reporter/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -96,7 +99,7 @@
 <p><strong>Reporter&#x27;s actual triage:</strong> A blended accuracy percentage is the wrong question for a certified transcript — the transcript has to reach 100% before signature regardless of the starting percentage, so what matters is which of the 61 flags are self-evidently broken (low risk, fixed in the normal proofing pass) versus which ones silently resolved to grammatically valid but wrong text (high risk — these are the ones that could ship uncaught). Breaking down the 61:</p>
 <ul>
 <li><strong>47 non-substantive</strong> — untranslated steno outlines from brief conflicts on a witness&#x27;s surname (&quot;Kowalczyk&quot;) and a recurring technical term not yet in the case dictionary. These render visibly broken in the draft (e.g., a raw phonetic outline instead of a word) and are self-flagging in any proofing pass.</li>
-<li><strong>14 substantive</strong> — resolved-but-wrong words or omissions that read as normal, grammatically valid text. Example: the draft read *&quot;the defendant will remove the fence&quot;* where the audio backup and notes confirm the witness said *&quot;the defendant won&#x27;t remove the fence&quot;* — a dropped contraction that completely reverses the testimony&#x27;s meaning and would not be caught without a line-by-line audio cross-check.</li>
+<li><strong>14 substantive</strong> — resolved-but-wrong words or omissions that read as normal, grammatically valid text. Example: the draft read <em>&quot;the defendant will remove the fence&quot;</em> where the audio backup and notes confirm the witness said <em>&quot;the defendant won&#x27;t remove the fence&quot;</em> — a dropped contraction that completely reverses the testimony&#x27;s meaning and would not be caught without a line-by-line audio cross-check.</li>
 </ul>
 <p>47 + 14 = 61, confirming the QC count reconciles. The <strong>substantive error rate is 14 / 4,400 = 0.32%</strong> — small as a percentage, but every one of the 14 is a meaning-changing error that has to hit zero before certification; the 47 non-substantive flags get logged as a dictionary-update backlog for the witness&#x27;s name and the recurring term, not treated as urgent for this transcript.</p>
 <p><strong>Deliverable — QC correction log excerpt submitted with the transcript:</strong></p>

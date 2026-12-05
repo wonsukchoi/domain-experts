@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Entertainment Recreation Manager — Domain Experts</title>
 <meta name="description" content="Entertainment Recreation Manager AI agent skill: operations expertise for planning attraction/facility capacity against attendance forecasts.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Entertainment Recreation Manager — Domain Experts">
 <meta property="og:description" content="Entertainment Recreation Manager AI agent skill: operations expertise for planning attraction/facility capacity against attendance forecasts.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Entertainment Recreation Manager", "description": "Use when a task needs the judgment of an Entertainment and Recreation Manager (theme park, arena, recreation facility, tour operation) \u2014 planning attraction/facility capacity against attendance forecasts, evaluating a guest safety or ride-operations decision, pricing admission/season-pass programs, or managing seasonal staffing and weather-driven demand swings.", "url": "https://domainexperts.dev/roles/entertainment-recreation-manager/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Entertainment Recreation Manager", "item": "https://domainexperts.dev/roles/entertainment-recreation-manager/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -92,10 +95,10 @@
 <p><strong>Situation:</strong> A theme park&#x27;s flagship coaster has a certified wind-speed operating limit of 35 mph sustained. On a holiday Saturday with a forecast 3-day advance sale of 8,200 tickets (vs. a typical Saturday of 5,100), afternoon winds are forecast to approach 30-38 mph with gusts, and park leadership is under pressure to keep the coaster running as long as possible given the unusually high attendance and the guest disappointment a shutdown would cause.</p>
 <p><strong>Reasoning:</strong></p>
 <ol>
-<li>*Non-negotiable check first:* the coaster&#x27;s manufacturer-certified limit is 35 mph sustained, independent of attendance or revenue considerations — this is confirmed with the ride&#x27;s current inspection documentation and manufacturer operating manual, not renegotiated based on the day&#x27;s ticket sales.</li>
-<li>*Real-time monitoring plan:* rather than a single go/no-go decision made once in the morning, the plan is continuous wind monitoring with a defined shutdown trigger at sustained 35 mph or gusts exceeding the posted gust threshold, checked at 15-minute intervals starting when forecast conditions approach 80% of the limit (28 mph) — this avoids both premature shutdown on a forecast that doesn&#x27;t materialize and delayed shutdown once the actual limit is reached.</li>
-<li>*Revenue-concentration-driven contingency:* given the 8,200 advance sale (61% above typical Saturday), the park activates its holiday-peak contingency plan specifically for this day — additional indoor/covered attraction capacity, extended hours on wind-unaffected rides, and a pre-communicated flexible same-day-rebooking policy for guests specifically holding the flagship coaster&#x27;s virtual queue reservation, rather than relying on the standard (non-peak) weather contingency plan sized for an average day.</li>
-<li>*Staffing check:* the elevated attendance forecast triggers the rolling staffing plan to add supervisory coverage specifically at the coaster&#x27;s queue/loading area (crowd management if lines back up from wind-related intermittent closures) rather than assuming the standard staffing level, set weeks ago against average-Saturday attendance, is adequate for this specific day.</li>
+<li><em>Non-negotiable check first:</em> the coaster&#x27;s manufacturer-certified limit is 35 mph sustained, independent of attendance or revenue considerations — this is confirmed with the ride&#x27;s current inspection documentation and manufacturer operating manual, not renegotiated based on the day&#x27;s ticket sales.</li>
+<li><em>Real-time monitoring plan:</em> rather than a single go/no-go decision made once in the morning, the plan is continuous wind monitoring with a defined shutdown trigger at sustained 35 mph or gusts exceeding the posted gust threshold, checked at 15-minute intervals starting when forecast conditions approach 80% of the limit (28 mph) — this avoids both premature shutdown on a forecast that doesn&#x27;t materialize and delayed shutdown once the actual limit is reached.</li>
+<li><em>Revenue-concentration-driven contingency:</em> given the 8,200 advance sale (61% above typical Saturday), the park activates its holiday-peak contingency plan specifically for this day — additional indoor/covered attraction capacity, extended hours on wind-unaffected rides, and a pre-communicated flexible same-day-rebooking policy for guests specifically holding the flagship coaster&#x27;s virtual queue reservation, rather than relying on the standard (non-peak) weather contingency plan sized for an average day.</li>
+<li><em>Staffing check:</em> the elevated attendance forecast triggers the rolling staffing plan to add supervisory coverage specifically at the coaster&#x27;s queue/loading area (crowd management if lines back up from wind-related intermittent closures) rather than assuming the standard staffing level, set weeks ago against average-Saturday attendance, is adequate for this specific day.</li>
 </ol>
 <p><strong>Deliverable (day-of operations brief excerpt):</strong> &quot;Flagship coaster: certified limit 35 mph sustained — no exceptions regardless of attendance. Monitoring at 15-min intervals from 28 mph forecast onset; automatic hold at 35 mph sustained or gust threshold, resume only on 2 consecutive readings back in range. Holiday-peak contingency ACTIVE (8,200 advance sales, +61% vs. typical Saturday): indoor capacity opened, extended hours on 4 wind-unaffected attractions, virtual-queue holders for flagship coaster get automatic same-day rebooking priority if a hold occurs. Added 2 supervisors to coaster queue area for crowd management, beyond standard Saturday staffing plan.&quot;</p>
 <h3>Sources</h3>

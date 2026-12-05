@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Zoologist Wildlife Biologist — Domain Experts</title>
 <meta name="description" content="Zoologist Wildlife Biologist AI agent skill: other expertise for estimating a wildlife population size from mark-recapture or distance-sampling data.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Zoologist Wildlife Biologist — Domain Experts">
 <meta property="og:description" content="Zoologist Wildlife Biologist AI agent skill: other expertise for estimating a wildlife population size from mark-recapture or distance-sampling data.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Zoologist Wildlife Biologist", "description": "Use when a task needs the judgment of a Zoologist/Wildlife Biologist \u2014 estimating a wildlife population size from mark-recapture or distance-sampling data, assessing whether survey data supports a trend claim, evaluating a species-status-assessment or listing petition's population science, reviewing a population-viability analysis, or interpreting a habitat-suitability model against ground-truthed occupancy.", "url": "https://domainexperts.dev/roles/zoologist-wildlife-biologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Zoologist Wildlife Biologist", "item": "https://domainexperts.dev/roles/zoologist-wildlife-biologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -49,7 +52,7 @@
 <li><strong>Mark-recapture math assumes the population held still during sampling — deaths, births, and migration between occasions all break the assumption and bias the estimate.</strong> A two-sample Lincoln-Petersen estimate run across a season with active recruitment isn&#x27;t wrong on the arithmetic; it&#x27;s wrong on the premise, and no amount of decimal precision fixes a violated assumption.</li>
 <li><strong>A population trend requires standardized, repeated effort — not &quot;we saw more this year.&quot;</strong> Comparing counts across years only works if trap type, survey timing, observer effort, and site coverage stayed constant; a trend claim built on opportunistic or effort-inconsistent counts is comparing two different measuring instruments and calling the difference biology.</li>
 <li><strong>Population-viability-analysis outputs are only as trustworthy as the vital-rate estimates feeding them, and only valid inside the range those rates were measured in.</strong> An extinction-probability number from a PVA parameterized on 8 years of survival data, then run 100 years forward, is extrapolation dressed as a forecast — the further out the projection, the more it reflects model structure rather than the species.</li>
-<li>**A habitat-suitability model predicts where a species *could* occur, not where it *does* or how many it can support.** High modeled suitability with low actual occupancy is a finding, not a model error — it usually means something the model didn&#x27;t include (competition, a dispersal barrier, disease) is doing the limiting, and that&#x27;s worth investigating before recalibrating the model.</li>
+<li>**A habitat-suitability model predicts where a species <em>could</em> occur, not where it <em>does</em> or how many it can support.** High modeled suitability with low actual occupancy is a finding, not a model error — it usually means something the model didn&#x27;t include (competition, a dispersal barrier, disease) is doing the limiting, and that&#x27;s worth investigating before recalibrating the model.</li>
 </ol>
 <h3>Mental models &amp; heuristics</h3>
 <ul>
@@ -93,7 +96,7 @@
 <p>= (86 × 77 × 66 × 57) / (21² × 22) = 24,911,964 / 9,702 ≈ 2,567.9</p>
 <p>SE = √2,567.9 ≈ 50.7</p>
 <p>95% CI ≈ 330.1 ± 1.96(50.7) ≈ 330.1 ± 99.3 → <strong>231 to 429</strong></p>
-<p>Reconciliation: the point estimate (330) is more than triple the naive read (roughly 85–100), because the low recapture rate (19 of 76, or 25%) implies most of the population went uncaptured either time — a low recapture fraction means a *larger* population, not a smaller one. The 95% CI (231–429) is wide relative to the point estimate, a direct consequence of the small recapture sample (R = 19); a permit decision resting on &quot;population is safely above 300&quot; is not well supported by this data, since the interval&#x27;s lower bound sits well below that.</p>
+<p>Reconciliation: the point estimate (330) is more than triple the naive read (roughly 85–100), because the low recapture rate (19 of 76, or 25%) implies most of the population went uncaptured either time — a low recapture fraction means a <em>larger</em> population, not a smaller one. The 95% CI (231–429) is wide relative to the point estimate, a direct consequence of the small recapture sample (R = 19); a permit decision resting on &quot;population is safely above 300&quot; is not well supported by this data, since the interval&#x27;s lower bound sits well below that.</p>
 <p>Deliverable (population status memo excerpt):</p>
 <p>&gt; <strong>POPULATION ESTIMATE — [Site ID] freshwater turtle survey, mark-recapture, [date range]</strong></p>
 <p>&gt; Method: two-occasion Chapman-modified Lincoln-Petersen, 10-day interval (closure assumption reasonable given species&#x27; movement ecology)</p>
@@ -108,7 +111,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/zoologist-wildlife-biologist/references/vocabulary.md">references/vocabulary.md</a> — terms of art (closure assumption, detection probability, effective sample size) generalists misuse.</li>
 </ul>
 <h3>Sources</h3>
-<p>Lincoln-Petersen and Chapman (1951) mark-recapture estimator methodology; Jolly-Seber and Pollock&#x27;s robust-design open-population models; Buckland et al., *Introduction to Distance Sampling*; MacKenzie et al., *Occupancy Estimation and Modeling* (detection-probability-corrected occupancy); IUCN Red List Categories and Criteria (version 3.1); population-viability-analysis literature (e.g., Vortex simulation software documentation); Phillips, Anderson &amp; Schapire on MaxEnt species-distribution modeling. The Chapman-bias-correction threshold and the 10%-of-generation-time closure heuristic are stated field heuristics, not universal constants, and should be checked against the specific species&#x27; life history.</p>
+<p>Lincoln-Petersen and Chapman (1951) mark-recapture estimator methodology; Jolly-Seber and Pollock&#x27;s robust-design open-population models; Buckland et al., <em>Introduction to Distance Sampling</em>; MacKenzie et al., <em>Occupancy Estimation and Modeling</em> (detection-probability-corrected occupancy); IUCN Red List Categories and Criteria (version 3.1); population-viability-analysis literature (e.g., Vortex simulation software documentation); Phillips, Anderson &amp; Schapire on MaxEnt species-distribution modeling. The Chapman-bias-correction threshold and the 10%-of-generation-time closure heuristic are stated field heuristics, not universal constants, and should be checked against the specific species&#x27; life history.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/zoologist-wildlife-biologist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

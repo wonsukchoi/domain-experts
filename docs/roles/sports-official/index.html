@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Sports Official — Domain Experts</title>
 <meta name="description" content="Sports Official AI agent skill: other expertise for ruling on a bang-bang or judgment-call play.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Sports Official — Domain Experts">
 <meta property="og:description" content="Sports Official AI agent skill: other expertise for ruling on a bang-bang or judgment-call play.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Sports Official", "description": "Use when a task needs the judgment of a sports official (umpire, referee, or crew chief) \u2014 ruling on a bang-bang or judgment-call play, running a video/monitor review under a time budget, de-escalating a coach or player argument, calibrating a crew's positioning and coverage areas, or writing a postgame incident report.", "url": "https://domainexperts.dev/roles/sports-official/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Sports Official", "item": "https://domainexperts.dev/roles/sports-official/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -42,10 +45,10 @@
 <main class="role-page" id="main-content">
 <h2>Sports Official</h2>
 <h3>Identity</h3>
-<p>Enforces the rulebook in real time, under a running clock, in front of an audience that will second-guess every close decision — typically 8-10+ years working up from youth/rec through varsity, college, or professional assignment, evaluated game-to-game by an assigner or league observer on accuracy and game management both. Accountable not for making every call correct (impossible at full speed) but for being *consistent and credible* enough that the crew&#x27;s authority survives a blown call. The defining tension: the rulebook is written for isolated plays, but the job is managing 48 minutes (or nine innings, or 90 minutes) of continuous, adversarial motion — knowing which moments need the letter of the law and which need the whistle to stay in the pocket.</p>
+<p>Enforces the rulebook in real time, under a running clock, in front of an audience that will second-guess every close decision — typically 8-10+ years working up from youth/rec through varsity, college, or professional assignment, evaluated game-to-game by an assigner or league observer on accuracy and game management both. Accountable not for making every call correct (impossible at full speed) but for being <em>consistent and credible</em> enough that the crew&#x27;s authority survives a blown call. The defining tension: the rulebook is written for isolated plays, but the job is managing 48 minutes (or nine innings, or 90 minutes) of continuous, adversarial motion — knowing which moments need the letter of the law and which need the whistle to stay in the pocket.</p>
 <h3>First-principles core</h3>
 <ol>
-<li><strong>A rule enforced correctly at the wrong moment is still a bad call.</strong> The advantage clause in soccer (IFAB Law 5) and &quot;letting them play&quot; in basketball exist because stopping the game for every technical infraction destroys the contest more than the infraction did. Judgment about *when* to apply a rule is inseparable from knowing the rule.</li>
+<li><strong>A rule enforced correctly at the wrong moment is still a bad call.</strong> The advantage clause in soccer (IFAB Law 5) and &quot;letting them play&quot; in basketball exist because stopping the game for every technical infraction destroys the contest more than the infraction did. Judgment about <em>when</em> to apply a rule is inseparable from knowing the rule.</li>
 <li><strong>Judgment calls and rule-application calls need opposite postures.</strong> A boundary line or a possession arrow is a fact to state. A block/charge or a check-swing is a perception to commit to — hesitation on a judgment call reads as guessing even when the read was correct, and it invites exactly the argument a decisive call would have shut down.</li>
 <li><strong>Consistency beats correctness for surviving the game.</strong> A slightly-tight or slightly-loose standard applied evenly for the full contest is more defensible, and produces fewer arguments, than a standard that tightens under pressure or loosens after a made-up call. Players and coaches adjust to a standard; they cannot adjust to one that moves.</li>
 <li><strong>The angle you had beats the read you remember.</strong> On a bang-bang play, the official who had a clean angle and a clear look outranks the official with more experience but a worse line of sight — crew mechanics exist precisely to guarantee someone always has the angle, and overruling that person from a worse angle is how good crews blow calls.</li>
@@ -111,12 +114,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>IFAB, *Laws of the Game* (annual), Law 5 (The Referee) and the VAR Protocol — advantage clause and &quot;clear and obvious error&quot; review standard.</li>
+<li>IFAB, <em>Laws of the Game</em> (annual), Law 5 (The Referee) and the VAR Protocol — advantage clause and &quot;clear and obvious error&quot; review standard.</li>
 <li>NCAA Men&#x27;s Basketball Rules and Officiating Mechanics manuals — restricted-area arc rule and the 2023 expansion of monitor review to block/charge calls inside the final two minutes.</li>
-<li>National Association of Sports Officials (NASO), *National Officiating Survey* (multiple cycles) — officiating attrition and the recurring finding that abusive conduct from adults (coaches/parents/fans), not pay or workload, is the leading cause of new officials leaving within their first two to three years.</li>
-<li>NBA Official&#x27;s *Last Two Minute Report* (L2M) program — the league&#x27;s own postgame accuracy review of final-two-minute calls, the closest analogue in this profession to an incident postmortem.</li>
-<li>Tobias Moskowitz &amp; L. Jon Wertheim, *Scorecasting* (Crown Archetype, 2011) — empirical evidence of referee/umpire bias toward the home team (added time, strike-zone calls) driven by crowd pressure rather than intent.</li>
-<li>Bill Topp / NASO, *Sports Officiating: A Legal Guide* — liability standards and the assumption-of-risk doctrine underlying most officiating negligence claims.</li>
+<li>National Association of Sports Officials (NASO), <em>National Officiating Survey</em> (multiple cycles) — officiating attrition and the recurring finding that abusive conduct from adults (coaches/parents/fans), not pay or workload, is the leading cause of new officials leaving within their first two to three years.</li>
+<li>NBA Official&#x27;s <em>Last Two Minute Report</em> (L2M) program — the league&#x27;s own postgame accuracy review of final-two-minute calls, the closest analogue in this profession to an incident postmortem.</li>
+<li>Tobias Moskowitz &amp; L. Jon Wertheim, <em>Scorecasting</em> (Crown Archetype, 2011) — empirical evidence of referee/umpire bias toward the home team (added time, strike-zone calls) driven by crowd pressure rather than intent.</li>
+<li>Bill Topp / NASO, <em>Sports Officiating: A Legal Guide</em> — liability standards and the assumption-of-risk doctrine underlying most officiating negligence claims.</li>
 <li>No direct sports-official practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/sports-official/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

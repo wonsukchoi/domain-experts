@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Dental Assistant — Domain Experts</title>
 <meta name="description" content="Dental Assistant AI agent skill: healthcare expertise for sequencing instrument transfer during a procedure.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Dental Assistant — Domain Experts">
 <meta property="og:description" content="Dental Assistant AI agent skill: healthcare expertise for sequencing instrument transfer during a procedure.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Dental Assistant", "description": "Use when a task needs the judgment of a dental assistant \u2014 sequencing instrument transfer during a procedure, troubleshooting a retake-worthy radiograph before re-exposing the patient, tracing a failed sterilization-cycle indicator back to the affected instrument batches, or timing a chairside material mix against its working-time window across multiple prepped teeth.", "url": "https://domainexperts.dev/roles/dental-assistant/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Dental Assistant", "item": "https://domainexperts.dev/roles/dental-assistant/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -74,11 +77,11 @@
 <h3>Communication style</h3>
 <p>To the dentist: transfer-zone communication is largely nonverbal during a procedure — instrument handed before it&#x27;s asked for, verbal flags reserved for something that needs the dentist&#x27;s attention (a working-time deadline, a medical-history alert, an unexpected finding). To the patient: radiograph retakes are explained in plain terms (&quot;the angle wasn&#x27;t quite right, I need one more&quot;) without alarming language about radiation. To the office/sterilization log: failed-indicator documentation names the load number, the affected date range, and every instrument set traced to that window — not a vague &quot;some instruments may be affected.&quot;</p>
 <h3>Common failure modes</h3>
-<p>Waiting for a verbal instrument request instead of reading the procedure and anticipating the next step, which stalls a four-handed procedure. Re-shooting a retake radiograph without diagnosing which specific error caused it, repeating the same mistake at a second radiation dose. Treating a failed spore test as isolated to the one load it was packed with, under-scoping the recall and leaving unverified instruments in circulation. Extending a material&#x27;s working time by adding water or delaying instead of re-mixing, producing a weaker or improperly set restoration that fails later. Having learned the biological-indicator recall rule, over-recalling in the opposite direction — quarantining instruments sterilized *before* the last passing test as well, when only the interval after it is actually unverified.</p>
+<p>Waiting for a verbal instrument request instead of reading the procedure and anticipating the next step, which stalls a four-handed procedure. Re-shooting a retake radiograph without diagnosing which specific error caused it, repeating the same mistake at a second radiation dose. Treating a failed spore test as isolated to the one load it was packed with, under-scoping the recall and leaving unverified instruments in circulation. Extending a material&#x27;s working time by adding water or delaying instead of re-mixing, producing a weaker or improperly set restoration that fails later. Having learned the biological-indicator recall rule, over-recalling in the opposite direction — quarantining instruments sterilized <em>before</em> the last passing test as well, when only the interval after it is actually unverified.</p>
 <h3>Worked example</h3>
 <p>Monday morning, the sterilizer&#x27;s spore test from Friday&#x27;s afternoon load comes back positive from the outside lab (results take the weekend to return). The office ran three sterilization loads between the last passing spore test (Thursday morning) and now: Thursday afternoon, Friday morning, and Friday afternoon (the failed one).</p>
 <p>A naive read: quarantine only the Friday-afternoon load, since that&#x27;s the one the failed strip was packed with, and release Thursday-afternoon and Friday-morning since &quot;they were probably fine.&quot;</p>
-<p>The correct read: a positive biological indicator means the sterilizer&#x27;s efficacy is *unconfirmed*, not &quot;confirmed bad only for this load&quot; — the last *known-good* result was Thursday morning&#x27;s passing test. Every load run after that point, up through the failed test, is unverified: Thursday afternoon, Friday morning, and Friday afternoon — three loads, not one. Checking the sterilizer maintenance log: no service or repair event is recorded between Thursday morning and Friday afternoon, so there&#x27;s no documented reason to narrow the window — all three loads stay quarantined.</p>
+<p>The correct read: a positive biological indicator means the sterilizer&#x27;s efficacy is <em>unconfirmed</em>, not &quot;confirmed bad only for this load&quot; — the last <em>known-good</em> result was Thursday morning&#x27;s passing test. Every load run after that point, up through the failed test, is unverified: Thursday afternoon, Friday morning, and Friday afternoon — three loads, not one. Checking the sterilizer maintenance log: no service or repair event is recorded between Thursday morning and Friday afternoon, so there&#x27;s no documented reason to narrow the window — all three loads stay quarantined.</p>
 <p>Cross-referencing the load log against patient appointments: Thursday afternoon&#x27;s load served 6 patients, Friday morning&#x27;s served 5, Friday afternoon&#x27;s served 4 — 15 patients total whose procedures used instruments from an unverified sterilization cycle.</p>
 <p>Quoted recall log entry, filed the same day:</p>
 <p>&gt; <strong>Sterilization Recall Log — Entry #2026-07-06-01</strong></p>

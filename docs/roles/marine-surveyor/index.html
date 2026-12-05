@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Marine Surveyor — Domain Experts</title>
 <meta name="description" content="Marine Surveyor AI agent skill: engineering expertise for running a pre-purchase condition survey with ultrasonic thickness gauging (UTG).">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Marine Surveyor — Domain Experts">
 <meta property="og:description" content="Marine Surveyor AI agent skill: engineering expertise for running a pre-purchase condition survey with ultrasonic thickness gauging (UTG).">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Marine Surveyor", "description": "Use when a task needs the judgment of a Marine Surveyor \u2014 running a pre-purchase condition survey with ultrasonic thickness gauging (UTG) against classification-society renewal minimums, conducting a P\u0026I club condition/loss-prevention survey, reviewing a vessel's class and statutory certificate status for overdue recommendations before a sale or charter, investigating hull or cargo damage for an insurer's claim, or checking load-line freeboard compliance before departure. Distinct from a marine engineer/naval architect (sets the original design numbers) and a cargo inspector (measures cargo quantity/condition at custody transfer) \u2014 this role inspects an existing vessel's structure, machinery, and equipment against the rules those numbers were built to and signs the report that becomes the record.", "url": "https://domainexperts.dev/roles/marine-surveyor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Marine Surveyor", "item": "https://domainexperts.dev/roles/marine-surveyor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -91,7 +94,7 @@
 <li><strong>Overcorrection after missing one below-minimum reading</strong> — subsequently flagging every reading within a few tenths of a millimeter of the minimum as a mandatory renewal, regardless of whether it&#x27;s general wastage with years of remaining margin or an isolated point.</li>
 </ul>
 <h3>Worked example</h3>
-<p><strong>Situation.</strong> Pre-purchase condition survey commissioned by a prospective buyer on MV *Handysize 32*, a 32,000 DWT bulk carrier built 2011 (age 15 years at survey), classed ABS. The vessel is inside the due window for Special Survey No. 3 but the survey has not yet been completed by the current owner. Buyer&#x27;s surveyor conducts UTG on bottom shell plating, strake B amidships (approved midship section: as-built thickness 16.0 mm; ABS rule minimum renewal thickness for this scantling, per the vessel&#x27;s class-approved drawings: 12.4 mm — an allowable diminution of (16.0 − 12.4) / 16.0 = <strong>22.5%</strong>).</p>
+<p><strong>Situation.</strong> Pre-purchase condition survey commissioned by a prospective buyer on MV <em>Handysize 32</em>, a 32,000 DWT bulk carrier built 2011 (age 15 years at survey), classed ABS. The vessel is inside the due window for Special Survey No. 3 but the survey has not yet been completed by the current owner. Buyer&#x27;s surveyor conducts UTG on bottom shell plating, strake B amidships (approved midship section: as-built thickness 16.0 mm; ABS rule minimum renewal thickness for this scantling, per the vessel&#x27;s class-approved drawings: 12.4 mm — an allowable diminution of (16.0 − 12.4) / 16.0 = <strong>22.5%</strong>).</p>
 <p>Five-point spot gauging on strake B, port side, amidships:</p>
 <p>| Point | Reading (mm) | Diminution from as-built |</p>
 <p>|---|---|---|</p>

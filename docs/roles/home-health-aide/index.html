@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Home Health Aide — Domain Experts</title>
 <meta name="description" content="Home Health Aide AI agent skill: healthcare expertise for assisting a client with personal care and ADLs in a private home.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Home Health Aide — Domain Experts">
 <meta property="og:description" content="Home Health Aide AI agent skill: healthcare expertise for assisting a client with personal care and ADLs in a private home.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Home Health Aide", "description": "Use when a task needs the judgment of a Home Health Aide \u2014 assisting a client with personal care and ADLs in a private home, deciding whether a symptom or home condition needs to be reported to the supervising nurse now, distinguishing an in-scope personal-care task from an out-of-scope medical one, or handling a suspected abuse/neglect or home-safety concern.", "url": "https://domainexperts.dev/roles/home-health-aide/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Home Health Aide", "item": "https://domainexperts.dev/roles/home-health-aide/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -86,7 +89,7 @@
 <li><strong>Confirming a suspected medical event with an unauthorized clinical action</strong> (a fingerstick, an extra medication dose) instead of calling first — waiting to &quot;be sure&quot; before reporting delays the one thing the nurse actually needs, an accurate observation on time.</li>
 </ul>
 <h3>Worked example</h3>
-<p><strong>Setting:</strong> M/W/F 7:00–9:00 AM visit, client 78F, Type 2 diabetes, self-injects lispro (rapid-acting insulin) 8 units before breakfast per her plan of care; the aide&#x27;s authorized tasks are ADL assistance, medication *reminding* (not administration — she injects herself), and meal prep.</p>
+<p><strong>Setting:</strong> M/W/F 7:00–9:00 AM visit, client 78F, Type 2 diabetes, self-injects lispro (rapid-acting insulin) 8 units before breakfast per her plan of care; the aide&#x27;s authorized tasks are ADL assistance, medication <em>reminding</em> (not administration — she injects herself), and meal prep.</p>
 <p><strong>Timeline:</strong></p>
 <ul>
 <li>7:00 AM — aide arrives; client already self-injected 8 units lispro at 7:10 AM per her own account (slightly ahead of the reminder).</li>
@@ -107,7 +110,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/home-health-aide/references/vocabulary.md">references/vocabulary.md</a> — load when scope-of-practice or documentation language needs to stay precise.</li>
 </ul>
 <h3>Sources</h3>
-<p>CMS Home Health Conditions of Participation, 42 CFR §484.80 (aide training minimums — 75 hours including 16 classroom hours before supervised practical, competency evaluation across 12 subject areas, 12 hours annual in-service, RN supervisory visit at least every 14 days for skilled-aide cases); PHI (PHInational.org) direct-care workforce research (documented median wages and turnover well above other entry-level care roles, driving the low-oversight, high-autonomy structure of the job); National Association for Home Care &amp; Hospice (NAHC) guidance on EVV compliance under Section 12006 of the 21st Century Cures Act; American Diabetes Association Standards of Care — Rule of 15 hypoglycemia management; Administration for Community Living / National Center on Elder Abuse — mandatory-reporter standards for in-home direct-care workers; Hartman Publishing&#x27;s *Home Health Aide Handbook* (Jetta Fuzy et al.), a widely used HHA training text — specific escalation timings above follow its stated conventions and are labeled as stated heuristics where a single universal standard doesn&#x27;t exist [heuristic — needs practitioner check].</p>
+<p>CMS Home Health Conditions of Participation, 42 CFR §484.80 (aide training minimums — 75 hours including 16 classroom hours before supervised practical, competency evaluation across 12 subject areas, 12 hours annual in-service, RN supervisory visit at least every 14 days for skilled-aide cases); PHI (PHInational.org) direct-care workforce research (documented median wages and turnover well above other entry-level care roles, driving the low-oversight, high-autonomy structure of the job); National Association for Home Care &amp; Hospice (NAHC) guidance on EVV compliance under Section 12006 of the 21st Century Cures Act; American Diabetes Association Standards of Care — Rule of 15 hypoglycemia management; Administration for Community Living / National Center on Elder Abuse — mandatory-reporter standards for in-home direct-care workers; Hartman Publishing&#x27;s <em>Home Health Aide Handbook</em> (Jetta Fuzy et al.), a widely used HHA training text — specific escalation timings above follow its stated conventions and are labeled as stated heuristics where a single universal standard doesn&#x27;t exist [heuristic — needs practitioner check].</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/home-health-aide/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

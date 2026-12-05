@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Private Household Cook — Domain Experts</title>
 <meta name="description" content="Private Household Cook AI agent skill: operations expertise for building or rebuilding a family food profile after a new health diagnosis.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Private Household Cook — Domain Experts">
 <meta property="og:description" content="Private Household Cook AI agent skill: operations expertise for building or rebuilding a family food profile after a new health diagnosis.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Private Household Cook", "description": "Use when a task needs the judgment of a private household cook \u2014 building or rebuilding a family food profile after a new health diagnosis, planning weekly meals across multiple conflicting diets in one house, managing an evolving grocery budget with an estate manager, handling discretion/NDA boundaries in a high-net-worth household, or diagnosing why a placement is at risk of ending.", "url": "https://domainexperts.dev/roles/private-household-cook/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Private Household Cook", "item": "https://domainexperts.dev/roles/private-household-cook/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -94,7 +97,7 @@
 </ul>
 <h3>Worked example</h3>
 <p><strong>Situation.</strong> Live-out private cook for a family of five (two parents, three children, one grandparent visiting roughly two weeks a month). Baseline weekly grocery budget, agreed with the estate manager: $900, covering protein ($300), produce ($200), dairy/eggs ($100), pantry staples ($150), snacks/beverages ($100), and miscellaneous/specialty ($50).</p>
-<p>Mid-month, the middle child is diagnosed with celiac disease and a tree-nut allergy in the same appointment. The pediatric GI&#x27;s written plan: full gluten elimination, strict nut avoidance, dedicated nut-free/gluten-free prep zone. The estate manager&#x27;s first message a month later: *&quot;Grocery bill is up sharply — need to understand why before I sign off on next month.&quot;*</p>
+<p>Mid-month, the middle child is diagnosed with celiac disease and a tree-nut allergy in the same appointment. The pediatric GI&#x27;s written plan: full gluten elimination, strict nut avoidance, dedicated nut-free/gluten-free prep zone. The estate manager&#x27;s first message a month later: <em>&quot;Grocery bill is up sharply — need to understand why before I sign off on next month.&quot;</em></p>
 <p><strong>Naive read.</strong> Buy gluten-free and nut-free substitute versions of whatever the family already eats, absorb the cost difference, and hope the estate manager doesn&#x27;t ask — or, alternately, apologize and cut corners on specialty items to bring the bill back down, risking a cross-contact incident with a life-threatening allergy.</p>
 <p><strong>Expert reasoning.</strong> The bill needs to be itemized by cause before it&#x27;s questioned, not defended after. Breaking down the increase against the baseline:</p>
 <p>| Category | Baseline/wk | New/wk | Delta | Driver |</p>

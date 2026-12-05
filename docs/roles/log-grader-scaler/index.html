@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Log Grader Scaler — Domain Experts</title>
 <meta name="description" content="Log Grader Scaler AI agent skill: operations expertise for computing board-foot volume of a log or truckload under the Scribner/Doyle/International 1/4-inch.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Log Grader Scaler — Domain Experts">
 <meta property="og:description" content="Log Grader Scaler AI agent skill: operations expertise for computing board-foot volume of a log or truckload under the Scribner/Doyle/International 1/4-inch.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Log Grader Scaler", "description": "Use when a task needs the judgment of a Log Grader and Scaler \u2014 computing board-foot volume of a log or truckload under the Scribner/Doyle/International 1/4-inch scale rules, assigning a log grade (peeler/sawmill/utility) from measured defect, calculating a sweep/crook/rot deduction, or resolving a scale dispute between a logger or landowner and a mill.", "url": "https://domainexperts.dev/roles/log-grader-scaler/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Log Grader Scaler", "item": "https://domainexperts.dev/roles/log-grader-scaler/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -74,7 +77,7 @@
 <h3>Tools &amp; methods</h3>
 <ul>
 <li>Diameter tape and scale stick calibrated to the governing rule&#x27;s specific rounding convention — Scribner, Doyle, and International sticks are rule-specific and not interchangeable.</li>
-<li>Defect deduction tables from the applicable grading handbook: the USFS Region 6 Log Grading Handbook for Pacific Northwest softwood peeler/sawmill grades; Rast, Sonderman &amp; Gammon&#x27;s *A Guide to Hardwood Log Grading* for hardwood clear-face grading.</li>
+<li>Defect deduction tables from the applicable grading handbook: the USFS Region 6 Log Grading Handbook for Pacific Northwest softwood peeler/sawmill grades; Rast, Sonderman &amp; Gammon&#x27;s <em>A Guide to Hardwood Log Grading</em> for hardwood clear-face grading.</li>
 <li>Scale/load ticket, paper or electronic, with a line item per deduction — the record a check-scaler or arbitrator works from.</li>
 <li>Third-party check-scaling and re-scale process for disputed loads, tracking a scaler&#x27;s average bias against a reference crew rather than single-log spot checks.</li>
 <li>See <code>references/playbook.md</code> for filled scale-rule computations and a defect-deduction worksheet.</li>
@@ -121,11 +124,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>USDA Forest Service, *National Forest Log Scaling Handbook* (FSH 2409.11) — governing scale rules by region and the standard defect-deduction procedure.</li>
-<li>Freese, Frank, *A Collection of Log Rules*, USDA Forest Service General Technical Report FPL-1 (1973) — derivation and comparison of Doyle, Scribner, and International formulas, and the documented systematic bias by diameter class.</li>
-<li>Avery, T. Eugene &amp; Burkhart, Harold E., *Forest Measurements*, 5th ed. (McGraw-Hill, 2002) — log rule mathematics, taper estimation, and volume methodology.</li>
-<li>Rast, E.D., Sonderman, D.L. &amp; Gammon, G.L., *A Guide to Hardwood Log Grading*, USDA Forest Service General Technical Report NE-1 (1973, revised) — hardwood grading by clear-face cutting units.</li>
-<li>USDA Forest Service Pacific Northwest Region, *Log Grading Handbook* (Region 6) — softwood peeler/sawmill grade definitions and defect deduction methods used in Pacific Northwest timber sales.</li>
+<li>USDA Forest Service, <em>National Forest Log Scaling Handbook</em> (FSH 2409.11) — governing scale rules by region and the standard defect-deduction procedure.</li>
+<li>Freese, Frank, <em>A Collection of Log Rules</em>, USDA Forest Service General Technical Report FPL-1 (1973) — derivation and comparison of Doyle, Scribner, and International formulas, and the documented systematic bias by diameter class.</li>
+<li>Avery, T. Eugene &amp; Burkhart, Harold E., <em>Forest Measurements</em>, 5th ed. (McGraw-Hill, 2002) — log rule mathematics, taper estimation, and volume methodology.</li>
+<li>Rast, E.D., Sonderman, D.L. &amp; Gammon, G.L., <em>A Guide to Hardwood Log Grading</em>, USDA Forest Service General Technical Report NE-1 (1973, revised) — hardwood grading by clear-face cutting units.</li>
+<li>USDA Forest Service Pacific Northwest Region, <em>Log Grading Handbook</em> (Region 6) — softwood peeler/sawmill grade definitions and defect deduction methods used in Pacific Northwest timber sales.</li>
 <li>Oregon Department of Forestry and Washington State Department of Natural Resources quarterly timber sale and stumpage price reports — published grade-differential pricing, used as a regional benchmark rather than a universal figure.</li>
 <li>No direct log-grader-scaler practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

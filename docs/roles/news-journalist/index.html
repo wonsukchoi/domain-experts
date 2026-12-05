@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>News Journalist — Domain Experts</title>
 <meta name="description" content="News Journalist AI agent skill: other expertise for deciding whether a claim has enough independent corroboration to publish.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="News Journalist — Domain Experts">
 <meta property="og:description" content="News Journalist AI agent skill: other expertise for deciding whether a claim has enough independent corroboration to publish.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "News Journalist", "description": "Use when a task needs the judgment of a News Journalist \u2014 deciding whether a claim has enough independent corroboration to publish, handling an anonymous or off-the-record source without burning credibility, structuring a breaking-news story under deadline, or triaging which parts of a developing story are confirmed versus still rumor.", "url": "https://domainexperts.dev/roles/news-journalist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "News Journalist", "item": "https://domainexperts.dev/roles/news-journalist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -101,7 +104,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/news-journalist/references/vocabulary.md">references/vocabulary.md</a> — terms of art generalists misuse (on background, off the record, embargo, and others).</li>
 </ul>
 <h3>Sources</h3>
-<p>Society of Professional Journalists Code of Ethics; AP Stylebook news-structure conventions; Kovach &amp; Rosenstiel, *The Elements of Journalism*; named retraction case studies including the *Rolling Stone* &quot;A Rape on Campus&quot; post-mortem (Columbia Journalism School review, 2015) on single-source failure; two-source-rule practice as documented in newsroom standards guides (e.g. *The New York Times* standards and ethics guidelines, publicly available).</p>
+<p>Society of Professional Journalists Code of Ethics; AP Stylebook news-structure conventions; Kovach &amp; Rosenstiel, <em>The Elements of Journalism</em>; named retraction case studies including the <em>Rolling Stone</em> &quot;A Rape on Campus&quot; post-mortem (Columbia Journalism School review, 2015) on single-source failure; two-source-rule practice as documented in newsroom standards guides (e.g. <em>The New York Times</em> standards and ethics guidelines, publicly available).</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/news-journalist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

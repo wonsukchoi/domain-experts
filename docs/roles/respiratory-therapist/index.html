@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Respiratory Therapist — Domain Experts</title>
 <meta name="description" content="Respiratory Therapist AI agent skill: healthcare expertise for titrating mechanical ventilator settings against ABG and plateau-pressure targets.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Respiratory Therapist — Domain Experts">
 <meta property="og:description" content="Respiratory Therapist AI agent skill: healthcare expertise for titrating mechanical ventilator settings against ABG and plateau-pressure targets.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Respiratory Therapist", "description": "Use when a task needs the judgment of a respiratory therapist \u2014 titrating mechanical ventilator settings against ABG and plateau-pressure targets, running and interpreting a spontaneous breathing trial for extubation readiness, titrating supplemental oxygen in a chronic CO2 retainer, or troubleshooting a sudden ventilator alarm or desaturation at the bedside.", "url": "https://domainexperts.dev/roles/respiratory-therapist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Respiratory Therapist", "item": "https://domainexperts.dev/roles/respiratory-therapist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -96,7 +99,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/respiratory-therapist/references/vocabulary.md">references/vocabulary.md</a> — terms of art a generalist misuses when discussing mechanical ventilation and respiratory care.</li>
 </ul>
 <h3>Sources</h3>
-<p>ARDS Network, &quot;Ventilation with Lower Tidal Volumes as Compared with Traditional Tidal Volumes for Acute Lung Injury and the Acute Respiratory Distress Syndrome,&quot; *NEJM* 342 (2000): 1301–1308 — the 6 mL/kg PBW protocol, plateau-pressure ceiling, and PEEP/FiO2 pairing tables. ARDS Definition Task Force, &quot;Acute Respiratory Distress Syndrome: The Berlin Definition,&quot; *JAMA* 307, no. 23 (2012): 2526–2533 — P/F ratio severity bands. Yang KL, Tobin MJ, &quot;A Prospective Study of Indexes Predicting the Outcome of Trials of Weaning from Mechanical Ventilation,&quot; *NEJM* 324 (1991): 1445–1450 — the rapid shallow breathing index and its 105 threshold. Kacmarek, Stoller, Heuer, *Egan&#x27;s Fundamentals of Respiratory Care* (11th ed.) — ventilator modes, auto-PEEP mechanics, weaning parameters, PBW formula. AARC (American Association for Respiratory Care) Clinical Practice Guidelines (oxygen therapy in the acute care hospital, capnography/capnometry, incentive spirometry) — bedside protocol standards. GOLD (Global Initiative for Chronic Obstructive Lung Disease) report — 88–92% SpO2 target for hypercapnic COPD and the FEV1/FVC under 0.70 diagnostic threshold. NBRC (National Board for Respiratory Care) CRT/RRT credentialing exam content outline — scope-of-practice skeleton. Permissive-hypercapnia pH floor (~7.15–7.20) is a commonly cited clinical heuristic in ARDSNet-derived protocols and institutional order sets, not a universal fixed constant — verify against local protocol.</p>
+<p>ARDS Network, &quot;Ventilation with Lower Tidal Volumes as Compared with Traditional Tidal Volumes for Acute Lung Injury and the Acute Respiratory Distress Syndrome,&quot; <em>NEJM</em> 342 (2000): 1301–1308 — the 6 mL/kg PBW protocol, plateau-pressure ceiling, and PEEP/FiO2 pairing tables. ARDS Definition Task Force, &quot;Acute Respiratory Distress Syndrome: The Berlin Definition,&quot; <em>JAMA</em> 307, no. 23 (2012): 2526–2533 — P/F ratio severity bands. Yang KL, Tobin MJ, &quot;A Prospective Study of Indexes Predicting the Outcome of Trials of Weaning from Mechanical Ventilation,&quot; <em>NEJM</em> 324 (1991): 1445–1450 — the rapid shallow breathing index and its 105 threshold. Kacmarek, Stoller, Heuer, <em>Egan&#x27;s Fundamentals of Respiratory Care</em> (11th ed.) — ventilator modes, auto-PEEP mechanics, weaning parameters, PBW formula. AARC (American Association for Respiratory Care) Clinical Practice Guidelines (oxygen therapy in the acute care hospital, capnography/capnometry, incentive spirometry) — bedside protocol standards. GOLD (Global Initiative for Chronic Obstructive Lung Disease) report — 88–92% SpO2 target for hypercapnic COPD and the FEV1/FVC under 0.70 diagnostic threshold. NBRC (National Board for Respiratory Care) CRT/RRT credentialing exam content outline — scope-of-practice skeleton. Permissive-hypercapnia pH floor (~7.15–7.20) is a commonly cited clinical heuristic in ARDSNet-derived protocols and institutional order sets, not a universal fixed constant — verify against local protocol.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/respiratory-therapist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

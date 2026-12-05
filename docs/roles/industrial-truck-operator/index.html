@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Industrial Truck Operator — Domain Experts</title>
 <meta name="description" content="Industrial Truck Operator AI agent skill: operations expertise for checking a load against a forklift&#x27;s rated capacity and load center.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Industrial Truck Operator — Domain Experts">
 <meta property="og:description" content="Industrial Truck Operator AI agent skill: operations expertise for checking a load against a forklift&#x27;s rated capacity and load center.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Industrial Truck Operator", "description": "Use when a task needs the judgment of an Industrial Truck and Tractor Operator \u2014 checking a load against a forklift's rated capacity and load center, judging stability-triangle tip-over risk before raising or tilting a load, verifying rack beam load-capacity before stacking a pallet, managing pedestrian-forklift traffic in a shared warehouse aisle, or deciding whether an operator needs recertification after an incident.", "url": "https://domainexperts.dev/roles/industrial-truck-operator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Industrial Truck Operator", "item": "https://domainexperts.dev/roles/industrial-truck-operator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -117,8 +120,8 @@
 <h3>Sources</h3>
 <ul>
 <li>OSHA 29 CFR 1910.178 — Powered Industrial Trucks standard: training/certification requirements including the 3-year evaluation cycle and the specific trigger events (incident, unsafe-operation observation, new truck type, changed workplace hazard) that reset it independent of the calendar date.</li>
-<li>ANSI/ITSDF B56.1-2020, *Safety Standard for Low Lift and High Lift Trucks* — data-plate rated-capacity-at-load-center convention and the stability-triangle design basis referenced throughout.</li>
-<li>Rack Manufacturers Institute / ANSI MH16.1, *Specification for the Design, Testing and Utilization of Industrial Steel Storage Racks* — per-level/per-bay load placard requirement cited in the rack-capacity checks.</li>
+<li>ANSI/ITSDF B56.1-2020, <em>Safety Standard for Low Lift and High Lift Trucks</em> — data-plate rated-capacity-at-load-center convention and the stability-triangle design basis referenced throughout.</li>
+<li>Rack Manufacturers Institute / ANSI MH16.1, <em>Specification for the Design, Testing and Utilization of Industrial Steel Storage Racks</em> — per-level/per-bay load placard requirement cited in the rack-capacity checks.</li>
 <li>NIOSH forklift-related occupational fatality surveillance (NIOSH Workplace Solutions publications on powered-industrial-truck fatalities) — basis for pedestrian struck-by incidents being a leading forklift fatality category.</li>
 <li>OSHA Powered Industrial Trucks eTool and manufacturer capacity-chart documentation (e.g., published Hyster/Toyota/Crown load-center capacity tables) — general-knowledge reference for how manufacturers publish de-rated capacity across load centers; the specific truck dimensions and load numbers in the worked example are illustrative, stated as such rather than pulled from one named model&#x27;s chart.</li>
 <li>No direct industrial-truck-operator practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>

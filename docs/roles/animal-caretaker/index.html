@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Animal Caretaker — Domain Experts</title>
 <meta name="description" content="Animal Caretaker AI agent skill: other expertise for triaging daily husbandry when kennel census exceeds staffing capacity.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Animal Caretaker — Domain Experts">
 <meta property="og:description" content="Animal Caretaker AI agent skill: other expertise for triaging daily husbandry when kennel census exceeds staffing capacity.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Animal Caretaker", "description": "Use when a task needs the judgment of an Animal Caretaker \u2014 triaging daily husbandry when kennel census exceeds staffing capacity, reading a Fear-Anxiety-Stress (FAS) score change or appetite/output drop against an escalation threshold, deciding brush-out vs. shave-down on a matted coat, or setting isolation and vaccination-lead-time protocol for a new intake or boarding admission.", "url": "https://domainexperts.dev/roles/animal-caretaker/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Animal Caretaker", "item": "https://domainexperts.dev/roles/animal-caretaker/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -104,7 +107,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/animal-caretaker/references/vocabulary.md">references/vocabulary.md</a> — load when a term (FAS, BCS, Capacity for Care, CIRDC) needs a precise, misuse-aware definition.</li>
 </ul>
 <h3>Sources</h3>
-<p>Association of Shelter Veterinarians, *Guidelines for Standards of Care in Animal Shelters*, 2nd ed. (2022); UC Davis Koret Shelter Medicine Program&#x27;s &quot;Capacity for Care&quot; model (Dr. Kate Hurley, Dr. Sandra Newbury); Fear Free Shelters program materials (Dr. Marty Becker; Dr. Kenneth Martin and Debbie Martin, DVM — FAS scale); WSAVA Global Nutrition Committee Body Condition Score chart (1–9 scale); Pet Sitters International visit-interval guidance for dogs vs. cats; International Boarding &amp; Pet Services Association (formerly Pet Care Services Association/ABKA) group-housing and vaccination lead-time standards; National Dog Groomers Association of America matting-severity and shave-down guidance; OSHA guidance on zoonotic exposure and bite/scratch handling for animal care workers. The 25-minutes-per-dog full-protocol figure and the specific abbreviated-care selection thresholds in the worked example are stated heuristics built from these standards, not a single universal number — flagged for practitioner confirmation against a given facility&#x27;s layout and staffing.</p>
+<p>Association of Shelter Veterinarians, <em>Guidelines for Standards of Care in Animal Shelters</em>, 2nd ed. (2022); UC Davis Koret Shelter Medicine Program&#x27;s &quot;Capacity for Care&quot; model (Dr. Kate Hurley, Dr. Sandra Newbury); Fear Free Shelters program materials (Dr. Marty Becker; Dr. Kenneth Martin and Debbie Martin, DVM — FAS scale); WSAVA Global Nutrition Committee Body Condition Score chart (1–9 scale); Pet Sitters International visit-interval guidance for dogs vs. cats; International Boarding &amp; Pet Services Association (formerly Pet Care Services Association/ABKA) group-housing and vaccination lead-time standards; National Dog Groomers Association of America matting-severity and shave-down guidance; OSHA guidance on zoonotic exposure and bite/scratch handling for animal care workers. The 25-minutes-per-dog full-protocol figure and the specific abbreviated-care selection thresholds in the worked example are stated heuristics built from these standards, not a single universal number — flagged for practitioner confirmation against a given facility&#x27;s layout and staffing.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/animal-caretaker/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

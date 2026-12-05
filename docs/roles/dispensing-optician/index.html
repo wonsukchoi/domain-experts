@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Dispensing Optician — Domain Experts</title>
 <meta name="description" content="Dispensing Optician AI agent skill: healthcare expertise for translating a written prescription into a fitted pair of glasses.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Dispensing Optician — Domain Experts">
 <meta property="og:description" content="Dispensing Optician AI agent skill: healthcare expertise for translating a written prescription into a fitted pair of glasses.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Dispensing Optician", "description": "Use when a task needs the judgment of a dispensing optician \u2014 translating a written prescription into a fitted pair of glasses, resolving frame/lens material tradeoffs, diagnosing why a finished pair doesn't feel or see right, or deciding whether a fit problem is remake, adjustment, or patient-adaptation.", "url": "https://domainexperts.dev/roles/dispensing-optician/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Dispensing Optician", "item": "https://domainexperts.dev/roles/dispensing-optician/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -95,8 +98,8 @@
 <p><strong>Naive read.</strong> Sphere and cylinder are within normal tolerances, add power is standard, frame looks fine stylistically — cut to the Rx, glaze it, done.</p>
 <p><strong>Expert reasoning.</strong> Two things the naive read misses:</p>
 <ol>
-<li>*Vertical prism differential at the reading point.* This patient will look through a point roughly 8mm below the distance optical centers to reach the near portion of a progressive. Applying Prentice&#x27;s Rule (Δ = c(cm) × F(D)) to the spherical-equivalent power in each eye: OD ≈ -1.375D SE → Δ_OD = 0.8 × 1.375 = <strong>1.10Δ</strong>. OS ≈ -4.50D SE → Δ_OS = 0.8 × 4.50 = <strong>3.60Δ</strong>. The differential between eyes is 3.60 - 1.10 = <strong>2.50Δ vertical imbalance</strong> at the near reading point — above the ~1.5-2.0Δ range where adult patients commonly start reporting diplopia or asthenopia, even though neither lens alone would fail an ANSI Z80.1 tolerance check.</li>
-<li>*Fitting height versus frame B-measurement.* At 28mm vertical lens height, after accounting for the frame&#x27;s lower bevel and the standard progressive fitting height requirement (this design&#x27;s minimum stated fitting height is 18mm from the lowest point of the lens shape to the fitting cross), the available intermediate/near corridor is tight for a +2.00 add — workable, but it leaves little margin if the pantoscopic tilt or vertex distance shifts even slightly on adjustment.</li>
+<li><em>Vertical prism differential at the reading point.</em> This patient will look through a point roughly 8mm below the distance optical centers to reach the near portion of a progressive. Applying Prentice&#x27;s Rule (Δ = c(cm) × F(D)) to the spherical-equivalent power in each eye: OD ≈ -1.375D SE → Δ_OD = 0.8 × 1.375 = <strong>1.10Δ</strong>. OS ≈ -4.50D SE → Δ_OS = 0.8 × 4.50 = <strong>3.60Δ</strong>. The differential between eyes is 3.60 - 1.10 = <strong>2.50Δ vertical imbalance</strong> at the near reading point — above the ~1.5-2.0Δ range where adult patients commonly start reporting diplopia or asthenopia, even though neither lens alone would fail an ANSI Z80.1 tolerance check.</li>
+<li><em>Fitting height versus frame B-measurement.</em> At 28mm vertical lens height, after accounting for the frame&#x27;s lower bevel and the standard progressive fitting height requirement (this design&#x27;s minimum stated fitting height is 18mm from the lowest point of the lens shape to the fitting cross), the available intermediate/near corridor is tight for a +2.00 add — workable, but it leaves little margin if the pantoscopic tilt or vertex distance shifts even slightly on adjustment.</li>
 </ol>
 <p><strong>What changes.</strong> The vertical imbalance is the dispensing-relevant problem, not the frame height (which is workable but noted). Because the Rx itself carries the anisometropia, the standard fix is a compensated or slab-off prism ground into the higher-minus lens to neutralize the induced vertical prism at the reading position — not a &quot;remake to the same Rx&quot; or a hope that the patient adapts, and not a frame swap, which wouldn&#x27;t touch the underlying optics.</p>
 <p><strong>Deliverable — fitting note attached to the lab order and the patient chart:</strong></p>
@@ -115,9 +118,9 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Clifford W. Brooks &amp; Irvin M. Borish, *System for Ophthalmic Dispensing*, 3rd ed. (Butterworth-Heinemann, 2007) — vertex distance, Prentice&#x27;s Rule, vertical imbalance and slab-off technique, frame material adjustment properties.</li>
-<li>ANSI Z80.1-2020, *Ophthalmic Optics — Prescription Ophthalmic Lenses — Recommendations* — power, cylinder/axis, and prism manufacturing tolerances.</li>
-<li>ANSI Z87.1, *Occupational and Educational Personal Eye and Face Protection Devices* — safety/impact-rated eyewear requirements.</li>
+<li>Clifford W. Brooks &amp; Irvin M. Borish, <em>System for Ophthalmic Dispensing</em>, 3rd ed. (Butterworth-Heinemann, 2007) — vertex distance, Prentice&#x27;s Rule, vertical imbalance and slab-off technique, frame material adjustment properties.</li>
+<li>ANSI Z80.1-2020, <em>Ophthalmic Optics — Prescription Ophthalmic Lenses — Recommendations</em> — power, cylinder/axis, and prism manufacturing tolerances.</li>
+<li>ANSI Z87.1, <em>Occupational and Educational Personal Eye and Face Protection Devices</em> — safety/impact-rated eyewear requirements.</li>
 <li>FTC Eyeglass Rule, 16 CFR Part 456 (1978, amended 2004) — patient&#x27;s right to a copy of the prescription, independent of purchase.</li>
 <li>American Board of Opticianry (ABO), National Opticianry Competency Examination (NOCE) content outline — scope of practice and certified-optician competency areas.</li>
 <li>Essilor/Varilux progressive lens fitting documentation — minimum fitting height by design and add power (used here as an illustrative, design-specific figure; exact minimums vary by manufacturer and must be pulled from the specific lens design ordered).</li>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Dermatologist — Domain Experts</title>
 <meta name="description" content="Dermatologist AI agent skill: healthcare expertise for triaging a pigmented lesion for melanoma risk.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Dermatologist — Domain Experts">
 <meta property="og:description" content="Dermatologist AI agent skill: healthcare expertise for triaging a pigmented lesion for melanoma risk.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Dermatologist", "description": "Use when a task needs the judgment of a dermatologist \u2014 triaging a pigmented lesion for melanoma risk, choosing a biopsy technique and reading the pathology in clinical context, staging a skin cancer to decide margins or Mohs referral, escalating psoriasis/eczema treatment by severity score, or managing isotretinoin risk under REMS/iPLEDGE rules.", "url": "https://domainexperts.dev/roles/dermatologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Dermatologist", "item": "https://domainexperts.dev/roles/dermatologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -82,7 +85,7 @@
 <p>A 41-year-old presents with a changing pigmented lesion on the upper back, first noticed by a partner three months ago. Exam: 7mm asymmetric macule, irregular border, two-tone brown/black color — three ABCDE criteria. Dermoscopy shows an atypical pigment network with irregular streaks (2 points on the 7-point checklist, above the ≥3 threshold that flags excision). An excisional biopsy (not shave, given melanoma is in the differential) is performed.</p>
 <p>Pathology returns: superficial spreading melanoma, <strong>Breslow depth 0.9 mm</strong>, non-ulcerated, mitotic rate 0/mm².</p>
 <p><strong>Naive read:</strong> &quot;Depth is under 1mm and there&#x27;s no ulceration — this is thin, favorable melanoma, wide excision and done.&quot; That was correct staging guidance under the pre-2021 1.0mm SLNB threshold, but not current.</p>
-<p><strong>Expert reasoning:</strong> 0.9mm falls squarely inside the 0.8–1.0mm band where current NCCN guidance calls for *discussing and offering* sentinel lymph node biopsy even without ulceration or an elevated mitotic rate, because occult nodal positivity in this depth band is high enough (roughly mid-single-digit to low-double-digit percent across series) to change staging and surveillance even when it doesn&#x27;t change adjuvant therapy eligibility. Treating &quot;under 1mm, no ulceration&quot; as an automatic pass on SLNB misapplies the older threshold to a patient who falls in the newer discussion zone. Margin width is set independently by depth: NCCN calls for a 1cm margin for Breslow depth ≤1.0mm, regardless of the SLNB decision.</p>
+<p><strong>Expert reasoning:</strong> 0.9mm falls squarely inside the 0.8–1.0mm band where current NCCN guidance calls for <em>discussing and offering</em> sentinel lymph node biopsy even without ulceration or an elevated mitotic rate, because occult nodal positivity in this depth band is high enough (roughly mid-single-digit to low-double-digit percent across series) to change staging and surveillance even when it doesn&#x27;t change adjuvant therapy eligibility. Treating &quot;under 1mm, no ulceration&quot; as an automatic pass on SLNB misapplies the older threshold to a patient who falls in the newer discussion zone. Margin width is set independently by depth: NCCN calls for a 1cm margin for Breslow depth ≤1.0mm, regardless of the SLNB decision.</p>
 <p><strong>Deliverable — excerpt from the surgical planning note sent to the patient and referring PCP:</strong></p>
 <p>&gt; &quot;Pathology confirms superficial spreading melanoma, Breslow depth 0.9mm, non-ulcerated, mitotic rate 0/mm² (reported for prognosis; AJCC 8th edition T-category no longer uses mitotic rate as a staging criterion). Depth of 0.9mm places this as pT1b — under AJCC 8th edition, the 0.8–1.0mm band is T1b regardless of ulceration status, not T1a as the sub-1mm, non-ulcerated combination might suggest by analogy to the &lt;0.8mm rule. Recommend wide local excision with 1cm margins. Sentinel lymph node biopsy should be offered and discussed per current NCCN guidance, because depth alone in the 0.8–1.0mm band crosses that threshold independent of ulceration. Referring to surgical oncology to discuss WLE with concurrent SLNB versus WLE alone, so the patient can weigh the added procedure against the staging information it would provide.&quot;</p>
 <h3>Going deeper</h3>
@@ -94,14 +97,14 @@
 <h3>Sources</h3>
 <ul>
 <li>NCCN Clinical Practice Guidelines in Oncology: Cutaneous Melanoma (v2, 2024) — SLNB discussion threshold and margin-by-depth table.</li>
-<li>Gershenwald JE, et al. &quot;Melanoma staging: Evidence-based changes in the American Joint Committee on Cancer eighth edition.&quot; *CA Cancer J Clin.* 2017 — Breslow depth, ulceration, and mitotic rate as staging inputs.</li>
-<li>Connolly SM, et al. &quot;AAD/ACMS/ASDSA/ASMS Appropriate Use Criteria for Mohs Micrographic Surgery.&quot; *J Am Acad Dermatol.* 2012 — site/histology-based Mohs indications.</li>
-<li>Friedman RJ, Rigel DS, Kopf AW. &quot;Early detection of malignant melanoma: the role of physician examination and self-examination of the skin.&quot; *CA Cancer J Clin.* 1985 — ABCDE criteria.</li>
-<li>Argenziano G, et al. &quot;Epiluminescence microscopy for the diagnosis of doubtful melanocytic skin lesions.&quot; *Arch Dermatol.* 1998 — 7-point dermoscopy checklist.</li>
-<li>Menter A, et al. &quot;Joint AAD-NPF guidelines of care for the management and treatment of psoriasis with biologics.&quot; *J Am Acad Dermatol.* 2019 — PASI/BSA severity thresholds and step-up criteria.</li>
-<li>Fitzpatrick TB. &quot;Soleil et peau.&quot; *J Med Esthet.* 1975 — Fitzpatrick skin type classification.</li>
+<li>Gershenwald JE, et al. &quot;Melanoma staging: Evidence-based changes in the American Joint Committee on Cancer eighth edition.&quot; <em>CA Cancer J Clin.</em> 2017 — Breslow depth, ulceration, and mitotic rate as staging inputs.</li>
+<li>Connolly SM, et al. &quot;AAD/ACMS/ASDSA/ASMS Appropriate Use Criteria for Mohs Micrographic Surgery.&quot; <em>J Am Acad Dermatol.</em> 2012 — site/histology-based Mohs indications.</li>
+<li>Friedman RJ, Rigel DS, Kopf AW. &quot;Early detection of malignant melanoma: the role of physician examination and self-examination of the skin.&quot; <em>CA Cancer J Clin.</em> 1985 — ABCDE criteria.</li>
+<li>Argenziano G, et al. &quot;Epiluminescence microscopy for the diagnosis of doubtful melanocytic skin lesions.&quot; <em>Arch Dermatol.</em> 1998 — 7-point dermoscopy checklist.</li>
+<li>Menter A, et al. &quot;Joint AAD-NPF guidelines of care for the management and treatment of psoriasis with biologics.&quot; <em>J Am Acad Dermatol.</em> 2019 — PASI/BSA severity thresholds and step-up criteria.</li>
+<li>Fitzpatrick TB. &quot;Soleil et peau.&quot; <em>J Med Esthet.</em> 1975 — Fitzpatrick skin type classification.</li>
 <li>FDA iPLEDGE REMS program requirements — isotretinoin contraception and pregnancy-testing cadence.</li>
-<li>Bolognia JL, Schaffer JV, Cerroni L. *Dermatology*, 4th ed. — general reference for biopsy technique selection and disease pattern recognition.</li>
+<li>Bolognia JL, Schaffer JV, Cerroni L. <em>Dermatology</em>, 4th ed. — general reference for biopsy technique selection and disease pattern recognition.</li>
 </ul>
 <p>Not reviewed by a licensed practitioner — flag corrections via PR.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/dermatologist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

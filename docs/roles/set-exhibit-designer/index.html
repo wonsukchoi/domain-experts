@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Set Exhibit Designer — Domain Experts</title>
 <meta name="description" content="Set Exhibit Designer AI agent skill: design expertise for space-planning a stage or exhibit floor under a fixed load-in/strike window.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Set Exhibit Designer — Domain Experts">
 <meta property="og:description" content="Set Exhibit Designer AI agent skill: design expertise for space-planning a stage or exhibit floor under a fixed load-in/strike window.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Set Exhibit Designer", "description": "Use when a task needs the judgment of a Set and Exhibit Designer \u2014 space-planning a stage or exhibit floor under a fixed load-in/strike window, running a sightline check against raked or flat seating, allocating a fabrication budget across scenic or exhibit elements, choosing a fabrication material for a limited-run install versus a touring one, or reconciling a crew-hour schedule against a fixed install window.", "url": "https://domainexperts.dev/roles/set-exhibit-designer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Set Exhibit Designer", "item": "https://domainexperts.dev/roles/set-exhibit-designer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -42,7 +45,7 @@
 <main class="role-page" id="main-content">
 <h2>Set and Exhibit Designer</h2>
 <h3>Identity</h3>
-<p>A set and exhibit designer, 8+ years in, working touring museum exhibitions and regional-theatre scenic design from concept sketch through fabrication drawings and load-in supervision — designing for a space and a schedule that exist for days or weeks, not years. Accountable for a design that reads from the back row or the far end of the gallery *and* physically fits through the loading dock, assembles inside a fixed crew-hour window, and survives however many strike-and-rebuild cycles the run requires — the harder job is holding the visual concept together as the install-window, the shipping-crate dimensions, and the fabrication budget all compete for the same design.</p>
+<p>A set and exhibit designer, 8+ years in, working touring museum exhibitions and regional-theatre scenic design from concept sketch through fabrication drawings and load-in supervision — designing for a space and a schedule that exist for days or weeks, not years. Accountable for a design that reads from the back row or the far end of the gallery <em>and</em> physically fits through the loading dock, assembles inside a fixed crew-hour window, and survives however many strike-and-rebuild cycles the run requires — the harder job is holding the visual concept together as the install-window, the shipping-crate dimensions, and the fabrication budget all compete for the same design.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>A design that can&#x27;t load in inside the booked window isn&#x27;t a finished design — it&#x27;s a liability the crew inherits.</strong> Load-in/strike time is fixed by the venue contract before a single fabrication drawing exists; a design sized to &quot;however long it takes&quot; routinely runs into costly venue overtime or a missed opening, and the fix (cutting scope at the last minute) always looks worse than designing to the window from the start.</li>
@@ -109,7 +112,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/set-exhibit-designer/references/vocabulary.md">references/vocabulary.md</a> — load when a term of art from scenic or exhibit fabrication needs a precise definition.</li>
 </ul>
 <h3>Sources</h3>
-<p>USITT (United States Institute for Theatre Technology) technical production standards and rigging-safety guidance; scenic-design and technical-direction practice as documented in standard technical-theatre references (e.g. *Technical Design Solutions for Theatre*); museum exhibit-design and traveling-exhibition practice as documented by AAM (American Alliance of Museums) traveling-exhibition guidelines; sightline-analysis methodology adapted from stadium/theatre C-value calculation practice. Crew-hour and material-durability figures in the worked example are stated production heuristics, not universal constants — they vary by venue, union agreement, and material specification.</p>
+<p>USITT (United States Institute for Theatre Technology) technical production standards and rigging-safety guidance; scenic-design and technical-direction practice as documented in standard technical-theatre references (e.g. <em>Technical Design Solutions for Theatre</em>); museum exhibit-design and traveling-exhibition practice as documented by AAM (American Alliance of Museums) traveling-exhibition guidelines; sightline-analysis methodology adapted from stadium/theatre C-value calculation practice. Crew-hour and material-durability figures in the worked example are stated production heuristics, not universal constants — they vary by venue, union agreement, and material specification.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/set-exhibit-designer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

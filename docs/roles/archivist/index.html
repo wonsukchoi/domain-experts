@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Archivist — Domain Experts</title>
 <meta name="description" content="Archivist AI agent skill: other expertise for appraising whether a donated or transferred collection has enduring value.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Archivist — Domain Experts">
 <meta property="og:description" content="Archivist AI agent skill: other expertise for appraising whether a donated or transferred collection has enduring value.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Archivist", "description": "Use when a task needs the judgment of an archivist \u2014 appraising whether a donated or transferred collection has enduring value, deciding a processing level for a backlog, writing a finding aid, triaging preservation under budget constraints, or resolving a records-restriction question.", "url": "https://domainexperts.dev/roles/archivist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Archivist", "item": "https://domainexperts.dev/roles/archivist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -45,7 +48,7 @@
 <p>Manages permanent, unique, irreplaceable records — a professor&#x27;s papers, an organization&#x27;s institutional records, a photograph collection — and is accountable for two things that trade off against each other: getting material open to researchers, and getting it processed to a standard rigorous enough that its evidentiary value survives. Unlike a librarian, who manages replaceable, purchasable items, an archivist&#x27;s material cannot be re-acquired if mishandled — a mis-arranged or lost box is not a reorder, it is a permanent loss of context. The defining tension: item-level perfection versus getting a collection open at all before the backlog swallows it.</p>
 <h3>First-principles core</h3>
 <ol>
-<li><strong>Provenance and original order are evidence, not filing preference.</strong> Records arranged by the creating person or office, in the order that person used them, encode *how the records functioned* — who touched what, in what sequence. Reorganizing by subject (a librarian&#x27;s instinct) destroys that audit trail permanently; the *fonds* (all records from one creator, kept together) is the unit of description, never the individual item pulled out and refiled by topic.</li>
+<li><strong>Provenance and original order are evidence, not filing preference.</strong> Records arranged by the creating person or office, in the order that person used them, encode <em>how the records functioned</em> — who touched what, in what sequence. Reorganizing by subject (a librarian&#x27;s instinct) destroys that audit trail permanently; the <em>fonds</em> (all records from one creator, kept together) is the unit of description, never the individual item pulled out and refiled by topic.</li>
 <li><strong>Appraisal is a disposal decision wearing a keep decision&#x27;s clothes.</strong> Most material offered to a repository has no lasting research or evidentiary value. Accepting everything guarantees that nothing gets processed — every accession is implicitly a decision to not process something else instead.</li>
 <li><strong>Processing to item level rarely pays for itself.</strong> A perfect item-level finding aid for a collection sitting in an unprocessed backlog serves no one; a box-level finding aid for an open collection serves everyone who can now find it. Depth of description should track projected use, not completionism.</li>
 <li><strong>Preservation is triage against a fixed budget, not restoration of everything.</strong> The item actively decaying and frequently requested outranks the pristine item nobody has asked for in a decade — spend the conservation budget on the intersection of condition risk and use.</li>
@@ -54,7 +57,7 @@
 <ul>
 <li><strong>When a collection has no documented enduring-value case, default to declining the accession</strong> unless donor-relationship value (a major patron, an anticipated future gift) outweighs the storage and future-processing cost — a documented &quot;no&quot; today is cheap; an undocumented &quot;yes&quot; is a permanent commitment of shelf space and staff time.</li>
 <li><strong>When processing backlog exceeds intake capacity, default to MPLP (More Product, Less Process — Greene &amp; Meissner, 2005) at series or box level</strong> unless the collection is high-use, high-profile, or donor-sensitive enough to justify full item-level treatment.</li>
-<li><strong>When arranging a collection, default to preserving original order</strong> unless it&#x27;s genuinely absent (a box of loose, undifferentiated material) — then impose and *document* a logical order rather than silently &quot;fixing&quot; what looked messy.</li>
+<li><strong>When arranging a collection, default to preserving original order</strong> unless it&#x27;s genuinely absent (a box of loose, undifferentiated material) — then impose and <em>document</em> a logical order rather than silently &quot;fixing&quot; what looked messy.</li>
 <li><strong>DACS multilevel description (collection &gt; series &gt; file &gt; item) is the framework — it&#x27;s overused when applied uniformly at item level regardless of projected use.</strong> Default to collection/series-level description; go deeper only where a specific series is known to be high-demand.</li>
 <li><strong>When two accessions look like duplicate content, check provenance before merging.</strong> The same document copied into two different creators&#x27; files is two different pieces of evidence about custody and use, not one redundant item.</li>
 <li><strong>Digitization is access, not preservation, unless paired with a validated preservation-master format (TIFF/WAV, not a compressed derivative) and a fixity check (checksum) at ingest and on a recurring schedule.</strong> A JPEG scan with no checksum is a convenience copy, not a preservation copy.</li>
@@ -98,9 +101,9 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Mark A. Greene &amp; Dennis Meissner, &quot;More Product, Less Process: Revamping Traditional Archival Processing,&quot; *American Archivist* 68 (2005) — MPLP methodology and the processing-rate case for series/box-level description over item-level.</li>
-<li>Society of American Archivists (SAA), *Describing Archives: A Content Standard (DACS)* — description elements used throughout (scope and content, biographical/historical note, arrangement note, restrictions).</li>
-<li>SAA, *A Glossary of Archival and Records Terminology* — fonds, provenance, original order, accession, deaccession definitions.</li>
+<li>Mark A. Greene &amp; Dennis Meissner, &quot;More Product, Less Process: Revamping Traditional Archival Processing,&quot; <em>American Archivist</em> 68 (2005) — MPLP methodology and the processing-rate case for series/box-level description over item-level.</li>
+<li>Society of American Archivists (SAA), <em>Describing Archives: A Content Standard (DACS)</em> — description elements used throughout (scope and content, biographical/historical note, arrangement note, restrictions).</li>
+<li>SAA, <em>A Glossary of Archival and Records Terminology</em> — fonds, provenance, original order, accession, deaccession definitions.</li>
 <li>Encoded Archival Description (EAD) standard, Library of Congress — machine-readable finding-aid structure.</li>
 <li>Processing-rate figures (18 hrs/lf item-level, 3 hrs/lf MPLP) are stated heuristics representative of commonly reported ranges in the MPLP literature, not a single universal constant — actual rates vary by collection complexity and repository. No direct archivist practitioner has reviewed this file yet — flag corrections via PR.</li>
 </ul>

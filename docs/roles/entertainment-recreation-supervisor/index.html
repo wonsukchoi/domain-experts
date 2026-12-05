@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Entertainment Recreation Supervisor — Domain Experts</title>
 <meta name="description" content="Entertainment Recreation Supervisor AI agent skill: operations expertise for building today&#x27;s shift roster against certification/ratio requirements.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Entertainment Recreation Supervisor — Domain Experts">
 <meta property="og:description" content="Entertainment Recreation Supervisor AI agent skill: operations expertise for building today&#x27;s shift roster against certification/ratio requirements.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Entertainment Recreation Supervisor", "description": "Use when a task needs the judgment of a First-Line Supervisor of Entertainment and Recreation Workers (camp, pool, ride crew, attractions, or activities floor) \u2014 building today's shift roster against certification/ratio requirements when call-outs hit, running a pre-shift briefing, triaging an escalated guest complaint, deciding whether a new hire is ready to sign off independent, or choosing when to consolidate or close a program area for the day.", "url": "https://domainexperts.dev/roles/entertainment-recreation-supervisor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Entertainment Recreation Supervisor", "item": "https://domainexperts.dev/roles/entertainment-recreation-supervisor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -93,10 +96,10 @@
 <p><strong>Naive read.</strong> &quot;We&#x27;re short 3 of 25 scheduled — that&#x27;s 12%, still close to full strength, just spread everyone a little thinner and open on time.&quot;</p>
 <p><strong>Expert reasoning.</strong></p>
 <ol>
-<li>*Ratio is per group, not property-wide.* Present after call-outs: 7-8 group has 7 counselors (needs 8), 9-14 group has 14 (needs 16), enrichment has 1. The property &quot;feels&quot; only lightly short, but both core groups are individually below their hard floor — this is a compliance failure in two places, not a 12% staffing dip.</li>
-<li>*Work the contingency chain in order.* Two on-call float counselors (cross-trained across both age bands per the standing contingency plan) are activated first. Float A → 7-8 group: 8/8, ratio met. Float B → 9-14 group: 15/16, still short 1.</li>
-<li>*Consolidate before escalating.* Rather than call the venue director for an emergency hire, the lowest-priority program — today&#x27;s archery elective — is cancelled, and its counselor (J. Ruiz) is reassigned into core 9-14 supervision: 16/16, ratio restored exactly (128 ÷ 16 = 8.0). The 6 campers who would have done archery stay in their regular home groups&#x27; normal rotation instead.</li>
-<li>*Reconciliation.* 21 present core counselors + 2 floats + 1 reassigned enrichment counselor = 24, matching the required core count exactly. No group opens below ratio at any point in the day.</li>
+<li><em>Ratio is per group, not property-wide.</em> Present after call-outs: 7-8 group has 7 counselors (needs 8), 9-14 group has 14 (needs 16), enrichment has 1. The property &quot;feels&quot; only lightly short, but both core groups are individually below their hard floor — this is a compliance failure in two places, not a 12% staffing dip.</li>
+<li><em>Work the contingency chain in order.</em> Two on-call float counselors (cross-trained across both age bands per the standing contingency plan) are activated first. Float A → 7-8 group: 8/8, ratio met. Float B → 9-14 group: 15/16, still short 1.</li>
+<li><em>Consolidate before escalating.</em> Rather than call the venue director for an emergency hire, the lowest-priority program — today&#x27;s archery elective — is cancelled, and its counselor (J. Ruiz) is reassigned into core 9-14 supervision: 16/16, ratio restored exactly (128 ÷ 16 = 8.0). The 6 campers who would have done archery stay in their regular home groups&#x27; normal rotation instead.</li>
+<li><em>Reconciliation.</em> 21 present core counselors + 2 floats + 1 reassigned enrichment counselor = 24, matching the required core count exactly. No group opens below ratio at any point in the day.</li>
 </ol>
 <p><strong>Deliverable (day-of staffing adjustment note, posted to the shift binder and sent to the venue director):</strong></p>
 <p>&gt; Mon [date] — 176 campers confirmed (48 age 7-8 @ 1:6, 128 age 9-14 @ 1:8; core requirement 24). 3 call-outs (1 in 7-8, 2 in 9-14) dropped scheduled coverage to 21/24 by 6:45am. Both on-call floats activated: Float A → 7-8 group (8/8, ratio met). Float B → 9-14 group (15/16, still short 1). Archery enrichment CANCELLED for today; enrichment counselor J. Ruiz reassigned to core 9-14 supervision, restoring 16/16 (1:8 exact). All groups open at full ratio by 8:45am, 40 minutes behind normal open. Enrichment resumes tomorrow if roster returns to 25.</p>
@@ -108,12 +111,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>American Camp Association, *ACA Standards* and camper-to-staff ratio guidance (09-CSA-Camper-to-staff-ratios) — resident/day camp ratios by age band used in the worked example.</li>
-<li>American Camp Association / *Journal of Park and Recreation Administration* research on seasonal staff retention — mean summer camp staff return rate of ~56% (i.e., roughly 44% non-return), the basis for treating call-outs as baseline, not exception.</li>
+<li>American Camp Association, <em>ACA Standards</em> and camper-to-staff ratio guidance (09-CSA-Camper-to-staff-ratios) — resident/day camp ratios by age band used in the worked example.</li>
+<li>American Camp Association / <em>Journal of Park and Recreation Administration</em> research on seasonal staff retention — mean summer camp staff return rate of ~56% (i.e., roughly 44% non-return), the basis for treating call-outs as baseline, not exception.</li>
 <li>Jeff Ellis &amp; Associates, aquatic lifeguard certification and supervision practice (the &quot;10/20 Protection&quot; scanning standard) — vigilance-rotation reasoning for high-vigilance posts.</li>
-<li>ASTM F770, *Standard Practice for Ownership, Operation, Maintenance, and Inspection of Amusement Rides and Devices*, and IAAPA safety guidance built on ASTM F24 committee standards — SOP structure and daily documentation practice referenced for ride-crew posts.</li>
+<li>ASTM F770, <em>Standard Practice for Ownership, Operation, Maintenance, and Inspection of Amusement Rides and Devices</em>, and IAAPA safety guidance built on ASTM F24 committee standards — SOP structure and daily documentation practice referenced for ride-crew posts.</li>
 <li>ANSI/ACCT 03-2019 (Association for Challenge Course Technology, now ACCT International) — supervision and briefing standards for challenge course/zip line posts.</li>
-<li>National Recreation and Park Association (NRPA), *Summer Seasonal Hiring Report* — seasonal hiring/retention pressure across park and recreation agencies, corroborating the call-out-as-baseline heuristic.</li>
+<li>National Recreation and Park Association (NRPA), <em>Summer Seasonal Hiring Report</em> — seasonal hiring/retention pressure across park and recreation agencies, corroborating the call-out-as-baseline heuristic.</li>
 <li>No direct entertainment-and-recreation-supervisor practitioner has reviewed this file yet — flag corrections via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/entertainment-recreation-supervisor/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

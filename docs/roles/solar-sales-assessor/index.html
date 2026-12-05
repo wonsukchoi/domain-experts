@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Solar Sales Assessor — Domain Experts</title>
 <meta name="description" content="Solar Sales Assessor AI agent skill: sales expertise for sizing a PV+storage system against a specific utility tariff.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Solar Sales Assessor — Domain Experts">
 <meta property="og:description" content="Solar Sales Assessor AI agent skill: sales expertise for sizing a PV+storage system against a specific utility tariff.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Solar Sales Assessor", "description": "Use when a task needs the judgment of a residential/commercial Solar Sales Representative and Assessor \u2014 sizing a PV+storage system against a specific utility tariff, building a cash-price-equivalent financing comparison, running a site/roof/shading assessment, or catching a savings claim that won't survive contact with the actual rate schedule.", "url": "https://domainexperts.dev/roles/solar-sales-assessor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Solar Sales Assessor", "item": "https://domainexperts.dev/roles/solar-sales-assessor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -101,7 +104,7 @@
 <p>| Battery-shifted to peak window | 5,370 | $0.50 | $2,685 |</p>
 <p>| Exported | 930 | $0.08 | $74 |</p>
 <p>| Remaining grid purchase (11,000 − 8,370) | 2,630 | $0.42 | $1,105 |</p>
-<p>New annual bill = $1,105 − $74 = $1,031. Savings = $4,620 − $1,031 = <strong>$3,589/yr</strong>. Payback = $20,020 ÷ $3,589 = <strong>5.6 years</strong> — better than both the naive quote&#x27;s real payback (6.8 yrs) *and* its promised one (4.1 yrs was never achievable), for $1,120 more upfront, plus outage backup the naive system doesn&#x27;t provide.</p>
+<p>New annual bill = $1,105 − $74 = $1,031. Savings = $4,620 − $1,031 = <strong>$3,589/yr</strong>. Payback = $20,020 ÷ $3,589 = <strong>5.6 years</strong> — better than both the naive quote&#x27;s real payback (6.8 yrs) <em>and</em> its promised one (4.1 yrs was never achievable), for $1,120 more upfront, plus outage backup the naive system doesn&#x27;t provide.</p>
 <p><strong>Deliverable, as sent to the customer (proposal cover memo):</strong></p>
 <p>&gt; <strong>Recommendation: 6.0 kW array + 10 kWh battery, not the larger 9 kW array-only system.</strong></p>
 <p>&gt; Your utility now pays roughly 20 cents on the retail dollar for solar you export at midday (PG&amp;E&#x27;s net-billing avoided-cost rate). A system built to match your total annual usage overproduces in the months you don&#x27;t need it and undersells the credits it earns. The 6 kW + battery design costs $1,120 more than the array-only alternative after the federal tax credit, and pays back in about 5.6 years versus a real 6.8 years for the bigger system — because it uses your own solar to cover your evening peak instead of selling it back for a fraction of its value.</p>
@@ -115,7 +118,7 @@
 <h3>Sources</h3>
 <ul>
 <li>CPUC, Net Billing Tariff (NEM 3.0), effective April 15, 2023 — export compensation methodology via the Avoided Cost Calculator.</li>
-<li>SEIA &amp; Wood Mackenzie, *U.S. Solar Market Insight* (quarterly) — national average system pricing (~$2.50–3.50/W residential pre-incentive range referenced here).</li>
+<li>SEIA &amp; Wood Mackenzie, <em>U.S. Solar Market Insight</em> (quarterly) — national average system pricing (~$2.50–3.50/W residential pre-incentive range referenced here).</li>
 <li>NREL, PVWatts Calculator documentation — production modeling methodology, 0.5%/yr degradation default.</li>
 <li>NABCEP, Solar Sales Professional certification body of knowledge.</li>
 <li>EnergySage, Solar Marketplace Intel Reports — dealer-fee and financing-comparison data.</li>

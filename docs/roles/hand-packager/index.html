@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Hand Packager — Domain Experts</title>
 <meta name="description" content="Hand Packager AI agent skill: operations expertise for calculating void-fill/cushioning for a shipment&#x27;s fragility class.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Hand Packager — Domain Experts">
 <meta property="og:description" content="Hand Packager AI agent skill: operations expertise for calculating void-fill/cushioning for a shipment&#x27;s fragility class.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Hand Packager", "description": "Use when a task needs the judgment of a Hand Packager \u2014 calculating void-fill/cushioning for a shipment's fragility class, verifying net-weight compliance against Maximum Allowable Variation on a sold-by-weight product, executing an allergen changeover validation between production runs, deciding whether a fixed line rate is trading against defect rate, or flagging a repetitive-motion risk on a hand-pack station.", "url": "https://domainexperts.dev/roles/hand-packager/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Hand Packager", "item": "https://domainexperts.dev/roles/hand-packager/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -111,11 +114,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>National Institute of Standards and Technology, *Handbook 133 — Checking the Net Contents of Packaged Goods* (current edition) — the average-requirement and Maximum Allowable Variation concepts for sold-by-weight packages; exact MAV percentages by declared-weight class should be checked against the currently published table, treated here as planning-level bands.</li>
+<li>National Institute of Standards and Technology, <em>Handbook 133 — Checking the Net Contents of Packaged Goods</em> (current edition) — the average-requirement and Maximum Allowable Variation concepts for sold-by-weight packages; exact MAV percentages by declared-weight class should be checked against the currently published table, treated here as planning-level bands.</li>
 <li>U.S. Food and Drug Administration, Food Allergen Labeling and Consumer Protection Act (2004) and the FASTER Act (2021, effective 2023) — the nine major food allergens requiring declaration and cross-contact control (milk, egg, fish, shellfish, tree nuts, peanuts, wheat, soybeans, sesame).</li>
 <li>Sealed Air Corporation packaging-engineering literature and the ISTA (International Safe Transit Association) 3-Series test procedures — cushion-curve methodology and fragility (G-rating) classification underlying void-fill selection.</li>
 <li>American Conference of Governmental Industrial Hygienists (ACGIH), Threshold Limit Value for Hand Activity Level — the HAL/peak-force framework for repetitive hand-intensive task risk, used as a stated heuristic for the reps-per-hour and force zones referenced here.</li>
-<li>Benjamin Niebel and Andris Freivalds, *Methods, Standards, and Work Design* (McGraw-Hill) — predetermined time systems and the speed-accuracy tradeoff in manual assembly/packing tasks underlying the line-rate-vs-defect-rate framing.</li>
+<li>Benjamin Niebel and Andris Freivalds, <em>Methods, Standards, and Work Design</em> (McGraw-Hill) — predetermined time systems and the speed-accuracy tradeoff in manual assembly/packing tasks underlying the line-rate-vs-defect-rate framing.</li>
 <li>Bureau of Labor Statistics, Survey of Occupational Injuries and Illnesses, food and packaging manufacturing sector data — basis for repetitive-motion/musculoskeletal disorders being a leading injury category in high-volume hand-packing.</li>
 <li>No direct hand-packager practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

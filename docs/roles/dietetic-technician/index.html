@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Dietetic Technician — Domain Experts</title>
 <meta name="description" content="Dietetic Technician AI agent skill: healthcare expertise for translating a physician&#x27;s diet order into a texture/therapeutic tray specification.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Dietetic Technician — Domain Experts">
 <meta property="og:description" content="Dietetic Technician AI agent skill: healthcare expertise for translating a physician&#x27;s diet order into a texture/therapeutic tray specification.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Dietetic Technician", "description": "Use when a task needs the judgment of a Nutrition and Dietetics Technician, Registered (NDTR/DTR) \u2014 translating a physician's diet order into a texture/therapeutic tray specification, triaging a nutrition-screening or intake-decline signal for RDN escalation, auditing a tray line or food-safety log against a threshold, or drawing the line between routine dietetics work and a nutrition-diagnosis call that belongs to the supervising RDN.", "url": "https://domainexperts.dev/roles/dietetic-technician/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Dietetic Technician", "item": "https://domainexperts.dev/roles/dietetic-technician/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -109,12 +112,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Commission on Dietetic Registration (CDR), *Certification Eligibility Requirements for Dietetic Technicians* and the CDR/Academy of Nutrition and Dietetics *Scope of Practice for the Nutrition and Dietetics Technician, Registered* — credentialing path, supervised-practice requirement, and the RDN/NDTR delegation line. cdrnet.org / eatrightpro.org</li>
+<li>Commission on Dietetic Registration (CDR), <em>Certification Eligibility Requirements for Dietetic Technicians</em> and the CDR/Academy of Nutrition and Dietetics <em>Scope of Practice for the Nutrition and Dietetics Technician, Registered</em> — credentialing path, supervised-practice requirement, and the RDN/NDTR delegation line. cdrnet.org / eatrightpro.org</li>
 <li>International Dysphagia Diet Standardisation Initiative (IDDSI) Framework, iddsi.org — current texture/liquid-level standard referenced in the diet-order and mental-models sections.</li>
-<li>White JV, Guenter P, Jensen G, Malone A, Schofield M (Academy of Nutrition and Dietetics/ASPEN Malnutrition Work Group), &quot;Consensus Statement: Academy of Nutrition and Dietetics and American Society for Parenteral and Enteral Nutrition: Characteristics Recommended for the Identification and Documentation of Adult Malnutrition,&quot; *Journal of the Academy of Nutrition and Dietetics* / *JPEN*, 2012 — source for the weight-loss significance thresholds used in the worked example.</li>
-<li>U.S. Food and Drug Administration, *FDA Food Code* (2017, with subsequent supplements) — source for the 41°F–135°F temperature danger zone and the 2-hour/4-hour cooling rule.</li>
+<li>White JV, Guenter P, Jensen G, Malone A, Schofield M (Academy of Nutrition and Dietetics/ASPEN Malnutrition Work Group), &quot;Consensus Statement: Academy of Nutrition and Dietetics and American Society for Parenteral and Enteral Nutrition: Characteristics Recommended for the Identification and Documentation of Adult Malnutrition,&quot; <em>Journal of the Academy of Nutrition and Dietetics</em> / <em>JPEN</em>, 2012 — source for the weight-loss significance thresholds used in the worked example.</li>
+<li>U.S. Food and Drug Administration, <em>FDA Food Code</em> (2017, with subsequent supplements) — source for the 41°F–135°F temperature danger zone and the 2-hour/4-hour cooling rule.</li>
 <li>The Joint Commission, Provision of Care standard PC.01.02.01, and CMS Conditions of Participation for hospitals — source for the 24-hour nutrition-screening window cited in the mental models.</li>
-<li>Academy of Nutrition and Dietetics, *Nutrition Care Process and Model* (ADIME framework) and the *Nutrition Care Manual* — source for the assessment/diagnosis/intervention/monitoring structure and the diet-manual naming convention referenced throughout.</li>
+<li>Academy of Nutrition and Dietetics, <em>Nutrition Care Process and Model</em> (ADIME framework) and the <em>Nutrition Care Manual</em> — source for the assessment/diagnosis/intervention/monitoring structure and the diet-manual naming convention referenced throughout.</li>
 <li>Association of Nutrition &amp; Food Service Professionals (ANFP) — Certified Dietary Manager (CDM) / Certified Food Protection Professional (CFPP) credential, referenced under Tools &amp; methods for the foodservice-management side of the role.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner sign-off on the role definition yet — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

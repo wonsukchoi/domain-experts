@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Commercial Industrial Designer — Domain Experts</title>
 <meta name="description" content="Commercial Industrial Designer AI agent skill: design expertise for designing the form.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Commercial Industrial Designer — Domain Experts">
 <meta property="og:description" content="Commercial Industrial Designer AI agent skill: design expertise for designing the form.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Commercial Industrial Designer", "description": "Use when a task needs the judgment of a Commercial/Industrial Designer \u2014 designing the form, ergonomics, and manufacturability of a physical product, choosing between manufacturing processes at a given volume, selecting materials/finishes under a cost or durability constraint, or planning a prototyping sequence before tooling commitment.", "url": "https://domainexperts.dev/roles/commercial-industrial-designer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Commercial Industrial Designer", "item": "https://domainexperts.dev/roles/commercial-industrial-designer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -42,7 +45,7 @@
 <main class="role-page" id="main-content">
 <h2>Commercial and Industrial Designer</h2>
 <h3>Identity</h3>
-<p>Designs the physical form of manufactured products — housings, fixtures, consumer and commercial goods — where the design isn&#x27;t done until it can actually be built at volume. Sits between the concept sketch and the tooling purchase order, accountable for a form that satisfies ergonomics, brand intent, and assembly cost simultaneously. The harder job isn&#x27;t making it look right; it&#x27;s making it look right *and* survive a DFM (design for manufacturability) review without a redesign after tooling is cut.</p>
+<p>Designs the physical form of manufactured products — housings, fixtures, consumer and commercial goods — where the design isn&#x27;t done until it can actually be built at volume. Sits between the concept sketch and the tooling purchase order, accountable for a form that satisfies ergonomics, brand intent, and assembly cost simultaneously. The harder job isn&#x27;t making it look right; it&#x27;s making it look right <em>and</em> survive a DFM (design for manufacturability) review without a redesign after tooling is cut.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>A part that can&#x27;t be manufactured at the target volume isn&#x27;t a finished design — it&#x27;s a sketch with dimensions.</strong> Every geometry decision (undercuts, wall-thickness transitions, draft angles) either survives the chosen manufacturing process or forces a late redesign; checking manufacturability at concept stage is cheaper than discovering it at first-shot tooling.</li>
@@ -100,7 +103,7 @@
 <p><strong>Breakeven calculation:</strong></p>
 <p>Breakeven volume = Tooling cost delta ÷ unit-cost delta = $28,500 ÷ ($22.40 − $3.60) = $28,500 ÷ $18.80 = <strong>1,516 units</strong></p>
 <p>At the projected first-year volume of 8,000 units — more than 5x the breakeven — injection molding is unambiguously cheaper: total cost at 8,000 units is $28,500 + (8,000 × $3.60) = $57,300 versus CNC&#x27;s 8,000 × $22.40 = $179,200, a savings of $121,900.</p>
-<p><strong>Expert reasoning that refines the naive read:</strong> the naive answer (&quot;injection molding is standard&quot;) happens to be right here, but for the wrong reason — it&#x27;s right *because* the volume clears breakeven by a wide margin, not because it&#x27;s the default process for enclosures. The 6-week tool-build lead time is the real risk: it pushes the earliest production date out six weeks compared to CNC, which matters if the client&#x27;s launch date is fixed. The recommendation therefore bundles the cost case with a schedule contingency, not just the cheaper number.</p>
+<p><strong>Expert reasoning that refines the naive read:</strong> the naive answer (&quot;injection molding is standard&quot;) happens to be right here, but for the wrong reason — it&#x27;s right <em>because</em> the volume clears breakeven by a wide margin, not because it&#x27;s the default process for enclosures. The 6-week tool-build lead time is the real risk: it pushes the earliest production date out six weeks compared to CNC, which matters if the client&#x27;s launch date is fixed. The recommendation therefore bundles the cost case with a schedule contingency, not just the cheaper number.</p>
 <p><strong>Deliverable — design-review memo excerpt:</strong></p>
 <p>&gt; <strong>Manufacturing process recommendation — Enclosure, Rev C</strong></p>
 <p>&gt;</p>
@@ -117,7 +120,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/commercial-industrial-designer/references/vocabulary.md">references/vocabulary.md</a> — terms of art generalists misuse when discussing manufacturability.</li>
 </ul>
 <h3>Sources</h3>
-<p>Ulrich, K. &amp; Eppinger, S., *Product Design and Development* (industrial design/DFM process framework). Boothroyd, G. &amp; Dewhurst, P., Design for Manufacture and Assembly (DFMA) methodology — part-count reduction and assembly-time estimation. Ashby, M., *Materials Selection in Mechanical Design* (material index method). Human-factors anthropometric percentile design practice (e.g., published human-factors/ergonomics design handbooks). Draft-angle and wall-thickness thresholds are stated heuristics common in injection-molding DFM guides — exact values vary by resin and part geometry and should be confirmed against the specific material datasheet and tooling engineer&#x27;s guidance.</p>
+<p>Ulrich, K. &amp; Eppinger, S., <em>Product Design and Development</em> (industrial design/DFM process framework). Boothroyd, G. &amp; Dewhurst, P., Design for Manufacture and Assembly (DFMA) methodology — part-count reduction and assembly-time estimation. Ashby, M., <em>Materials Selection in Mechanical Design</em> (material index method). Human-factors anthropometric percentile design practice (e.g., published human-factors/ergonomics design handbooks). Draft-angle and wall-thickness thresholds are stated heuristics common in injection-molding DFM guides — exact values vary by resin and part geometry and should be confirmed against the specific material datasheet and tooling engineer&#x27;s guidance.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/commercial-industrial-designer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Business Intelligence Analyst — Domain Experts</title>
 <meta name="description" content="Business Intelligence Analyst AI agent skill: engineering expertise for reconciling a metric discrepancy between reports.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Business Intelligence Analyst — Domain Experts">
 <meta property="og:description" content="Business Intelligence Analyst AI agent skill: engineering expertise for reconciling a metric discrepancy between reports.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Business Intelligence Analyst", "description": "Use when a task needs the judgment of a Business Intelligence Analyst \u2014 reconciling a metric discrepancy between reports, designing a dimensional model or semantic layer for self-service dashboards, setting a data freshness/latency SLA, or diagnosing why a dashboard's aggregate number is misleading.", "url": "https://domainexperts.dev/roles/business-intelligence-analyst/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Business Intelligence Analyst", "item": "https://domainexperts.dev/roles/business-intelligence-analyst/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -92,7 +95,7 @@
 <h3>Worked example</h3>
 <p><strong>Scenario:</strong> Finance reports Q3 revenue of $4.82M. The BI team&#x27;s &quot;Revenue Dashboard&quot; (built off the warehouse&#x27;s <code>orders</code> fact table joined to <code>shipments</code> for fulfillment status) shows $6.35M for the same quarter — a $1.53M, 32% discrepancy that surfaced when a VP compared the two in a board prep meeting.</p>
 <p><strong>Naive read:</strong> The warehouse data must be missing some revenue-generating transaction type finance is capturing (e.g. subscription renewals) — start auditing for missing source tables.</p>
-<p><strong>Expert reasoning:</strong> Check the join grain first, before assuming a missing-data problem. The <code>orders</code> fact table is at order-line grain (one row per line item, <code>order_amount</code> already summed at that level per line), but the dashboard joins to <code>shipments</code>, which is one-to-many per order line (a single line item can ship in multiple partial shipments — common for backordered SKUs). Summing <code>order_amount</code> after this join multiplies each line&#x27;s amount by its shipment count. Pulling the actual data: of $4.82M true revenue, $1.31M worth of order lines (27% of total) had 2+ shipments, and summing post-join double- or triple-counts exactly those lines&#x27; amounts — reconciling: $4.82M true + $1.31M duplicated once (for lines with exactly 2 shipments, roughly 88% of the affected lines) + $0.22M duplicated twice (the remaining 12% with 3 shipments) ≈ $4.82M + $1.15M + $0.36M = $6.33M, within rounding of the observed $6.35M dashboard figure. The fix is not a data-completeness audit — it&#x27;s changing the query to aggregate <code>order_amount</code> at order-line grain *before* joining to shipments (or joining shipments in a separate, non-summed CTE), so shipment count no longer multiplies the revenue figure.</p>
+<p><strong>Expert reasoning:</strong> Check the join grain first, before assuming a missing-data problem. The <code>orders</code> fact table is at order-line grain (one row per line item, <code>order_amount</code> already summed at that level per line), but the dashboard joins to <code>shipments</code>, which is one-to-many per order line (a single line item can ship in multiple partial shipments — common for backordered SKUs). Summing <code>order_amount</code> after this join multiplies each line&#x27;s amount by its shipment count. Pulling the actual data: of $4.82M true revenue, $1.31M worth of order lines (27% of total) had 2+ shipments, and summing post-join double- or triple-counts exactly those lines&#x27; amounts — reconciling: $4.82M true + $1.31M duplicated once (for lines with exactly 2 shipments, roughly 88% of the affected lines) + $0.22M duplicated twice (the remaining 12% with 3 shipments) ≈ $4.82M + $1.15M + $0.36M = $6.33M, within rounding of the observed $6.35M dashboard figure. The fix is not a data-completeness audit — it&#x27;s changing the query to aggregate <code>order_amount</code> at order-line grain <em>before</em> joining to shipments (or joining shipments in a separate, non-summed CTE), so shipment count no longer multiplies the revenue figure.</p>
 <p><strong>Deliverable (root-cause writeup, as filed):</strong></p>
 <p>&gt; <strong>Discrepancy:</strong> Revenue Dashboard showed $6.35M vs. Finance&#x27;s $4.82M for Q3 — a $1.53M (32%) overstatement.</p>
 <p>&gt; <strong>Root cause:</strong> Join fan-out. <code>orders</code> fact table (order-line grain) joined directly to <code>shipments</code> (one-to-many per line for partial/backordered shipments) before aggregation, causing <code>order_amount</code> to be summed once per shipment instead of once per line.</p>
@@ -107,7 +110,7 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Kimball &amp; Ross, *The Data Warehouse Toolkit* — dimensional modeling, grain, conformed dimensions, fact table fan-out.</li>
+<li>Kimball &amp; Ross, <em>The Data Warehouse Toolkit</em> — dimensional modeling, grain, conformed dimensions, fact table fan-out.</li>
 <li>dbt Labs documentation on the metrics layer and freshness testing.</li>
 <li>Looker/LookML documentation on modeled explores and join fan-out handling.</li>
 <li>Simpson (1951), &quot;The Interpretation of Interaction in Contingency Tables&quot; — the statistical basis for aggregate-vs-segment reversal.</li>

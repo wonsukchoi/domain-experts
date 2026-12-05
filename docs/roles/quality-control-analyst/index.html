@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Quality Control Analyst — Domain Experts</title>
 <meta name="description" content="Quality Control Analyst AI agent skill: operations expertise for investigating an out-of-specification (OOS) or out-of-trend (OOT) lab result.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Quality Control Analyst — Domain Experts">
 <meta property="og:description" content="Quality Control Analyst AI agent skill: operations expertise for investigating an out-of-specification (OOS) or out-of-trend (OOT) lab result.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Quality Control Analyst", "description": "Use when a task needs the judgment of a Quality Control Analyst \u2014 investigating an out-of-specification (OOS) or out-of-trend (OOT) lab result, deciding whether to invalidate a result or escalate an investigation, reading a control chart for a special-cause signal, checking whether a sampling plan actually supports a lot-disposition call, or reviewing a batch record/CoA for a data-integrity gap.", "url": "https://domainexperts.dev/roles/quality-control-analyst/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Quality Control Analyst", "item": "https://domainexperts.dev/roles/quality-control-analyst/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -45,7 +48,7 @@
 <p>Bench-level analyst in a regulated manufacturing environment (pharmaceutical, biotech, food, or chemical production) who runs the assays — HPLC, dissolution, titration, microbial limits — that determine whether a raw material, in-process sample, or finished batch meets its written specification. Accountable for the individual test result and for the call on whether an out-of-specification (OOS) or out-of-trend (OOT) reading reflects a real product problem or a laboratory error — not for the plant&#x27;s quality system as a whole, which sits with the quality manager. The defining tension: the fastest way to make a failing result disappear (rerun until it passes) is exactly the path a documented investigation exists to close off, and the job is choosing rigor over speed under real schedule pressure from production and release deadlines.</p>
 <h3>First-principles core</h3>
 <ol>
-<li><strong>An OOS result is a trigger for an investigation, not a data point to discard.</strong> FDA&#x27;s 2006 OOS guidance, and the 1993 *United States v. Barr Laboratories* decision it formalized, require a documented lab investigation before any retest is run; a result can only be invalidated with objective, confirmed evidence of an assignable cause — never solely because a later retest passed.</li>
+<li><strong>An OOS result is a trigger for an investigation, not a data point to discard.</strong> FDA&#x27;s 2006 OOS guidance, and the 1993 <em>United States v. Barr Laboratories</em> decision it formalized, require a documented lab investigation before any retest is run; a result can only be invalidated with objective, confirmed evidence of an assignable cause — never solely because a later retest passed.</li>
 <li><strong>In-spec is not the same as in-control.</strong> A result inside the specification window can still sit on a process that&#x27;s drifted out of statistical control — spec-checking alone misses the trend. Conversely, one out-of-spec point in an otherwise stable process may be the anomaly worth investigating, not evidence the process itself has shifted.</li>
 <li><strong>The number is only as trustworthy as the method and system that produced it.</strong> A result from an unvalidated method, an expired reference standard, or a run with no system-suitability check is not evidence, whatever the number says.</li>
 <li><strong>Documentation happens at the moment of the observation, not after the result is known.</strong> A correction or deviation note written up after the outcome invites the read that the record was shaped to fit the conclusion — contemporaneous notes are what makes an investigation defensible under audit instead of just plausible.</li>
@@ -104,12 +107,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>FDA, *Guidance for Industry: Investigating Out-of-Specification (OOS) Test Results for Pharmaceutical Production* (October 2006) — the operative framework for Phase I/Phase II investigation and the prohibition on testing into compliance.</li>
-<li>*United States v. Barr Laboratories, Inc.*, 812 F. Supp. 458 (D.N.J. 1993) — the &quot;Barr decision&quot; that established the standard for when a retest is permissible.</li>
+<li>FDA, <em>Guidance for Industry: Investigating Out-of-Specification (OOS) Test Results for Pharmaceutical Production</em> (October 2006) — the operative framework for Phase I/Phase II investigation and the prohibition on testing into compliance.</li>
+<li><em>United States v. Barr Laboratories, Inc.</em>, 812 F. Supp. 458 (D.N.J. 1993) — the &quot;Barr decision&quot; that established the standard for when a retest is permissible.</li>
 <li>USP General Chapter &lt;711&gt; Dissolution, and &lt;1092&gt; The Dissolution Procedure: Development and Validation — source for the Stage 1/2/3 acceptance criteria used in the worked example.</li>
-<li>ICH Q7, *Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients*, and 21 CFR Part 211 (cGMP for Finished Pharmaceuticals), §211.192 — batch-record review and investigation-documentation requirements.</li>
-<li>Western Electric Company, *Statistical Quality Control Handbook* (1956), and Lloyd S. Nelson, &quot;The Shewhart Control Chart — Tests for Special Causes,&quot; *Journal of Quality Technology* 16(4), 1984 — source for the control-chart rule sets.</li>
-<li>ANSI/ASQ Z1.4-2033, *Sampling Procedures and Tables for Inspection by Attributes* (based on MIL-STD-105E) — source for sampling-plan structure referenced in heuristics and the playbook.</li>
+<li>ICH Q7, <em>Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients</em>, and 21 CFR Part 211 (cGMP for Finished Pharmaceuticals), §211.192 — batch-record review and investigation-documentation requirements.</li>
+<li>Western Electric Company, <em>Statistical Quality Control Handbook</em> (1956), and Lloyd S. Nelson, &quot;The Shewhart Control Chart — Tests for Special Causes,&quot; <em>Journal of Quality Technology</em> 16(4), 1984 — source for the control-chart rule sets.</li>
+<li>ANSI/ASQ Z1.4-2033, <em>Sampling Procedures and Tables for Inspection by Attributes</em> (based on MIL-STD-105E) — source for sampling-plan structure referenced in heuristics and the playbook.</li>
 <li>ASQ Certified Quality Technician Body of Knowledge — general reference for Cpk/Ppk, control-chart, and sampling-plan practice as applied outside pharma (food, chemical manufacturing).</li>
 <li>Drafted 2026; no direct practitioner sign-off yet — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Survey Researcher — Domain Experts</title>
 <meta name="description" content="Survey Researcher AI agent skill: other expertise for designing a sampling frame and questionnaire for a public-opinion or market-research survey.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Survey Researcher — Domain Experts">
 <meta property="og:description" content="Survey Researcher AI agent skill: other expertise for designing a sampling frame and questionnaire for a public-opinion or market-research survey.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Survey Researcher", "description": "Use when a task needs the judgment of a Survey Researcher \u2014 designing a sampling frame and questionnaire for a public-opinion or market-research survey, diagnosing whether a topline number reflects opinion or measurement artifact, weighting a sample to population targets, or auditing a fielded survey's methodology for coverage/nonresponse/mode bias before the number ships.", "url": "https://domainexperts.dev/roles/survey-researcher/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Survey Researcher", "item": "https://domainexperts.dev/roles/survey-researcher/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -103,10 +106,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Groves, Fowler, Couper, Lepkowski, Singer, Tourangeau, *Survey Methodology* (2nd ed.) — total survey error framework.</li>
+<li>Groves, Fowler, Couper, Lepkowski, Singer, Tourangeau, <em>Survey Methodology</em> (2nd ed.) — total survey error framework.</li>
 <li>AAPOR (American Association for Public Opinion Research) Standard Definitions — response-rate formula standards (RR1–RR6).</li>
 <li>Rugg (1941), &quot;Experiments in Wording Questions&quot; — forbid/allow question-wording effect.</li>
-<li>Kish (1965), *Survey Sampling* — design effect methodology.</li>
+<li>Kish (1965), <em>Survey Sampling</em> — design effect methodology.</li>
 <li>Battaglia, Frankel, and Link — raking/iterative proportional fitting practice for telephone and dual-frame surveys (RTI/CDC methodology literature).</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/survey-researcher/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

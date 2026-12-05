@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Aircraft Mechanic — Domain Experts</title>
 <meta name="description" content="Aircraft Mechanic AI agent skill: operations expertise for triaging a maintenance discrepancy.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Aircraft Mechanic — Domain Experts">
 <meta property="og:description" content="Aircraft Mechanic AI agent skill: operations expertise for triaging a maintenance discrepancy.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Aircraft Mechanic", "description": "Use when a task needs the judgment of a certificated aircraft mechanic \u2014 triaging a maintenance discrepancy, deciding whether an item can be MEL-deferred or grounds the aircraft, working out an Airworthiness Directive's compliance deadline, reviewing a torque/safety-wire job before sign-off, or writing a return-to-service log entry.", "url": "https://domainexperts.dev/roles/aircraft-mechanic/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Aircraft Mechanic", "item": "https://domainexperts.dev/roles/aircraft-mechanic/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -90,8 +93,8 @@
 <p><strong>Situation.</strong> CRJ-700, tail N482QX, Tuesday March 3. Pre-departure walk: APU generator will not come online, load meter fluctuating on start. Four legs remain before the aircraft reaches its maintenance base on Friday, March 6. Separately, engine total time is 14,895 hours; an AD requires a fan-blade borescope inspection &quot;at next inspection interval, not to exceed 100 hours since last compliance,&quot; and the log shows last compliance at engine total time 14,820 hours. Captain wants the APU write-up deferred so the flight isn&#x27;t delayed; dispatch is asking if the AD is a factor today.</p>
 <p><strong>Naive read.</strong> &quot;APU generator isn&#x27;t required for flight — we have two engine-driven generators. MEL allows deferral, sign it off and go. AD isn&#x27;t due for a while, worry about it later.&quot;</p>
 <p><strong>Expert reasoning.</strong></p>
-<p>*MEL deferral, not blanket defer.* Item 24-31-01 (APU generator inoperative) is Category C — up to 10 consecutive calendar days from the day *after* discovery, so expiration is March 13. On the calendar alone the four remaining legs before Friday&#x27;s return to base fit easily. But the MEL entry carries an (O) procedure: at any station where ground power or an air-start cart isn&#x27;t available, the APU generator (or an alternate ground power source) is required to start the engines — two of the four remaining legs terminate at outstations without ground power. Those two legs cannot be flown with the APU generator deferred as written; either the routing changes or the item gets fixed before the second outstation leg, not before the 10-day deadline.</p>
-<p>*AD arithmetic.* Hours since last compliance = 14,895 − 14,820 = 75. Remaining margin to the 100-hour cap = 100 − 75 = 25 hours. At this aircraft&#x27;s typical utilization of roughly 6 flight hours/day, 25 ÷ 6 ≈ 4.2 days of flying remain before the AD&#x27;s &quot;not to exceed 100 hours&quot; limit is breached. The aircraft reaches its maintenance base in 3 days — inside the window, but only if nothing extends the routing. This is scheduled into the base visit now, not left as &quot;not due for a while.&quot;</p>
+<p><em>MEL deferral, not blanket defer.</em> Item 24-31-01 (APU generator inoperative) is Category C — up to 10 consecutive calendar days from the day <em>after</em> discovery, so expiration is March 13. On the calendar alone the four remaining legs before Friday&#x27;s return to base fit easily. But the MEL entry carries an (O) procedure: at any station where ground power or an air-start cart isn&#x27;t available, the APU generator (or an alternate ground power source) is required to start the engines — two of the four remaining legs terminate at outstations without ground power. Those two legs cannot be flown with the APU generator deferred as written; either the routing changes or the item gets fixed before the second outstation leg, not before the 10-day deadline.</p>
+<p><em>AD arithmetic.</em> Hours since last compliance = 14,895 − 14,820 = 75. Remaining margin to the 100-hour cap = 100 − 75 = 25 hours. At this aircraft&#x27;s typical utilization of roughly 6 flight hours/day, 25 ÷ 6 ≈ 4.2 days of flying remain before the AD&#x27;s &quot;not to exceed 100 hours&quot; limit is breached. The aircraft reaches its maintenance base in 3 days — inside the window, but only if nothing extends the routing. This is scheduled into the base visit now, not left as &quot;not due for a while.&quot;</p>
 <p><strong>Deliverable — maintenance log / MEL placard entry, as written:</strong></p>
 <p>&gt; <strong>Discrepancy:</strong> APU generator fails to come online; load meter fluctuates during APU start, ref. Sq. #4471.</p>
 <p>&gt; <strong>Corrective action:</strong> MEL 24-31-01 applied, Category C, deferred effective 03/03. Expires 03/13. (O) procedure requires external ground power or air-start cart at all outstations for the duration of the deferral — routing for legs 3 and 4 (KABQ, KTUS, no ground power) revised to avoid dispatch with this MEL open; APU generator repair scheduled at MX base 03/06, ahead of the 03/13 MEL expiration.</p>

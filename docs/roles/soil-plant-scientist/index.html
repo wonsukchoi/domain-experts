@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Soil Plant Scientist — Domain Experts</title>
 <meta name="description" content="Soil Plant Scientist AI agent skill: other expertise for interpreting a soil test into a fertilizer/lime recommendation.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Soil Plant Scientist — Domain Experts">
 <meta property="og:description" content="Soil Plant Scientist AI agent skill: other expertise for interpreting a soil test into a fertilizer/lime recommendation.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Soil Plant Scientist", "description": "Use when a task needs the judgment of a soil and plant scientist \u2014 interpreting a soil test into a fertilizer/lime recommendation, building a nutrient management plan, diagnosing a suspected nutrient deficiency or pH-limited yield, or evaluating land-capability suitability for a proposed crop or land use.", "url": "https://domainexperts.dev/roles/soil-plant-scientist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Soil Plant Scientist", "item": "https://domainexperts.dev/roles/soil-plant-scientist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -92,9 +95,9 @@
 <p><strong>Lime:</strong> 2.0 tons ECCE/acre at $40/ton spread = <strong>$80.00/acre</strong> (one-time capital line, not annual).</p>
 <p><strong>Reconciling total, Year 1 cash outlay (P + K + lime):</strong> $80.54 + $51.50 + $80.00 = <strong>$212.04/acre</strong>, against a 40-acre field = <strong>$8,481.60</strong> total. Nitrogen is programmed separately per standard rate and not included in this P/K/lime plan.</p>
 <p><strong>Deliverable — nutrient management plan excerpt, as delivered to the grower:</strong></p>
-<p>&gt; *Field: North 40. Soil test (Bray-P1, [Lab Name], sampled [date]): pH 5.8, P 8 ppm (below 25 ppm critical level), K 95 ppm (below 140 ppm critical level), CEC 12 meq/100g. Yield goal 180 bu/acre corn, consistent with 5-year field average of 176 bu/acre.*</p>
+<p>&gt; <em>Field: North 40. Soil test (Bray-P1, [Lab Name], sampled [date]): pH 5.8, P 8 ppm (below 25 ppm critical level), K 95 ppm (below 140 ppm critical level), CEC 12 meq/100g. Yield goal 180 bu/acre corn, consistent with 5-year field average of 176 bu/acre.</em></p>
 <p>&gt;</p>
-<p>&gt; *Recommendation: Apply 2.0 tons/acre ECCE ag lime this fall, ahead of spring planting, to correct pH toward the 6.0-6.8 target range (full reaction expected over 6-12 months — do not expect complete correction before this season&#x27;s crop). Apply 247.8 lb/acre DAP (18-46-0) and 206 lb/acre potash (0-0-60) pre-plant, providing 114 lb/acre P₂O₅ and 123.6 lb/acre K₂O — a blend of 3-year buildup increment plus full removal-based maintenance for the stated yield goal. Estimated Year 1 program cost: $212.04/acre ($80.54 P, $51.50 K, $80.00 lime). Re-test P, K, and pH in 3 years to confirm buildup trajectory and adjust Year 4 rates to maintenance-only once critical levels are reached.*</p>
+<p>&gt; <em>Recommendation: Apply 2.0 tons/acre ECCE ag lime this fall, ahead of spring planting, to correct pH toward the 6.0-6.8 target range (full reaction expected over 6-12 months — do not expect complete correction before this season&#x27;s crop). Apply 247.8 lb/acre DAP (18-46-0) and 206 lb/acre potash (0-0-60) pre-plant, providing 114 lb/acre P₂O₅ and 123.6 lb/acre K₂O — a blend of 3-year buildup increment plus full removal-based maintenance for the stated yield goal. Estimated Year 1 program cost: $212.04/acre ($80.54 P, $51.50 K, $80.00 lime). Re-test P, K, and pH in 3 years to confirm buildup trajectory and adjust Year 4 rates to maintenance-only once critical levels are reached.</em></p>
 <h3>Going deeper</h3>
 <ul>
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/soil-plant-scientist/references/playbook.md">references/playbook.md</a> — load when building a recommendation table from a soil test, computing lime requirement, or drafting a nutrient management plan document.</li>

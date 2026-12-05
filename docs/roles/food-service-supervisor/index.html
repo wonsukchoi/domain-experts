@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Food Service Supervisor — Domain Experts</title>
 <meta name="description" content="Food Service Supervisor AI agent skill: operations expertise for building or fixing a labor schedule against sales-per-labor-hour targets.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Food Service Supervisor — Domain Experts">
 <meta property="og:description" content="Food Service Supervisor AI agent skill: operations expertise for building or fixing a labor schedule against sales-per-labor-hour targets.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Food Service Supervisor", "description": "Use when a task needs the judgment of a shift-level food service supervisor \u2014 building or fixing a labor schedule against sales-per-labor-hour targets, deciding how to cover a no-show or no-call mid-shift, approving a comp/void or cash-drawer variance, running an opening/closing checklist, or de-escalating a customer complaint or minor-labor scheduling conflict on the floor.", "url": "https://domainexperts.dev/roles/food-service-supervisor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Food Service Supervisor", "item": "https://domainexperts.dev/roles/food-service-supervisor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -92,7 +95,7 @@
 </ul>
 <h3>Worked example</h3>
 <p><strong>Situation.</strong> Fast-casual QSR, Friday 5–9pm dinner rush — the highest-volume four-hour block of the week. Scheduled crew for the window: 2 grill, 2 register/counter (one is Employee A, age 16, scheduled 2:00–6:00pm), 1 drive-thru order-taker, 1 shift supervisor. Forecast sales for the window, from the trailing four-Friday average: $3,200. Planned crew labor-hours: 6 crew × 4 hrs = 24. Planned SPLH = $3,200 / 24 = $133.33/hr, comfortably above the chain&#x27;s $50/hr floor. At 4:50pm, the second register cashier (adult, scheduled 5:00–9:00pm) no-call/no-shows.</p>
-<p><strong>Naive read.</strong> &quot;SPLH with 5 crew instead of 6 is $3,200 / 20 hrs = $160/hr — better than plan, we&#x27;re fine uncovered.&quot; A generalist stops there because the aggregate number looks *good*.</p>
+<p><strong>Naive read.</strong> &quot;SPLH with 5 crew instead of 6 is $3,200 / 20 hrs = $160/hr — better than plan, we&#x27;re fine uncovered.&quot; A generalist stops there because the aggregate number looks <em>good</em>.</p>
 <p><strong>Expert reasoning.</strong> SPLH is a lagging, whole-window average — it says nothing about a single register drowning in the first twenty minutes of a rush. By 5:20pm, Register 1 (Employee A, now covering both lines alone) posts three consecutive ticket times of 95s, 110s, and 125s — over the 90-second/3-consecutive threshold, which triggers &quot;open a second station&quot; regardless of what SPLH says. Leaving it uncovered risks drive-thru abandonment, which SPLH won&#x27;t show up as a red number until the sales are already lost.</p>
 <p><strong>Coverage decision, worked in the framework&#x27;s order.</strong> No floater already clocked in (both grill cooks are needed on the line). Supervisor personally covers Register 2 from 5:00–6:00pm while calling a floater. Employee A&#x27;s original shift ends at 6:00pm; rather than let Register 1 go empty, the supervisor asks her to extend to 8:00pm, bringing her total shift to 2:00pm–8:00pm = 6 hours. Six consecutive hours crosses the roughly 5-hour mark where many states require a break for a minor regardless of the federal 16–17 no-hour-cap rule [heuristic — verify against this state&#x27;s specific minor-break statute before extending any minor past 5 hours]. Supervisor schedules Employee A a 15-minute break at 7:00–7:15pm and has the floater, arriving at 6:00pm, cover Register 1 during that window.</p>
 <p><strong>Reconciling labor-hours for the 5–9pm window (actual, crew hours only):</strong></p>
@@ -126,7 +129,7 @@
 <li>ServSafe Manager Book, 7th Edition (National Restaurant Association Educational Foundation) — hot/cold holding temperatures, the two-stage cooling window, and the manager-certification requirement.</li>
 <li>U.S. Department of Labor, Fair Labor Standards Act child-labor provisions and DOL Fact Sheet #43 — federal hour and time-of-day restrictions for 14–15-year-old employees in food service; no federal hour cap for 16–17-year-olds.</li>
 <li>California Labor Code / DLSE meal-and-rest-break rules — cited as one state&#x27;s overlay example (30-min unpaid meal after 5 hrs, second after 10 hrs; 10-min paid rest per 4 hrs), not a federal standard.</li>
-<li>National Restaurant Association, *State of the Restaurant Industry* report (annual) — labor-cost and prime-cost benchmarks by segment.</li>
+<li>National Restaurant Association, <em>State of the Restaurant Industry</em> report (annual) — labor-cost and prime-cost benchmarks by segment.</li>
 <li>Restaurant365 and Toast POS restaurant benchmarking reports — prime-cost target ranges (~60–65% of net sales) used across QSR/fast-casual operators.</li>
 <li>7shifts and Sling scheduling-guide publications — Sales Per Labor Hour (SPLH) as the standard scheduling metric and its typical target bands by concept.</li>
 <li>QSR Magazine&#x27;s annual Drive-Thru Performance Study — order-to-window ticket-time benchmarks and guest-abandonment behavior under long waits.</li>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Electric Motor Power Tool Repairer — Domain Experts</title>
 <meta name="description" content="Electric Motor Power Tool Repairer AI agent skill: operations expertise for reading a megohmmeter/polarization-index test to catch a winding fault.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Electric Motor Power Tool Repairer — Domain Experts">
 <meta property="og:description" content="Electric Motor Power Tool Repairer AI agent skill: operations expertise for reading a megohmmeter/polarization-index test to catch a winding fault.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Electric Motor Power Tool Repairer", "description": "Use when a task needs the judgment of an electric-motor and power-tool repairer \u2014 reading a megohmmeter/polarization-index test to catch a winding fault before failure, deciding rewind vs. replace on a failed induction motor, isolating a bearing fault from a broken-rotor-bar fault, judging brush/commutator wear on a universal motor, or evaluating whether a rewind was actually done to spec.", "url": "https://domainexperts.dev/roles/electric-motor-power-tool-repairer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Electric Motor Power Tool Repairer", "item": "https://domainexperts.dev/roles/electric-motor-power-tool-repairer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -110,9 +113,9 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>IEEE 43-2000, *Recommended Practice for Testing Insulation Resistance of Rotating Machinery* — minimum acceptable IR formula (kV rated + 1, in megohms, at 40°C) and Polarization Index minimum-by-insulation-class table (Class A: 1.5, Class B/F/H: 2.0).</li>
-<li>EASA (Electrical Apparatus Service Association) AR100, *Recommended Practice for the Repair of Rotating Electrical Apparatus* — burnout-oven temperature control (target ≤650–700°F/343–371°C to protect core steel), rewind procedure, and core-loss verification practice.</li>
-<li>EASA/AEMT (Association of Electrical and Mechanical Trades, UK), *The Effect of Repair/Rewinding on Induction Motor Efficiency* (ORNL/EASA/AEMT study, 2003) — a properly executed rewind typically costs under 1 efficiency point; poor practice (uncontrolled burnout temperature, wrong wire gauge or turns count) can cost several points, source for the efficiency-loss guidance cited throughout.</li>
+<li>IEEE 43-2000, <em>Recommended Practice for Testing Insulation Resistance of Rotating Machinery</em> — minimum acceptable IR formula (kV rated + 1, in megohms, at 40°C) and Polarization Index minimum-by-insulation-class table (Class A: 1.5, Class B/F/H: 2.0).</li>
+<li>EASA (Electrical Apparatus Service Association) AR100, <em>Recommended Practice for the Repair of Rotating Electrical Apparatus</em> — burnout-oven temperature control (target ≤650–700°F/343–371°C to protect core steel), rewind procedure, and core-loss verification practice.</li>
+<li>EASA/AEMT (Association of Electrical and Mechanical Trades, UK), <em>The Effect of Repair/Rewinding on Induction Motor Efficiency</em> (ORNL/EASA/AEMT study, 2003) — a properly executed rewind typically costs under 1 efficiency point; poor practice (uncontrolled burnout temperature, wrong wire gauge or turns count) can cost several points, source for the efficiency-loss guidance cited throughout.</li>
 <li>ISO 10816-3, vibration severity classification for rotating machinery — velocity bands (good/satisfactory/unsatisfactory/unacceptable) used for bearing-fault triage.</li>
 <li>Motor current signature analysis (MCSA) literature on broken-rotor-bar sideband detection (±2×slip×line frequency) as distinct from non-synchronous bearing defect frequencies (BPFO/BPFI/BSF/FTF) — standard predictive-maintenance practice, general field knowledge rather than a single named standard.</li>
 <li>ABMA/ISO shaft-and-housing interference-fit tolerance classes for rolling-element bearings — general trade reference for bearing-fit tolerances cited in the playbook.</li>

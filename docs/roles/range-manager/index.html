@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Range Manager — Domain Experts</title>
 <meta name="description" content="Range Manager AI agent skill: other expertise for setting or adjusting permitted AUMs against actual forage production.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Range Manager — Domain Experts">
 <meta property="og:description" content="Range Manager AI agent skill: other expertise for setting or adjusting permitted AUMs against actual forage production.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Range Manager", "description": "Use when a task needs the judgment of a Range Manager \u2014 setting or adjusting permitted AUMs against actual forage production, assessing rangeland health or riparian proper functioning condition, scoping a grazing allotment management plan or annual operating instructions, or diagnosing whether a rangeland site has crossed an ecological threshold that requires restoration rather than rest.", "url": "https://domainexperts.dev/roles/range-manager/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Range Manager", "item": "https://domainexperts.dev/roles/range-manager/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -117,14 +120,14 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Jerry L. Holechek, Rex D. Pieper, Carlton H. Herbel, *Range Management: Principles and Practices*, 6th ed. (Prentice Hall, 2011) — utilization guidelines, AUM/stocking-rate math, proper-use factors by condition class.</li>
-<li>USDI-BLM / USDA-NRCS / USDA-ARS, *Interpreting Indicators of Rangeland Health*, Technical Reference 1734-6, version 5 (Pyke, Herrick, Shaver et al., 2017) — the 17-indicator, three-attribute qualitative assessment protocol.</li>
-<li>BLM National Riparian Service Team, Prichard et al., *Riparian Area Management: Process for Assessing Proper Functioning Condition*, Technical Reference 1737-9 (1998).</li>
-<li>BLM/Forest Service Interagency Technical Reference 1734-3, *Utilization Studies and Residual Measurements* (1996) — grazed-plant, height-weight, and landscape-appearance methods.</li>
+<li>Jerry L. Holechek, Rex D. Pieper, Carlton H. Herbel, <em>Range Management: Principles and Practices</em>, 6th ed. (Prentice Hall, 2011) — utilization guidelines, AUM/stocking-rate math, proper-use factors by condition class.</li>
+<li>USDI-BLM / USDA-NRCS / USDA-ARS, <em>Interpreting Indicators of Rangeland Health</em>, Technical Reference 1734-6, version 5 (Pyke, Herrick, Shaver et al., 2017) — the 17-indicator, three-attribute qualitative assessment protocol.</li>
+<li>BLM National Riparian Service Team, Prichard et al., <em>Riparian Area Management: Process for Assessing Proper Functioning Condition</em>, Technical Reference 1737-9 (1998).</li>
+<li>BLM/Forest Service Interagency Technical Reference 1734-3, <em>Utilization Studies and Residual Measurements</em> (1996) — grazed-plant, height-weight, and landscape-appearance methods.</li>
 <li>USDA-NRCS Ecological Site Information System (ESIS) and Ecosystem Dynamics Interpretive Tool — Ecological Site Description / State-and-Transition Model framework.</li>
 <li>43 CFR Part 4100 (BLM grazing administration regulations); Taylor Grazing Act (1934) and Public Rangelands Improvement Act (1978) — the statutory basis for federal permit administration and monitoring requirements.</li>
-<li>D. D. Briske, J. D. Derner, J. R. Brown, S. D. Fuhlendorf, W. R. Teague, K. M. Havstad, R. L. Gillen, A. J. Ash, W. D. Willms, &quot;Rotational Grazing on Rangelands: Reconciliation of Perception and Experimental Evidence,&quot; *Rangeland Ecology &amp; Management* 61(1), 2008 — the peer-reviewed evidence review on rotational/planned grazing outcomes.</li>
-<li>Society for Range Management — *Rangeland Ecology &amp; Management* journal and the Certified Professional in Rangeland Management (CPRM) credential, as the field&#x27;s professional-standards body.</li>
+<li>D. D. Briske, J. D. Derner, J. R. Brown, S. D. Fuhlendorf, W. R. Teague, K. M. Havstad, R. L. Gillen, A. J. Ash, W. D. Willms, &quot;Rotational Grazing on Rangelands: Reconciliation of Perception and Experimental Evidence,&quot; <em>Rangeland Ecology &amp; Management</em> 61(1), 2008 — the peer-reviewed evidence review on rotational/planned grazing outcomes.</li>
+<li>Society for Range Management — <em>Rangeland Ecology &amp; Management</em> journal and the Certified Professional in Rangeland Management (CPRM) credential, as the field&#x27;s professional-standards body.</li>
 <li>No direct range-manager practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/range-manager/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

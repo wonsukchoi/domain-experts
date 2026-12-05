@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Medical Assistant — Domain Experts</title>
 <meta name="description" content="Medical Assistant AI agent skill: healthcare expertise for taking and triaging vital signs against a standing-order escalation threshold.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Medical Assistant — Domain Experts">
 <meta property="og:description" content="Medical Assistant AI agent skill: healthcare expertise for taking and triaging vital signs against a standing-order escalation threshold.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Medical Assistant", "description": "Use when a task needs the judgment of a medical assistant \u2014 taking and triaging vital signs against a standing-order escalation threshold, administering an injection or 12-lead EKG under a physician's standing order, switching between clinical and administrative tasks within one patient visit, or deciding whether a finding is inside scope-of-practice to handle versus must go straight to the physician or nurse.", "url": "https://domainexperts.dev/roles/medical-assistant/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Medical Assistant", "item": "https://domainexperts.dev/roles/medical-assistant/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -89,7 +92,7 @@
 <li><strong>Letting administrative backlog bleed into clinical-task attention</strong> — rushing an injection or EKG because three phone messages are waiting, when the clinical task is the one with the invisible failure mode.</li>
 </ul>
 <h3>Worked example</h3>
-<p>A family-practice office&#x27;s standing order states: *&quot;MA to notify supervising physician immediately, before completing remaining vitals, if systolic BP ≥160 or diastolic ≥100, or O2 saturation &lt;92%.&quot;* A 58-year-old established patient, Mr. Alvarez, is scheduled for a routine hypertension medication follow-up — reason for visit: &quot;BP check, med refill.&quot;</p>
+<p>A family-practice office&#x27;s standing order states: <em>&quot;MA to notify supervising physician immediately, before completing remaining vitals, if systolic BP ≥160 or diastolic ≥100, or O2 saturation &lt;92%.&quot;</em> A 58-year-old established patient, Mr. Alvarez, is scheduled for a routine hypertension medication follow-up — reason for visit: &quot;BP check, med refill.&quot;</p>
 <p>The MA begins the intake: BP first, per protocol. Reading: <strong>168/104</strong>. That crosses both the systolic (≥160) and diastolic (≥100) thresholds on the very first vital sign taken — pulse, temperature, and O2 saturation haven&#x27;t been checked yet.</p>
 <p>A less experienced read: finish the full vitals set (pulse 96, temp 99.4°F, O2 sat 97%) so the physician gets a complete picture in one report, then flag the BP. Total time to notification: about 4 minutes.</p>
 <p>The correct read, per the standing order&#x27;s explicit language (&quot;immediately, before completing remaining vitals&quot;): stop after the BP reading and notify the physician now — the order doesn&#x27;t say &quot;gather the rest first,&quot; it says the opposite. The remaining vitals get taken after notification, not before.</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Biology Professor — Domain Experts</title>
 <meta name="description" content="Biology Professor AI agent skill: other expertise for writing or defending an NIH/NSF grant budget.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Biology Professor — Domain Experts">
 <meta property="og:description" content="Biology Professor AI agent skill: other expertise for writing or defending an NIH/NSF grant budget.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Biology Professor", "description": "Use when a task needs the judgment of a Biology Professor at a research university \u2014 writing or defending an NIH/NSF grant budget, deciding authorship order on a paper, navigating an IACUC or biosafety protocol, mentoring a PhD student through a stalled project, or converting a course when active-learning data doesn't match student pushback.", "url": "https://domainexperts.dev/roles/biology-professor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Biology Professor", "item": "https://domainexperts.dev/roles/biology-professor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -47,7 +50,7 @@
 <ol>
 <li><strong>A grant budget is a commitment to specific people and specific hours, not a spending plan.</strong> Cutting $25k from a modular NIH budget isn&#x27;t abstract belt-tightening — it&#x27;s a decision about whose salary, whose training, or which aim&#x27;s animal cohort gets smaller, and the choice should be made against what the science can survive losing, not against which line item is easiest to touch.</li>
 <li><strong>Reproducibility is designed into the protocol before the first data point, not audited after the paper is drafted.</strong> A postdoc&#x27;s result that looks &quot;too clean&quot; almost never gets caught by re-analysis of the same dataset; it gets caught by handing the frozen protocol to a second trainee and seeing if they get the same number, which is why NIH&#x27;s 2016 rigor-and-reproducibility policy requires the plan stated up front, not the fix after a referee asks.</li>
-<li><strong>Authorship order is a negotiated allocation of credit, decided against a stated contribution standard, not a default seniority ladder.</strong> Deferring it until submission week turns every dispute into a relationship problem instead of a criteria problem; the National Academies&#x27; *On Being a Scientist* standard (substantial contribution to conception, execution, or interpretation, plus manuscript approval) exists so the conversation has a document to point to.</li>
+<li><strong>Authorship order is a negotiated allocation of credit, decided against a stated contribution standard, not a default seniority ladder.</strong> Deferring it until submission week turns every dispute into a relationship problem instead of a criteria problem; the National Academies&#x27; <em>On Being a Scientist</em> standard (substantial contribution to conception, execution, or interpretation, plus manuscript approval) exists so the conversation has a document to point to.</li>
 <li><strong>A compliance protocol (IACUC, IBC, biosafety) is a gate on the calendar, not paperwork running in parallel with the science.</strong> An unapproved amendment doesn&#x27;t slow the work down — it stops it, because no compliant institution lets a wet-lab experiment proceed on a protocol that doesn&#x27;t cover it, and amendment review routinely runs four to eight weeks.</li>
 <li><strong>In lab mentorship, the trainee&#x27;s stalled project is usually a resourcing or scoping failure, not a competence failure — but it gets diagnosed as competence by default.</strong> A PhD student six months behind on an aim is far more often blocked on reagent lead time, an unbooked shared instrument, or a scope that quietly grew than on ability, and treating it as an ability problem burns the mentoring relationship on the wrong diagnosis.</li>
 </ol>
@@ -97,14 +100,14 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Freeman, S. et al., &quot;Active learning increases student performance in science, engineering, and mathematics,&quot; *PNAS* 111(23), 2014 — the 225-study meta-analysis behind the exam-score/DFW-rate vs. evaluation-comfort heuristic. https://www.pnas.org/doi/10.1073/pnas.1319030111</li>
-<li>Handelsman, J. et al., &quot;Scientific Teaching,&quot; *Science* 304(5670), 2004 — the evidence-based, backward-designed teaching framework underlying the wet-lab course heuristics.</li>
-<li>National Academies of Sciences, Engineering, and Medicine, *On Being a Scientist: A Guide to Responsible Conduct in Research*, 4th ed. (2009) — the contribution standard used for the authorship framework.</li>
+<li>Freeman, S. et al., &quot;Active learning increases student performance in science, engineering, and mathematics,&quot; <em>PNAS</em> 111(23), 2014 — the 225-study meta-analysis behind the exam-score/DFW-rate vs. evaluation-comfort heuristic. https://www.pnas.org/doi/10.1073/pnas.1319030111</li>
+<li>Handelsman, J. et al., &quot;Scientific Teaching,&quot; <em>Science</em> 304(5670), 2004 — the evidence-based, backward-designed teaching framework underlying the wet-lab course heuristics.</li>
+<li>National Academies of Sciences, Engineering, and Medicine, <em>On Being a Scientist: A Guide to Responsible Conduct in Research</em>, 4th ed. (2009) — the contribution standard used for the authorship framework.</li>
 <li>NIH, &quot;Rigor and Reproducibility&quot; policy (effective 2016, NOT-OD-16-011) and NIH Grants Policy Statement — modular budget mechanics, biosketch, and Data Management and Sharing Plan requirements.</li>
 <li>National Institutes of Health, Office of Laboratory Animal Welfare — IACUC protocol and amendment review practice; typical amendment review timelines of 4–8 weeks are a stated field heuristic, not a fixed regulatory number.</li>
 <li>NIH Guidelines for Research Involving Recombinant or Synthetic Nucleic Acid Molecules — Institutional Biosafety Committee review basis.</li>
 <li>National Association of Biology Teachers, Position Statement on Teaching Evolution (2011, reaffirmed) — basis for the nature-of-science reframing heuristic.</li>
-<li>AAAS, *Vision and Change in Undergraduate Biology Education: A Call to Action* (2011) — the field&#x27;s own case for active, backward-designed biology curricula.</li>
+<li>AAAS, <em>Vision and Change in Undergraduate Biology Education: A Call to Action</em> (2011) — the field&#x27;s own case for active, backward-designed biology curricula.</li>
 <li>CRediT (Contributor Roles Taxonomy, NISO-approved) — the contribution-statement standard referenced in Tools &amp; methods.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner sign-off yet — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

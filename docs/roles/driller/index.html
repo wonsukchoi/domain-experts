@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Driller — Domain Experts</title>
 <meta name="description" content="Driller AI agent skill: operations expertise for diagnosing a drilling break or kick warning sign.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Driller — Domain Experts">
 <meta property="og:description" content="Driller AI agent skill: operations expertise for diagnosing a drilling break or kick warning sign.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Driller", "description": "Use when a task needs the judgment of a rotary drill operator (driller) \u2014 diagnosing a drilling break or kick warning sign, running well-control shut-in and kill-mud-weight calculations, setting trip margin and swab/surge limits before pulling out of hole, optimizing weight-on-bit and RPM against mechanical specific energy, or reviewing a rig-floor near-miss.", "url": "https://domainexperts.dev/roles/driller/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Driller", "item": "https://domainexperts.dev/roles/driller/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -118,13 +121,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Adam T. Bourgoyne Jr. et al., *Applied Drilling Engineering*, SPE Textbook Series Vol. 2 — kill-sheet formulas, kick tolerance, and the 0.052 psi/ft-per-ppg hydrostatic constant used throughout.</li>
-<li>Robert D. Grace, *Blowout and Well Control Handbook* (Gulf Professional Publishing) — Driller&#x27;s Method vs. Wait-and-Weight comparison and shut-in procedure.</li>
-<li>Neal Adams &amp; Larry Kuhlman, *Kicks and Blowout Control* — kick warning signs, shut-in decision criteria.</li>
-<li>API RP 59, *Recommended Practice for Well Control Operations* — shut-in and kill procedure standard referenced in the worked example&#x27;s 0.2 ppg safety-margin practice.</li>
+<li>Adam T. Bourgoyne Jr. et al., <em>Applied Drilling Engineering</em>, SPE Textbook Series Vol. 2 — kill-sheet formulas, kick tolerance, and the 0.052 psi/ft-per-ppg hydrostatic constant used throughout.</li>
+<li>Robert D. Grace, <em>Blowout and Well Control Handbook</em> (Gulf Professional Publishing) — Driller&#x27;s Method vs. Wait-and-Weight comparison and shut-in procedure.</li>
+<li>Neal Adams &amp; Larry Kuhlman, <em>Kicks and Blowout Control</em> — kick warning signs, shut-in decision criteria.</li>
+<li>API RP 59, <em>Recommended Practice for Well Control Operations</em> — shut-in and kill procedure standard referenced in the worked example&#x27;s 0.2 ppg safety-margin practice.</li>
 <li>IADC Drilling Manual (International Association of Drilling Contractors) — rig floor procedure and IADC WellCAP certification content.</li>
 <li>F.E. Dupriest &amp; W.L. Koederitz, &quot;Maximizing Drill Rates with Real-Time Surveillance of Mechanical Specific Energy,&quot; SPE/IADC 92194 (2005) — MSE and founder-point concept behind the WOB/RPM heuristic.</li>
-<li>National Commission on the BP Deepwater Horizon Oil Spill, *Deep Water: The Gulf Oil Disaster* (2011) — postmortem source for the &quot;drilling through the warning sign&quot; and missed-flow-check failure pattern in Common failure modes.</li>
+<li>National Commission on the BP Deepwater Horizon Oil Spill, <em>Deep Water: The Gulf Oil Disaster</em> (2011) — postmortem source for the &quot;drilling through the warning sign&quot; and missed-flow-check failure pattern in Common failure modes.</li>
 <li>No direct driller practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/driller/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

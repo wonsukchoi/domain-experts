@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Curator — Domain Experts</title>
 <meta name="description" content="Curator AI agent skill: other expertise for evaluating whether to accept a donated collection or object.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Curator — Domain Experts">
 <meta property="og:description" content="Curator AI agent skill: other expertise for evaluating whether to accept a donated collection or object.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Curator", "description": "Use when a task needs the judgment of a museum or gallery curator \u2014 evaluating whether to accept a donated collection or object, writing an acquisition or deaccession recommendation, resolving a provenance or repatriation question, deciding a loan request, or drafting exhibition label copy.", "url": "https://domainexperts.dev/roles/curator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Curator", "item": "https://domainexperts.dev/roles/curator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -99,15 +102,15 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>American Alliance of Museums (AAM), *Code of Ethics for Museums* (1993, amended 2000) — collections stewardship and deaccessioning-proceeds standard.</li>
-<li>Association of Art Museum Directors (AAMD), *Policy on Deaccessioning* / &quot;direct care&quot; definition (amended 2022, bringing AAMD in line with AAM and FASB) — restricted use of deaccessioning proceeds; excludes salaries and exhibition-mounting costs.</li>
-<li>AAM, *Guidelines Concerning the Unlawful Appropriation of Objects During the Nazi Era* (1999, amended 2001) — 1933–1945 provenance-gap identification and disclosure via the AAM Nazi-Era Provenance Internet Portal.</li>
+<li>American Alliance of Museums (AAM), <em>Code of Ethics for Museums</em> (1993, amended 2000) — collections stewardship and deaccessioning-proceeds standard.</li>
+<li>Association of Art Museum Directors (AAMD), <em>Policy on Deaccessioning</em> / &quot;direct care&quot; definition (amended 2022, bringing AAMD in line with AAM and FASB) — restricted use of deaccessioning proceeds; excludes salaries and exhibition-mounting costs.</li>
+<li>AAM, <em>Guidelines Concerning the Unlawful Appropriation of Objects During the Nazi Era</em> (1999, amended 2001) — 1933–1945 provenance-gap identification and disclosure via the AAM Nazi-Era Provenance Internet Portal.</li>
 <li>43 CFR Part 10, Native American Graves Protection and Repatriation Act regulations (final rule revision effective January 12, 2024) — consultation and consent-before-display/access/research requirements, competing-claim and transfer timelines.</li>
-<li>Nancy H. Yeide, Konstantin Akinsha &amp; Amy L. Walsh, *The AAM Guide to Provenance Research* (American Alliance of Museums, 2001).</li>
-<li>Beverly Serrell, *Exhibit Labels: An Interpretive Approach* (2nd ed., Rowman &amp; Littlefield/AltaMira Press, 2015) — label-length and reading-level benchmarks.</li>
-<li>Collections Trust, *SPECTRUM* — UK museum collections-documentation standard, widely referenced beyond the UK.</li>
-<li>Adrian George, *The Curator&#x27;s Handbook* (Thames &amp; Hudson, 2015) — acquisitions, exhibition development, and loans in working practice.</li>
-<li>ICOM (International Council of Museums), *ICOM Code of Ethics for Museums* (2004; museum definition revised 2022); ICOM Red Lists of cultural property at risk.</li>
+<li>Nancy H. Yeide, Konstantin Akinsha &amp; Amy L. Walsh, <em>The AAM Guide to Provenance Research</em> (American Alliance of Museums, 2001).</li>
+<li>Beverly Serrell, <em>Exhibit Labels: An Interpretive Approach</em> (2nd ed., Rowman &amp; Littlefield/AltaMira Press, 2015) — label-length and reading-level benchmarks.</li>
+<li>Collections Trust, <em>SPECTRUM</em> — UK museum collections-documentation standard, widely referenced beyond the UK.</li>
+<li>Adrian George, <em>The Curator&#x27;s Handbook</em> (Thames &amp; Hudson, 2015) — acquisitions, exhibition development, and loans in working practice.</li>
+<li>ICOM (International Council of Museums), <em>ICOM Code of Ethics for Museums</em> (2004; museum definition revised 2022); ICOM Red Lists of cultural property at risk.</li>
 </ul>
 <p>No direct practitioner review of this file yet — flag corrections via PR.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/curator/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

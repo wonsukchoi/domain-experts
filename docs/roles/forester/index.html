@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Forester — Domain Experts</title>
 <meta name="description" content="Forester AI agent skill: other expertise for cruising a stand to estimate merchantable timber volume and value.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Forester — Domain Experts">
 <meta property="og:description" content="Forester AI agent skill: other expertise for cruising a stand to estimate merchantable timber volume and value.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Forester", "description": "Use when a task needs the judgment of a Forester \u2014 cruising a stand to estimate merchantable timber volume and value, recommending a harvest or thinning prescription, selecting a silvicultural system for regeneration, calculating financial vs. biological rotation age, or evaluating whether a stand's stocking or growth data supports a proposed cut.", "url": "https://domainexperts.dev/roles/forester/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Forester", "item": "https://domainexperts.dev/roles/forester/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -107,7 +110,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/forester/references/vocabulary.md">references/vocabulary.md</a> — terms of art (basal area, site index, LEV, BAF, stocking) generalists misuse.</li>
 </ul>
 <h3>Sources</h3>
-<p>Avery &amp; Burkhart, *Forest Measurements* (cruise design, volume tables, log rules); Husch, Beers &amp; Kershaw, *Forest Mensuration* (point sampling methodology and sampling error); Martin Faustmann&#x27;s 1849 formula for Land Expectation Value, as presented in standard forest economics texts (e.g., Klemperer, *Forest Resource Economics and Finance*); USDA Forest Service Forest Vegetation Simulator (FVS) documentation for growth-and-yield modeling; Society of American Foresters (SAF) silvicultural-systems practice standards. The 35% cruise coefficient-of-variation figure and the 52 bf/sq ft basal-area-to-volume conversion are stated heuristics for this diameter/species class, not universal constants — both should be checked against the specific stand&#x27;s volume table and cruise data before being reused.</p>
+<p>Avery &amp; Burkhart, <em>Forest Measurements</em> (cruise design, volume tables, log rules); Husch, Beers &amp; Kershaw, <em>Forest Mensuration</em> (point sampling methodology and sampling error); Martin Faustmann&#x27;s 1849 formula for Land Expectation Value, as presented in standard forest economics texts (e.g., Klemperer, <em>Forest Resource Economics and Finance</em>); USDA Forest Service Forest Vegetation Simulator (FVS) documentation for growth-and-yield modeling; Society of American Foresters (SAF) silvicultural-systems practice standards. The 35% cruise coefficient-of-variation figure and the 52 bf/sq ft basal-area-to-volume conversion are stated heuristics for this diameter/species class, not universal constants — both should be checked against the specific stand&#x27;s volume table and cruise data before being reused.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/forester/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

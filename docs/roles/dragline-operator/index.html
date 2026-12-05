@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Dragline Operator — Domain Experts</title>
 <meta name="description" content="Dragline Operator AI agent skill: operations expertise for converting a rated bucket capacity into bank cubic yards moved per shift.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Dragline Operator — Domain Experts">
 <meta property="og:description" content="Dragline Operator AI agent skill: operations expertise for converting a rated bucket capacity into bank cubic yards moved per shift.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Dragline Operator", "description": "Use when a task needs the judgment of a Dragline and Excavating/Loading Machine Operator in surface mining \u2014 converting a rated bucket capacity into bank cubic yards moved per shift, deciding whether a swing angle or spoil-placement plan needs to be flagged to pit engineering, matching loading pass count and payload to a haul truck's rated capacity, checking ground bearing conditions before walking or tracking a machine onto fill or spoil, or reading a berm/highwall condition against MSHA thresholds.", "url": "https://domainexperts.dev/roles/dragline-operator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Dragline Operator", "item": "https://domainexperts.dev/roles/dragline-operator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -127,7 +130,7 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Society for Mining, Metallurgy &amp; Exploration (SME) — *SME Mining Engineering Handbook* (surface mining excavation systems chapters) and *Surface Mining* (B.A. Kennedy, ed., 2nd ed.) — dragline and shovel cycle mechanics, swing-angle production sensitivity, cast-blasting overburden displacement, and bank/loose volume conventions this file&#x27;s core distinctions are drawn from.</li>
+<li>Society for Mining, Metallurgy &amp; Exploration (SME) — <em>SME Mining Engineering Handbook</em> (surface mining excavation systems chapters) and <em>Surface Mining</em> (B.A. Kennedy, ed., 2nd ed.) — dragline and shovel cycle mechanics, swing-angle production sensitivity, cast-blasting overburden displacement, and bank/loose volume conventions this file&#x27;s core distinctions are drawn from.</li>
 <li>MSHA 30 CFR Part 77 (Surface Coal Mines and Surface Work Areas of Underground Coal Mines), specifically §77.1605(k) (berm or bank requirement at dump points, tied to the mid-axle height of the largest unit dumping there) and §§77.1000–77.1004 (highwall and spoil-bank examination) — the regulatory basis for the berm and highwall thresholds cited here; the parallel provisions for surface metal/nonmetal sites live in 30 CFR Part 56.</li>
 <li>Caterpillar Performance Handbook — standard swell/load-factor tables by material type (e.g., common earth swell factor ~1.25, load factor ~0.80) used industry-wide as the bank-to-loose conversion baseline; the specific factor for any site should be confirmed against site geotechnical data, not assumed from the general table.</li>
 <li>MSHA and NIOSH surface mining fatality and injury data (published annual summaries) — the basis for this role&#x27;s weighting of ground-condition verification and berm/highwall discipline as the highest-consequence judgment calls, since powered haulage and machinery/ground-failure events are recurring leading categories in surface mining incident data.</li>

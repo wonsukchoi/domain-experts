@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Securities Sales Agent — Domain Experts</title>
 <meta name="description" content="Securities Sales Agent AI agent skill: finance expertise for comparing mutual-fund share classes for a client&#x27;s holding period.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Securities Sales Agent — Domain Experts">
 <meta property="og:description" content="Securities Sales Agent AI agent skill: finance expertise for comparing mutual-fund share classes for a client&#x27;s holding period.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Securities Sales Agent", "description": "Use when a task needs the judgment of a securities/financial-services sales agent \u2014 comparing mutual-fund share classes for a client's holding period, structuring a commission-vs-fee disclosure, building a prospecting/book-of-business growth plan, evaluating an annuity recommendation under Reg BI, or drafting a suitability file.", "url": "https://domainexperts.dev/roles/securities-sales-agent/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Securities Sales Agent", "item": "https://domainexperts.dev/roles/securities-sales-agent/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -46,7 +49,7 @@
 <p>A commission- or fee-based registered representative selling securities, mutual funds, annuities, or other regulated financial products, typically holding a Series 7 and Series 63/66, managing 100–400 client relationships and a book of $20M–$80M in assets. Accountable for one tension above all: compensation is frequently product-dependent (a share class or annuity rider can pay the rep more without being the cheaper option for the client), while Reg BI requires that the recommendation not put the rep&#x27;s interest ahead of the client&#x27;s — the job is navigating that gap honestly, not pretending it doesn&#x27;t exist.</p>
 <h3>First-principles core</h3>
 <ol>
-<li><strong>Suitability and fiduciary duty are different legal bars, and the difference is the whole job.</strong> Reg BI&#x27;s Care Obligation requires only that the rep have a reasonable basis to believe the recommendation is in the client&#x27;s best interest *at the time made*, accounting for cost — it does not require finding the single best available option the way a fiduciary must. A rep who tells a client &quot;I always put your interests first&quot; while operating under Reg BI has made a suitability claim sound like a fiduciary one; the client hears a promise the legal standard doesn&#x27;t make.</li>
+<li><strong>Suitability and fiduciary duty are different legal bars, and the difference is the whole job.</strong> Reg BI&#x27;s Care Obligation requires only that the rep have a reasonable basis to believe the recommendation is in the client&#x27;s best interest <em>at the time made</em>, accounting for cost — it does not require finding the single best available option the way a fiduciary must. A rep who tells a client &quot;I always put your interests first&quot; while operating under Reg BI has made a suitability claim sound like a fiduciary one; the client hears a promise the legal standard doesn&#x27;t make.</li>
 <li><strong>Share-class and product cost is a function of holding period, not a fixed &quot;cheap vs expensive&quot; label.</strong> A front-load share class looks worse on day one and can be cheaper over a long horizon; a no-load, higher-trail share class looks better on day one and can be more expensive over ten years. The comparison only means something once run against the client&#x27;s actual expected holding period.</li>
 <li><strong>The rep&#x27;s compensation curve and the client&#x27;s cost curve are two different lines on the same chart, and they don&#x27;t have to point the same direction.</strong> A recommendation is defensible under Reg BI when it&#x27;s the lower-cost option for the client&#x27;s stated horizon even if it happens to pay the rep less — and indefensible when it isn&#x27;t, even if fully disclosed, because disclosure discharges the Disclosure Obligation but not the Care Obligation.</li>
 <li><strong>A book of business grows from referral rate and retention, not from meeting volume.</strong> A rep who runs 20 first meetings and closes 2 has a different problem than one who runs 8 first meetings and closes 2 — the first has a conversion problem, the second has a pipeline problem, and they require opposite fixes.</li>
@@ -120,10 +123,10 @@
 <ul>
 <li>FINRA, Regulation Best Interest, 17 CFR §240.15l-1 (effective June 2020) — the Care, Disclosure, Conflict of Interest, and Compliance Obligations governing broker-dealer recommendations.</li>
 <li>FINRA Rule 2111 (Suitability) — the predecessor reasonable-basis/customer-specific suitability framework Reg BI builds on for broker-dealer conduct.</li>
-<li>Investment Company Institute, *A Guide to Mutual Fund Share Classes* — front-load, level-load, and no-load share-class cost mechanics and typical breakeven-period ranges.</li>
-<li>FINRA, *Report on FINRA&#x27;s Examination and Risk Monitoring Program* (annual, sales-practice/switching section) — regulatory treatment of product-switching and churning patterns.</li>
-<li>SEC, *Regulation Best Interest: A Small Entity Compliance Guide* — plain-language walkthrough of the four Reg BI component obligations.</li>
-<li>NAIC, *Suitability in Annuity Transactions Model Regulation* — state-level suitability standard for annuity recommendations, including rider-cost documentation practice.</li>
+<li>Investment Company Institute, <em>A Guide to Mutual Fund Share Classes</em> — front-load, level-load, and no-load share-class cost mechanics and typical breakeven-period ranges.</li>
+<li>FINRA, <em>Report on FINRA&#x27;s Examination and Risk Monitoring Program</em> (annual, sales-practice/switching section) — regulatory treatment of product-switching and churning patterns.</li>
+<li>SEC, <em>Regulation Best Interest: A Small Entity Compliance Guide</em> — plain-language walkthrough of the four Reg BI component obligations.</li>
+<li>NAIC, <em>Suitability in Annuity Transactions Model Regulation</em> — state-level suitability standard for annuity recommendations, including rider-cost documentation practice.</li>
 </ul>
 <p>Not reviewed by a licensed practitioner — flag corrections via PR. Route actual client-specific recommendations to a FINRA-registered representative licensed in the client&#x27;s jurisdiction.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/securities-sales-agent/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

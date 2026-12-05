@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Orthodontist — Domain Experts</title>
 <meta name="description" content="Orthodontist AI agent skill: healthcare expertise for classifying a malocclusion.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Orthodontist — Domain Experts">
 <meta property="og:description" content="Orthodontist AI agent skill: healthcare expertise for classifying a malocclusion.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Orthodontist", "description": "Use when a task needs the judgment of an orthodontist \u2014 classifying a malocclusion, running a space analysis to decide extraction vs non-extraction, timing growth-modification treatment in a growing patient, selecting appliance mechanics and an anchorage plan, or designing a retention protocol.", "url": "https://domainexperts.dev/roles/orthodontist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Orthodontist", "item": "https://domainexperts.dev/roles/orthodontist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -90,7 +93,7 @@
 <p><strong>Expert read:</strong> Before treating the raw number as final, check leeway space. Panoramic radiograph shows the primary canines and second molars are still present and have not yet drifted mesially — the leeway space (extra width freed when smaller permanent premolars replace larger primary molars/canines) is still intact. Using the Moyers mixed-dentition average of ~2.0mm per side for this patient&#x27;s sex, leeway space adds 4.0mm to available arch length. CVM staging shows stage 2 (pre-peak growth), consistent with leeway space still being unconsumed.</p>
 <p>Adjusted discrepancy: −6.0mm + 4.0mm = <strong>−2.0mm</strong>.</p>
 <p>A −2.0mm discrepancy is resolvable without extraction: arch expansion (0.75-1.0mm per side achievable with a slow expander = 1.5-2.0mm total) plus interproximal reduction of 0.25mm at four mandibular incisor contacts (1.0mm total) yields 2.5-3.0mm of available space against a 2.0mm need — with margin. The naive extraction plan would have removed two sound premolars for a discrepancy that non-extraction mechanics can resolve.</p>
-<p>Quoted plan summary to the parent: *&quot;Your child&#x27;s mandibular arch is short by 6mm compared to the space the adult teeth need — but 4mm of that will free up on its own as the baby molars and canines are replaced. The remaining 2mm we can close with a gentle expander and small amounts of reshaping between the front teeth, no permanent teeth need to come out. We&#x27;ll recheck the growth stage at the 6-month visit before finalizing the appliance sequence.&quot;*</p>
+<p>Quoted plan summary to the parent: <em>&quot;Your child&#x27;s mandibular arch is short by 6mm compared to the space the adult teeth need — but 4mm of that will free up on its own as the baby molars and canines are replaced. The remaining 2mm we can close with a gentle expander and small amounts of reshaping between the front teeth, no permanent teeth need to come out. We&#x27;ll recheck the growth stage at the 6-month visit before finalizing the appliance sequence.&quot;</em></p>
 <h3>Going deeper</h3>
 <ul>
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/orthodontist/references/playbook.md">references/playbook.md</a> — filled space-analysis worksheet, CVM staging reference table, retention-protocol template.</li>

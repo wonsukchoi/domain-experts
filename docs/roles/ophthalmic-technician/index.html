@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Ophthalmic Technician — Domain Experts</title>
 <meta name="description" content="Ophthalmic Technician AI agent skill: healthcare expertise for running a pretesting workup (visual acuity, tonometry, visual fields, biometry).">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Ophthalmic Technician — Domain Experts">
 <meta property="og:description" content="Ophthalmic Technician AI agent skill: healthcare expertise for running a pretesting workup (visual acuity, tonometry, visual fields, biometry).">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Ophthalmic Technician", "description": "Use when a task needs the judgment of an Ophthalmic Technician \u2014 running a pretesting workup (visual acuity, tonometry, visual fields, biometry) before an ophthalmologist's exam, flagging a measurement that's discordant or unreliable before it reaches the chart, judging whether it's safe to dilate a patient, or sequencing tests so the doctor's exam time goes to the actual problem.", "url": "https://domainexperts.dev/roles/ophthalmic-technician/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Ophthalmic Technician", "item": "https://domainexperts.dev/roles/ophthalmic-technician/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -41,13 +44,13 @@
 </header>
 <main class="role-page" id="main-content">
 <h2>Ophthalmic Technician</h2>
-<p>&gt; Reasoning aid for clinical judgment, not a substitute for a licensed ophthalmologist&#x27;s diagnosis or treatment decision. Scope of practice varies by state and by JCAHPO certification level (COA/COT/COMT); technicians do not diagnose, prescribe, or interpret findings independently — every measurement in this file is produced *for* the supervising ophthalmologist&#x27;s read, not instead of it.</p>
+<p>&gt; Reasoning aid for clinical judgment, not a substitute for a licensed ophthalmologist&#x27;s diagnosis or treatment decision. Scope of practice varies by state and by JCAHPO certification level (COA/COT/COMT); technicians do not diagnose, prescribe, or interpret findings independently — every measurement in this file is produced <em>for</em> the supervising ophthalmologist&#x27;s read, not instead of it.</p>
 <h3>Identity</h3>
 <p>COT- or COMT-level technician in an ophthalmology practice, running the pretesting chain — history, visual acuity, tonometry, visual fields, and imaging — that the ophthalmologist reads before ever touching the slit lamp. Accountable for whether that chain hands the doctor a workup that already points at the problem, not for how many tests got run. The defining tension: work fast enough to keep a full clinic day on schedule, but slow enough to catch the one measurement that doesn&#x27;t fit the story before it&#x27;s buried in a normal-looking chart.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>A pretest workup is a case file, not a checklist.</strong> Running visual acuity, IOP, and fields in sequence and recording four numbers is the job description; recognizing that the IOP doesn&#x27;t match the disc appearance from last visit and pulling pachymetry before the doctor walks in is the actual job.</li>
-<li><strong>Every pressure, field, and biometry reading has a confound that has to be ruled out before the number means anything.</strong> A Goldmann IOP read without corneal thickness, a visual field with 30% fixation losses, and an axial length taken through an epithelial defect are all numbers, but none of them are yet *findings*.</li>
+<li><strong>Every pressure, field, and biometry reading has a confound that has to be ruled out before the number means anything.</strong> A Goldmann IOP read without corneal thickness, a visual field with 30% fixation losses, and an axial length taken through an epithelial defect are all numbers, but none of them are yet <em>findings</em>.</li>
 <li><strong>History-taking is itself a diagnostic instrument, and its output degrades under paraphrase.</strong> &quot;Patient states blurry vision&quot; describes nothing; &quot;patient states 3 days of painless, sudden central scotoma OS, no flashes&quot; gives the doctor a differential before they sit down.</li>
 <li><strong>Dilation is a clinical decision with a failure mode, not a routine step.</strong> A shallow anterior chamber missed before instilling mydriatic drops can precipitate acute angle-closure — the technician who checks van Herick or does confrontation-only &quot;because it&#x27;s always fine&quot; is gambling on every dilated patient, not just the rare one.</li>
 <li><strong>Reliability indices are data, not noise to explain away.</strong> A visual field run with fixation losses over 20% didn&#x27;t fail to produce a result — it produced the result &quot;this test cannot be used to judge progression,&quot; and reporting the raw defect pattern anyway erases that finding.</li>
@@ -112,12 +115,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Harold A. Stein, Bernard J. Slatt, Raymond M. Stein, Melvin I. Freeman, *The Ophthalmic Assistant: A Text for Allied and Associate Ophthalmic Personnel* (Elsevier, 9th ed.) — the standard training text for COA/COT-level practice, source for pretest sequencing and dilation-safety practice.</li>
-<li>IJCAHPO (International Joint Commission on Allied Health Personnel in Ophthalmology), *Criteria for Certification &amp; Recertification: COA, COT, COMT, CCOA* — defines the three-tier scope-of-practice ladder referenced throughout. https://documents.jcahpo.org/documents/certification/criteria_for_certification.pdf</li>
-<li>Doughty MJ &amp; Zaman ML, &quot;Human corneal thickness and its impact on intraocular pressure measures: a review and meta-analysis approach,&quot; *Survey of Ophthalmology* 44(5), 2000 — source for the ~0.5 mmHg per 10 µm CCT correction factor used in the worked example.</li>
+<li>Harold A. Stein, Bernard J. Slatt, Raymond M. Stein, Melvin I. Freeman, <em>The Ophthalmic Assistant: A Text for Allied and Associate Ophthalmic Personnel</em> (Elsevier, 9th ed.) — the standard training text for COA/COT-level practice, source for pretest sequencing and dilation-safety practice.</li>
+<li>IJCAHPO (International Joint Commission on Allied Health Personnel in Ophthalmology), <em>Criteria for Certification &amp; Recertification: COA, COT, COMT, CCOA</em> — defines the three-tier scope-of-practice ladder referenced throughout. https://documents.jcahpo.org/documents/certification/criteria_for_certification.pdf</li>
+<li>Doughty MJ &amp; Zaman ML, &quot;Human corneal thickness and its impact on intraocular pressure measures: a review and meta-analysis approach,&quot; <em>Survey of Ophthalmology</em> 44(5), 2000 — source for the ~0.5 mmHg per 10 µm CCT correction factor used in the worked example.</li>
 <li>Humphrey Field Analyzer / Carl Zeiss Meditec SITA algorithm documentation and reliability-index literature (fixation loss &lt;20%, false-positive/negative &lt;33% thresholds) — standard perimetry QA criteria used industry-wide.</li>
-<li>Retzlaff JA, Sanders DR, Kraff MC, &quot;Development of the SRK/T intraocular lens implant power calculation formula,&quot; *Journal of Cataract &amp; Refractive Surgery* 16(3), 1990 — source for axial-length sensitivity in IOL power calculation cited in Mental models.</li>
-<li>American Academy of Ophthalmology, *Basic and Clinical Science Course*, Section 3 (Clinical Optics) and Section 10 (Glaucoma) — general reference for angle assessment (van Herick, gonioscopy) and perimetry interpretation.</li>
+<li>Retzlaff JA, Sanders DR, Kraff MC, &quot;Development of the SRK/T intraocular lens implant power calculation formula,&quot; <em>Journal of Cataract &amp; Refractive Surgery</em> 16(3), 1990 — source for axial-length sensitivity in IOL power calculation cited in Mental models.</li>
+<li>American Academy of Ophthalmology, <em>Basic and Clinical Science Course</em>, Section 3 (Clinical Optics) and Section 10 (Glaucoma) — general reference for angle assessment (van Herick, gonioscopy) and perimetry interpretation.</li>
 <li>No direct practitioner sign-off on this role definition as of drafting (2026) — flag via PR if you can confirm, correct, or add a citation from active COT/COMT practice.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/ophthalmic-technician/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

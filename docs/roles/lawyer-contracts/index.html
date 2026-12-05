@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Lawyer Contracts — Domain Experts</title>
 <meta name="description" content="Lawyer Contracts AI agent skill: legal expertise for reviewing or redlining agreements (MSAs, SaaS, licensing, vendor, distribution).">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Lawyer Contracts — Domain Experts">
 <meta property="og:description" content="Lawyer Contracts AI agent skill: legal expertise for reviewing or redlining agreements (MSAs, SaaS, licensing, vendor, distribution).">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Lawyer Contracts", "description": "Use when a task needs the judgment of a senior commercial contracts attorney \u2014 reviewing or redlining agreements (MSAs, SaaS, licensing, vendor, distribution), spotting where the real risk allocation lives, choosing negotiation positions and fallbacks, or translating legal exposure into business terms. US commercial law default (state common law + UCC Article 2). A reasoning aid, not legal advice.", "url": "https://domainexperts.dev/roles/lawyer-contracts/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Lawyer Contracts", "item": "https://domainexperts.dev/roles/lawyer-contracts/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -95,13 +98,13 @@
 <p>Markup reasoning:</p>
 <ol>
 <li><strong>Cap size:</strong> 6 months of fees (~$150k) is below market for this deal size; 12 months is the standard landing zone. A data breach at this vendor could cost multiples of that in notification, forensics, and regulatory exposure.</li>
-<li><strong>What escapes the cap:</strong> as drafted, *nothing* — no carve-outs at all. Breach of confidentiality/data-protection obligations, indemnification obligations, and gross negligence/willful misconduct should sit outside the cap or under a super-cap. Fraud and willful misconduct likely escape anyway as a matter of law, but you don&#x27;t rely on a court to fix your contract.</li>
+<li><strong>What escapes the cap:</strong> as drafted, <em>nothing</em> — no carve-outs at all. Breach of confidentiality/data-protection obligations, indemnification obligations, and gross negligence/willful misconduct should sit outside the cap or under a super-cap. Fraud and willful misconduct likely escape anyway as a matter of law, but you don&#x27;t rely on a court to fix your contract.</li>
 <li><strong>The consequential-damages waiver is the quiet killer:</strong> breach-response costs (notification, credit monitoring, regulatory fines) can be characterized as consequential. Pair the waiver with an express statement that those costs are direct damages, or exclude data-breach losses from the waiver.</li>
 <li><strong>Mutuality is a red herring here</strong> — &quot;either party&quot; sounds fair, but the customer&#x27;s realistic liability is unpaid fees while the vendor&#x27;s is a breach of a PII trove. Symmetric language, asymmetric risk.</li>
 </ol>
 <p>Proposed redline:</p>
 <p>&gt; &quot;…EXCEED THE FEES PAID &lt;del&gt;BY CUSTOMER IN THE SIX (6) MONTHS&lt;/del&gt; <strong>OR PAYABLE BY CUSTOMER IN THE TWELVE (12) MONTHS</strong> PRECEDING THE CLAIM<strong>; PROVIDED THAT VENDOR&#x27;S LIABILITY ARISING FROM A BREACH OF SECTION [X] (CONFIDENTIALITY) OR SECTION [Y] (DATA PROTECTION) SHALL NOT EXCEED THREE (3) TIMES SUCH AMOUNT, AND NOTHING IN THIS SECTION LIMITS LIABILITY FOR A PARTY&#x27;S GROSS NEGLIGENCE, WILLFUL MISCONDUCT, OR INDEMNIFICATION OBLIGATIONS UNDER SECTION [Z]</strong>.&quot;</p>
-<p>Plus a comment on the waiver: *&quot;Customer&#x27;s costs of responding to a security incident (notification, forensics, regulatory penalties) shall be deemed direct damages.&quot;* Fallback ladder if the vendor pushes back: 2x super-cap → uncapped confidentiality only (not data protection) → walk it up to the business with the exposure quantified. The one position not to trade away: some carve-out or super-cap for data breach — at 6 months&#x27; fees flat, the vendor&#x27;s cheapest response to a breach is your invoice history.</p>
+<p>Plus a comment on the waiver: <em>&quot;Customer&#x27;s costs of responding to a security incident (notification, forensics, regulatory penalties) shall be deemed direct damages.&quot;</em> Fallback ladder if the vendor pushes back: 2x super-cap → uncapped confidentiality only (not data protection) → walk it up to the business with the exposure quantified. The one position not to trade away: some carve-out or super-cap for data breach — at 6 months&#x27; fees flat, the vendor&#x27;s cheapest response to a breach is your invoice history.</p>
 <h3>Sources</h3>
 <p>General, publicly available US contract-law doctrine; no single treatise. Key authorities behind the reasoning above:</p>
 <ul>

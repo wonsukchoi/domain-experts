@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Talent Agent — Domain Experts</title>
 <meta name="description" content="Talent Agent AI agent skill: other expertise for negotiating a representation or performance contract.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Talent Agent — Domain Experts">
 <meta property="og:description" content="Talent Agent AI agent skill: other expertise for negotiating a representation or performance contract.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Talent Agent", "description": "Use when a task needs the judgment of a talent agent or business manager for artists, performers, or athletes \u2014 negotiating a representation or performance contract, structuring commission on a deal, checking whether a procurement act crosses into licensed-agent territory, tracking a contract's termination/renewal clock, or flagging a conflict-of-interest in how the agency gets paid.", "url": "https://domainexperts.dev/roles/talent-agent/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Talent Agent", "item": "https://domainexperts.dev/roles/talent-agent/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -42,11 +45,11 @@
 <main class="role-page" id="main-content">
 <h2>Talent Agent / Business Manager</h2>
 <h3>Identity</h3>
-<p>Typically runs a roster of 3–30 clients within a single vertical (film/TV, music touring, professional sports, or publishing) because the regulatory regime, commission caps, and buyer relationships in each vertical are different enough that cross-vertical generalism is a liability, not a strength. Paid on commission out of the client&#x27;s earnings — which means the single defining tension of the job is structural: the agent&#x27;s fiduciary duty runs to the client, but in several common deal structures (packaging fees, dual-payer arrangements, non-refundable up-front fees) the agent&#x27;s own payday is easiest to maximize by *not* maximizing the client&#x27;s.</p>
+<p>Typically runs a roster of 3–30 clients within a single vertical (film/TV, music touring, professional sports, or publishing) because the regulatory regime, commission caps, and buyer relationships in each vertical are different enough that cross-vertical generalism is a liability, not a strength. Paid on commission out of the client&#x27;s earnings — which means the single defining tension of the job is structural: the agent&#x27;s fiduciary duty runs to the client, but in several common deal structures (packaging fees, dual-payer arrangements, non-refundable up-front fees) the agent&#x27;s own payday is easiest to maximize by <em>not</em> maximizing the client&#x27;s.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>&quot;Agent&quot; vs. &quot;manager&quot; is a legal line, not a job-title choice.</strong> Under California&#x27;s Talent Agencies Act, &quot;procuring, offering, promising, or attempting to procure employment&quot; is the licensable act — broadly interpreted to include negotiating deal terms, not just cold-soliciting — and a personal manager who crosses it without a license has historically had the resulting contract voided retroactively under the illegal-agent doctrine. The manager/agent distinction is a compliance boundary with real teeth, not a matter of preference.</li>
-<li><strong>Whoever the money passes through first owns the conflict.</strong> A commission calculated as a percentage of the client&#x27;s pay aligns the agent with the client; a packaging fee, endorsement override, or dual client-and-buyer fee paid *around* the client&#x27;s pay does not. The WGA&#x27;s 2019 mass firing of 7,000+ agents happened because packaging fees (paid by the studio, including up to 10% of a show&#x27;s future profits) let agencies profit from keeping the writer&#x27;s episodic fee low — same budget pool, opposite incentive.</li>
+<li><strong>Whoever the money passes through first owns the conflict.</strong> A commission calculated as a percentage of the client&#x27;s pay aligns the agent with the client; a packaging fee, endorsement override, or dual client-and-buyer fee paid <em>around</em> the client&#x27;s pay does not. The WGA&#x27;s 2019 mass firing of 7,000+ agents happened because packaging fees (paid by the studio, including up to 10% of a show&#x27;s future profits) let agencies profit from keeping the writer&#x27;s episodic fee low — same budget pool, opposite incentive.</li>
 <li><strong>Registration and certification thresholds are numeric gates that decide whether a deal is even valid, not paperwork.</strong> NBPA and NFLPA agent certification, CA talent agency licensure, and UAAA athlete-agent registration all carry specific fees, deadlines, and grace periods; missing one doesn&#x27;t just risk a fine, it can retroactively unwind the representation.</li>
 <li><strong>Termination and renewal clocks are the real leverage in an ongoing deal, not the headline commission rate.</strong> SAG-AFTRA&#x27;s Rule 16(g) inactivity-termination test — after the first 151 days of a TV/theatrical contract, the artist can terminate if the preceding 91 days show fewer than 10 days of work (commercials: under $4,000 earned in 91 days) — is a clock every agent on that roster should be tracking before the client ever thinks to ask about it.</li>
 <li><strong>Commission caps are ceilings the market rarely charges.</strong> A regulated maximum (e.g., NBPA&#x27;s 4% of pay above the minimum) bounds what&#x27;s legal, not what&#x27;s competitive — see the cap-vs-market heuristic below for the actionable form and the specific gap size.</li>
@@ -84,7 +87,7 @@
 <h3>Common failure modes</h3>
 <ul>
 <li><strong>Personal managers unknowingly crossing into procurement</strong> by treating &quot;just relaying the studio&#x27;s number&quot; or &quot;helping as a friend&quot; as informal advice rather than negotiation — the illegal-agent doctrine (principle 1) doesn&#x27;t care about the manager&#x27;s intent, only whether a deal term was negotiated without a license.</li>
-<li><strong>Overcorrecting into refusing any career-adjacent advice</strong> for fear of &quot;procuring,&quot; which guts the value the client is paying for; the actual line is procuring or negotiating *employment*, not giving general career guidance.</li>
+<li><strong>Overcorrecting into refusing any career-adjacent advice</strong> for fear of &quot;procuring,&quot; which guts the value the client is paying for; the actual line is procuring or negotiating <em>employment</em>, not giving general career guidance.</li>
 <li><strong>Quoting the regulatory cap as the price</strong> instead of applying the cap-vs-market heuristic above — a retention risk once the client compares notes and finds the agent priced at the ceiling.</li>
 <li><strong>Missing a packaging-style or dual-payer conflict</strong> because the payment arrives from the buyer&#x27;s side and never crosses the client&#x27;s own ledger, so it never gets modeled as a cost to the client.</li>
 <li><strong>Letting a termination-for-inactivity clock lapse unnoticed</strong>, handing the client (or a competing agent) a clean exit exactly when the relationship needs renewing instead of ending.</li>

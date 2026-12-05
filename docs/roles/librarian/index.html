@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Librarian — Domain Experts</title>
 <meta name="description" content="Librarian AI agent skill: other expertise for building or reallocating a collection-development budget.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Librarian — Domain Experts">
 <meta property="og:description" content="Librarian AI agent skill: other expertise for building or reallocating a collection-development budget.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Librarian", "description": "Use when a task needs the judgment of a Librarian \u2014 building or reallocating a collection-development budget, running a weeding/deselection pass, conducting a reference interview, designing an information-literacy instruction session, or resolving a cataloging-consistency backlog.", "url": "https://domainexperts.dev/roles/librarian/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Librarian", "item": "https://domainexperts.dev/roles/librarian/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -102,7 +105,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/librarian/references/vocabulary.md">references/vocabulary.md</a> — terms of art generalists misuse (MUSTIE, turnover rate, authority control, MARC vs. RDA).</li>
 </ul>
 <h3>Sources</h3>
-<p>*CREW: A Weeding Manual for Modern Libraries* (Texas State Library and Archives Commission, rev. Jeanette Larson); RUSA *Guidelines for Behavioral Performance of Reference and Information Service Providers* (Reference and User Services Association, ALA); ACRL *Framework for Information Literacy for Higher Education* (2015); Library of Congress RDA Toolkit and MARC21 Bibliographic Format documentation. Specific numeric thresholds (turnover-rate cutoffs, hold-ratio trigger) are stated heuristics common in public-library collection-development practice, not single-source constants — local policy should set exact values.</p>
+<p><em>CREW: A Weeding Manual for Modern Libraries</em> (Texas State Library and Archives Commission, rev. Jeanette Larson); RUSA <em>Guidelines for Behavioral Performance of Reference and Information Service Providers</em> (Reference and User Services Association, ALA); ACRL <em>Framework for Information Literacy for Higher Education</em> (2015); Library of Congress RDA Toolkit and MARC21 Bibliographic Format documentation. Specific numeric thresholds (turnover-rate cutoffs, hold-ratio trigger) are stated heuristics common in public-library collection-development practice, not single-source constants — local policy should set exact values.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/librarian/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

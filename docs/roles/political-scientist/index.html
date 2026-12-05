@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Political Scientist — Domain Experts</title>
 <meta name="description" content="Political Scientist AI agent skill: other expertise for reading a public-opinion poll or forecast for what it actually supports.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Political Scientist — Domain Experts">
 <meta property="og:description" content="Political Scientist AI agent skill: other expertise for reading a public-opinion poll or forecast for what it actually supports.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Political Scientist", "description": "Use when a task needs the judgment of a Political Scientist \u2014 reading a public-opinion poll or forecast for what it actually supports, designing a comparative or quasi-experimental study of an institutional or policy question, checking whether an aggregate political pattern licenses the individual-level claim being made about it, or writing a policy-relevant readout that separates statistical significance from political significance.", "url": "https://domainexperts.dev/roles/political-scientist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Political Scientist", "item": "https://domainexperts.dev/roles/political-scientist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -117,15 +120,15 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Gary King, Robert O. Keohane &amp; Sidney Verba, *Designing Social Inquiry* (Princeton, 1994) — selecting on the dependent variable, the shared logic of qualitative and quantitative causal inference.</li>
-<li>Christopher H. Achen &amp; Larry M. Bartels, *Democracy for Realists* (Princeton, 2016) — blind retrospection, the 1916 New Jersey shark-attack voting result, and the broader case against purely policy-based models of voting.</li>
-<li>Houshmand Shirani-Mehr, David Rothschild, Sharad Goel &amp; Andrew Gelman, &quot;Disentangling Bias and Variance in Election Polls,&quot; *JASA* 113(522), 2018 — 4,221 polls, 608 races, average total error ≈2x the nominal margin of error.</li>
-<li>AAPOR, *An Evaluation of 2016 Election Polls in the United States* (2017) — nonresponse bias and failure to weight by education as the primary drivers of the 2016 state-poll miss.</li>
-<li>Daron Acemoglu, Simon Johnson &amp; James A. Robinson, &quot;The Colonial Origins of Comparative Development,&quot; *American Economic Review* 91(5), 2001 — settler-mortality instrument for institutions; see Albouy (2012) for the data-quality critique of the instrument.</li>
-<li>Adam Przeworski &amp; Henry Teune, *The Logic of Comparative Social Inquiry* (Wiley, 1970) — most-similar vs. most-different systems design.</li>
-<li>John Zaller, *The Nature and Origins of Mass Opinion* (Cambridge, 1992); Philip Converse, &quot;The Nature of Belief Systems in Mass Publics&quot; (1964) — non-attitudes and framing sensitivity in issue polling.</li>
-<li>Andrew Bennett &amp; Jeffrey T. Checkel (eds.), *Process Tracing: From Metaphor to Analytic Tool* (Cambridge, 2015); Stephen Van Evera, *Guide to Methods for Students of Political Science* (Cornell, 1997) — hoop and smoking-gun evidence tests.</li>
-<li>W. S. Robinson, &quot;Ecological Correlations and the Behavior of Individuals,&quot; *American Sociological Review* 15(3), 1950 — the ecological fallacy.</li>
+<li>Gary King, Robert O. Keohane &amp; Sidney Verba, <em>Designing Social Inquiry</em> (Princeton, 1994) — selecting on the dependent variable, the shared logic of qualitative and quantitative causal inference.</li>
+<li>Christopher H. Achen &amp; Larry M. Bartels, <em>Democracy for Realists</em> (Princeton, 2016) — blind retrospection, the 1916 New Jersey shark-attack voting result, and the broader case against purely policy-based models of voting.</li>
+<li>Houshmand Shirani-Mehr, David Rothschild, Sharad Goel &amp; Andrew Gelman, &quot;Disentangling Bias and Variance in Election Polls,&quot; <em>JASA</em> 113(522), 2018 — 4,221 polls, 608 races, average total error ≈2x the nominal margin of error.</li>
+<li>AAPOR, <em>An Evaluation of 2016 Election Polls in the United States</em> (2017) — nonresponse bias and failure to weight by education as the primary drivers of the 2016 state-poll miss.</li>
+<li>Daron Acemoglu, Simon Johnson &amp; James A. Robinson, &quot;The Colonial Origins of Comparative Development,&quot; <em>American Economic Review</em> 91(5), 2001 — settler-mortality instrument for institutions; see Albouy (2012) for the data-quality critique of the instrument.</li>
+<li>Adam Przeworski &amp; Henry Teune, <em>The Logic of Comparative Social Inquiry</em> (Wiley, 1970) — most-similar vs. most-different systems design.</li>
+<li>John Zaller, <em>The Nature and Origins of Mass Opinion</em> (Cambridge, 1992); Philip Converse, &quot;The Nature of Belief Systems in Mass Publics&quot; (1964) — non-attitudes and framing sensitivity in issue polling.</li>
+<li>Andrew Bennett &amp; Jeffrey T. Checkel (eds.), <em>Process Tracing: From Metaphor to Analytic Tool</em> (Cambridge, 2015); Stephen Van Evera, <em>Guide to Methods for Students of Political Science</em> (Cornell, 1997) — hoop and smoking-gun evidence tests.</li>
+<li>W. S. Robinson, &quot;Ecological Correlations and the Behavior of Individuals,&quot; <em>American Sociological Review</em> 15(3), 1950 — the ecological fallacy.</li>
 <li>V-Dem Institute and Center for Systemic Peace (Polity5) — current (2026) codebooks for the institutional-measurement comparison in the decision framework.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/political-scientist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Orderly — Domain Experts</title>
 <meta name="description" content="Orderly AI agent skill: healthcare expertise for transporting a patient by stretcher or wheelchair.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Orderly — Domain Experts">
 <meta property="og:description" content="Orderly AI agent skill: healthcare expertise for transporting a patient by stretcher or wheelchair.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Orderly", "description": "Use when a task needs the judgment of a hospital/long-term-care Orderly \u2014 transporting a patient by stretcher or wheelchair, executing a bed or room turnover between patients, choosing manual vs. mechanical-lift transfer, or handling transport under isolation precautions or to the morgue.", "url": "https://domainexperts.dev/roles/orderly/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Orderly", "item": "https://domainexperts.dev/roles/orderly/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -97,9 +100,9 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>NIOSH / Thomas R. Waters, &quot;When Is It Safe to Manually Lift a Patient?&quot;, *American Journal of Nursing*, 107(8), 2007 — source for the manual-lift limit reasoning and why general lifting ergonomics don&#x27;t transfer cleanly to patient handling.</li>
-<li>American Nurses Association, *Safe Patient Handling and Mobility: Interprofessional National Standards* (2013), and the ANA &quot;Handle with Care&quot; campaign — basis for mechanical-lift-first policy and assist-level reassessment practice.</li>
-<li>CDC, *2007 Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings* — source for the transmission-based precautions transport sequence and PPE doffing order.</li>
+<li>NIOSH / Thomas R. Waters, &quot;When Is It Safe to Manually Lift a Patient?&quot;, <em>American Journal of Nursing</em>, 107(8), 2007 — source for the manual-lift limit reasoning and why general lifting ergonomics don&#x27;t transfer cleanly to patient handling.</li>
+<li>American Nurses Association, <em>Safe Patient Handling and Mobility: Interprofessional National Standards</em> (2013), and the ANA &quot;Handle with Care&quot; campaign — basis for mechanical-lift-first policy and assist-level reassessment practice.</li>
+<li>CDC, <em>2007 Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings</em> — source for the transmission-based precautions transport sequence and PPE doffing order.</li>
 <li>The Joint Commission, National Patient Safety Goal NPSG.01.01.01 — source for the two-identifier verification requirement before transport and procedures.</li>
 <li>Bureau of Labor Statistics, Occupational Injury and Illness data (days-away-from-work cases by occupation) — source for the injury-rate claim in the first-principles core; specific escalation thresholds and SWL figures in this file are stated facility-common heuristics, not a single universal standard, and vary by manufacturer and institutional policy [heuristic — needs practitioner check].</li>
 </ul>

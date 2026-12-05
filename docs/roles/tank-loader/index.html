@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Tank Loader — Domain Experts</title>
 <meta name="description" content="Tank Loader AI agent skill: operations expertise for verifying bonding/grounding continuity before starting a flammable-liquid transfer.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Tank Loader — Domain Experts">
 <meta property="og:description" content="Tank Loader AI agent skill: operations expertise for verifying bonding/grounding continuity before starting a flammable-liquid transfer.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Tank Loader", "description": "Use when a task needs the judgment of a Tank Car, Truck, and Ship Loader \u2014 verifying bonding/grounding continuity before starting a flammable-liquid transfer, setting overfill-prevention trip points and outage volume for a compartment, connecting and confirming a vapor-recovery system before liquid flow starts, controlling initial fill rate on a switch-loaded compartment, or cross-checking shipping papers and placards against the actual loaded product before releasing a vehicle or vessel for transport.", "url": "https://domainexperts.dev/roles/tank-loader/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Tank Loader", "item": "https://domainexperts.dev/roles/tank-loader/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -121,13 +124,13 @@
 <li>PHMSA 49 CFR 173.315 — bonding, grounding, and vapor-collection requirements for cargo tanks loaded with Class 3 flammable liquids.</li>
 <li>PHMSA 49 CFR Part 172, Subparts C–E — shipping-paper description requirements (proper shipping name, hazard class, UN number, quantity), marking, and placarding.</li>
 <li>PHMSA 49 CFR Part 180 — periodic qualification, inspection, and testing of cargo tanks and tank cars (external visual, leakage, pressure, and thickness test cycles).</li>
-<li>NFPA 77, *Recommended Practice on Static Electricity* — static charge generation in flowing liquids, bonding/grounding practice, and switch-loading precautions.</li>
-<li>API RP 2003, *Protection Against Ignitions Arising Out of Static, Lightning, and Stray Currents* — bonding-cable continuity/resistance testing practice used in the worked example.</li>
-<li>API RP 1004, *Bottom Loading and Vapor Recovery for MC-306/DOT-406 Tank Motor Vehicles* — overfill-sensor and vapor-recovery-coupler interlock practice.</li>
+<li>NFPA 77, <em>Recommended Practice on Static Electricity</em> — static charge generation in flowing liquids, bonding/grounding practice, and switch-loading precautions.</li>
+<li>API RP 2003, <em>Protection Against Ignitions Arising Out of Static, Lightning, and Stray Currents</em> — bonding-cable continuity/resistance testing practice used in the worked example.</li>
+<li>API RP 1004, <em>Bottom Loading and Vapor Recovery for MC-306/DOT-406 Tank Motor Vehicles</em> — overfill-sensor and vapor-recovery-coupler interlock practice.</li>
 <li>EPA 40 CFR Part 63, Subpart R (NESHAP for Gasoline Distribution) and 40 CFR Part 60, Subpart XX — vapor-recovery capture-efficiency requirement (98%) for bulk gasoline terminal loading racks.</li>
 <li>EPA Reference Method 27 — cargo-tank vapor-tightness pressure/vacuum decay test procedure.</li>
 <li>USCG 33 CFR Parts 154 and 155 — Declaration of Inspection and transfer-procedure requirements for bulk-liquid transfers between vessel and waterfront facility.</li>
-<li>NFPA 30, *Flammable and Combustible Liquids Code* — loading-rack design and tank-vehicle loading/unloading requirements.</li>
+<li>NFPA 30, <em>Flammable and Combustible Liquids Code</em> — loading-rack design and tank-vehicle loading/unloading requirements.</li>
 <li>No direct tank-car/truck/ship-loader practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/tank-loader/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

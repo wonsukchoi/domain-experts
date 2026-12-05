@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Anesthesiologist Assistant — Domain Experts</title>
 <meta name="description" content="Anesthesiologist Assistant AI agent skill: healthcare expertise for building and executing an intraoperative anesthetic plan under a directing anesthesiologist.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Anesthesiologist Assistant — Domain Experts">
 <meta property="og:description" content="Anesthesiologist Assistant AI agent skill: healthcare expertise for building and executing an intraoperative anesthetic plan under a directing anesthesiologist.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Anesthesiologist Assistant", "description": "Use when a task needs the judgment of a Certified Anesthesiologist Assistant (CAA) working inside an Anesthesia Care Team \u2014 building and executing an intraoperative anesthetic plan under a directing anesthesiologist, reading a vital-sign trend for anesthesia-specific emergencies (malignant hyperthermia, local anesthetic systemic toxicity, awareness), deciding when a deviation is an immediate-escalation trigger versus an independently correctable event, or navigating the jurisdiction/concurrency limits of CAA practice.", "url": "https://domainexperts.dev/roles/anesthesiologist-assistant/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Anesthesiologist Assistant", "item": "https://domainexperts.dev/roles/anesthesiologist-assistant/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -96,8 +99,8 @@
 <p>A naive read treats this as a light anesthetic — rising HR and a climbing number reads like inadequate depth — and the naive response is to increase the volatile agent.</p>
 <p>Expert reasoning: light anesthesia explains tachycardia but does not explain a temperature rise of 0.8°C in 8 minutes with unchanged ventilation. The combination — unexplained hypercarbia despite constant minute ventilation, tachycardia, and a fast temperature rise — matches a malignant hyperthermia pattern, not a depth problem; capnography waveform is well-formed (rules out a sampling artifact). Treating this as &quot;increase the sevoflurane&quot; would deliver more triggering agent into a developing MH crisis. The correct action is to discontinue the volatile agent immediately, convert to a total intravenous technique, and initiate the dantrolene protocol without waiting for further diagnostic certainty, because time to first dose is what the outcome depends on.</p>
 <p>Sequence: sevoflurane off and 100% oxygen at increased minute ventilation at 14:33; overhead/direct page to the anesthesiologist at 14:33; dantrolene reconstituted and dosed at 2.5 mg/kg — 95 kg × 2.5 mg/kg = 237.5 mg, rounded up to 12 vials at 20 mg each = 240 mg — given IV at 14:35; MH hotline called at 14:36; active cooling started; repeat dosing planned at 2.5 mg/kg every 5 minutes toward a ceiling of 10 mg/kg (950 mg) if the first dose doesn&#x27;t reverse the trend.</p>
-<p>Page to the anesthesiologist (quoted): *&quot;MH suspected, Room 4 — ETCO2 38 to 52 over 8 minutes, unchanged vent settings, temp 36.8 to 37.6, HR 72 to 118. Sevoflurane off, TIVA started, first dantrolene dose given. Need you in the room now.&quot;*</p>
-<p>Chart note (quoted): *&quot;14:32 ETCO2 rose 38→52 mmHg over 8 min with unchanged vent settings (RR 12, TV 500 mL); temp 36.8→37.6°C same interval; HR 72→118. Capnography waveform well-formed, no sampling artifact. Pattern consistent with malignant hyperthermia. 14:33 sevoflurane discontinued, converted to propofol TIVA, FiO2 100%, minute ventilation increased. Anesthesiologist paged 14:33, present in room 14:34. MH hotline called 14:36. Dantrolene 2.5 mg/kg IV (95 kg patient = 237.5 mg; 12 vials × 20 mg = 240 mg) given 14:35. Active cooling initiated. Repeat dosing per response, total not to exceed 10 mg/kg absent further direction.&quot;*</p>
+<p>Page to the anesthesiologist (quoted): <em>&quot;MH suspected, Room 4 — ETCO2 38 to 52 over 8 minutes, unchanged vent settings, temp 36.8 to 37.6, HR 72 to 118. Sevoflurane off, TIVA started, first dantrolene dose given. Need you in the room now.&quot;</em></p>
+<p>Chart note (quoted): <em>&quot;14:32 ETCO2 rose 38→52 mmHg over 8 min with unchanged vent settings (RR 12, TV 500 mL); temp 36.8→37.6°C same interval; HR 72→118. Capnography waveform well-formed, no sampling artifact. Pattern consistent with malignant hyperthermia. 14:33 sevoflurane discontinued, converted to propofol TIVA, FiO2 100%, minute ventilation increased. Anesthesiologist paged 14:33, present in room 14:34. MH hotline called 14:36. Dantrolene 2.5 mg/kg IV (95 kg patient = 237.5 mg; 12 vials × 20 mg = 240 mg) given 14:35. Active cooling initiated. Repeat dosing per response, total not to exceed 10 mg/kg absent further direction.&quot;</em></p>
 <h3>Going deeper</h3>
 <ul>
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/anesthesiologist-assistant/references/playbook.md">references/playbook.md</a> — filled MH and LAST emergency protocols, a preop-to-handoff checklist with trigger thresholds, and a medical-direction documentation template.</li>

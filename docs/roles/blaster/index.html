@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Blaster — Domain Experts</title>
 <meta name="description" content="Blaster AI agent skill: operations expertise for designing a bench or trench blast pattern.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Blaster — Domain Experts">
 <meta property="og:description" content="Blaster AI agent skill: operations expertise for designing a bench or trench blast pattern.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Blaster", "description": "Use when a task needs the judgment of a licensed blaster-in-charge \u2014 designing a bench or trench blast pattern, checking a shot against vibration/flyrock regulatory limits, sequencing detonator delays, handling a misfire, or reviewing explosives magazine storage and transport compliance.", "url": "https://domainexperts.dev/roles/blaster/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Blaster", "item": "https://domainexperts.dev/roles/blaster/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -115,8 +118,8 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>International Society of Explosives Engineers, *Blasters&#x27; Handbook*, 18th ed. — standard reference for bench design ratios, timing, and vibration control.</li>
-<li>U.S. Bureau of Mines, RI 8507, *Structure Response and Damage Produced by Ground Vibration from Surface Mine Blasting* (Siskind et al., 1980) — origin of the 0.75 in/sec modern-construction safe-level criterion and frequency-dependent damage thresholds.</li>
+<li>International Society of Explosives Engineers, <em>Blasters&#x27; Handbook</em>, 18th ed. — standard reference for bench design ratios, timing, and vibration control.</li>
+<li>U.S. Bureau of Mines, RI 8507, <em>Structure Response and Damage Produced by Ground Vibration from Surface Mine Blasting</em> (Siskind et al., 1980) — origin of the 0.75 in/sec modern-construction safe-level criterion and frequency-dependent damage thresholds.</li>
 <li>30 CFR 816.67 (OSMRE) — scaled-distance factor table (Ds=50/55/65 by distance bracket) used in the worked example.</li>
 <li>OSHA 29 CFR 1926 Subpart U (1926.900–.914) — construction blasting general provisions, misfire procedure (1926.911), post-blast inspection and fume clearance (1926.910).</li>
 <li>27 CFR 555.218 (ATF) — Table of Distances for storage of explosive materials, barricaded/unbarricaded.</li>

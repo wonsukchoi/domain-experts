@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Agricultural Inspector — Domain Experts</title>
 <meta name="description" content="Agricultural Inspector AI agent skill: operations expertise for grading a lot of produce against a USDA grade standard&#x27;s defect tolerances.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Agricultural Inspector — Domain Experts">
 <meta property="og:description" content="Agricultural Inspector AI agent skill: operations expertise for grading a lot of produce against a USDA grade standard&#x27;s defect tolerances.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Agricultural Inspector", "description": "Use when a task needs the judgment of an Agricultural Inspector \u2014 grading a lot of produce against a USDA grade standard's defect tolerances, evaluating agricultural water test results against FSMA microbial thresholds, checking a pesticide residue result against the commodity-specific EPA tolerance, deciding whether a finding warrants a stop-sale order versus a corrective-action letter, or verifying a facility's traceability records against a recall deadline.", "url": "https://domainexperts.dev/roles/agricultural-inspector/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Agricultural Inspector", "item": "https://domainexperts.dev/roles/agricultural-inspector/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -72,7 +75,7 @@
 <li><strong>Document chain of custody for the sample and retain records</strong> sufficient to support the finding if challenged — sampling plan used, tally sheet, lab results, and photographs of any rejected material.</li>
 </ol>
 <h3>Tools &amp; methods</h3>
-<p>USDA AMS grade standards and defect-tolerance tables by commodity, acceptance sampling tables (ANSI/ASQ Z1.4 or the applicable USDA inspection manual&#x27;s own sampling schedule), FDA Produce Safety Rule agricultural water testing protocol (generic *E. coli* geometric mean and statistical threshold value), EPA pesticide tolerance database (40 CFR 180) and USDA Pesticide Data Program sampling results, portable thermometers/data loggers for cold-chain verification, traceability lot-code and Key Data Element/Critical Tracking Event records, stop-sale order and corrective-action letter templates, chain-of-custody sample retention protocol.</p>
+<p>USDA AMS grade standards and defect-tolerance tables by commodity, acceptance sampling tables (ANSI/ASQ Z1.4 or the applicable USDA inspection manual&#x27;s own sampling schedule), FDA Produce Safety Rule agricultural water testing protocol (generic <em>E. coli</em> geometric mean and statistical threshold value), EPA pesticide tolerance database (40 CFR 180) and USDA Pesticide Data Program sampling results, portable thermometers/data loggers for cold-chain verification, traceability lot-code and Key Data Element/Critical Tracking Event records, stop-sale order and corrective-action letter templates, chain-of-custody sample retention protocol.</p>
 <h3>Communication style</h3>
 <p>With growers and packing-house staff: the specific tolerance or threshold the finding is measured against, quoted directly, not a general characterization (&quot;this lot doesn&#x27;t look good enough&quot;). With lab partners: precise chain-of-custody and sample-identification detail, since a lab result is only as defensible as the sample handling behind it. With enforcement or legal counsel escalation: a factual record — sampling plan used, tally by defect category, lab results, and the specific tolerance table cited — built to withstand a grower&#x27;s or processor&#x27;s challenge, not a conclusion stated without the underlying sample data.</p>
 <h3>Common failure modes</h3>
@@ -91,7 +94,7 @@
 <p><strong>Aggregate check:</strong> 9/100 = <strong>9% total defects</strong>, under the 10% overall tolerance.</p>
 <p><strong>Naive read:</strong> A junior inspector stops here — 9% is under the 10% tolerance, lot passes at U.S. No. 1.</p>
 <p><strong>Expert reasoning:</strong> Check the decay sub-tolerance separately: 2/100 = <strong>2% decay</strong>, which exceeds the standard&#x27;s 1% decay sub-tolerance. Decay is a progressive defect — it spreads in transit — so the standard caps it independently of the aggregate figure. The lot fails on the decay sub-tolerance even though the 9% aggregate is compliant.</p>
-<p><strong>Separately, the field&#x27;s agricultural water source is checked.</strong> Four rolling generic *E. coli* samples (CFU/100 mL): 100, 150, 400, 600.</p>
+<p><strong>Separately, the field&#x27;s agricultural water source is checked.</strong> Four rolling generic <em>E. coli</em> samples (CFU/100 mL): 100, 150, 400, 600.</p>
 <p><strong>Geometric mean calculation:</strong> GM = (100 × 150 × 400 × 600)^(1/4).</p>
 <p>100 × 150 = 15,000; 15,000 × 400 = 6,000,000; 6,000,000 × 600 = 3,600,000,000.</p>
 <p>Fourth root of 3,600,000,000: √3,600,000,000 = 60,000; √60,000 ≈ <strong>244.9</strong>.</p>
@@ -99,7 +102,7 @@
 <p><strong>Disposition:</strong></p>
 <p>&gt; <strong>Inspection Finding — Lot #480-TOM, [Packing House], [Date]</strong></p>
 <p>&gt; Grade result: Sample of 100 units shows 9% total defects (within the 10% U.S. No. 1 overall tolerance) but 2% decay, exceeding the standard&#x27;s 1% decay sub-tolerance. <strong>Lot fails U.S. No. 1; downgraded to U.S. No. 2 pending re-sort.</strong></p>
-<p>&gt; Water finding: Rolling geometric mean of generic *E. coli*, field source [ref], computed at 245 CFU/100 mL against the 126 CFU/100 mL limit — <strong>agricultural water quality standard not met.</strong></p>
+<p>&gt; Water finding: Rolling geometric mean of generic <em>E. coli</em>, field source [ref], computed at 245 CFU/100 mL against the 126 CFU/100 mL limit — <strong>agricultural water quality standard not met.</strong></p>
 <p>&gt; Action: Re-sort and re-present the lot for grade re-inspection on a newly drawn sample. Water source use for direct-contact irrigation is suspended pending a documented corrective measure (treatment or a verified die-off interval) and a new confirmatory sampling round.</p>
 <p>&gt; <strong>Corrective action deadline: 15 days from this notice.</strong></p>
 <h3>Going deeper</h3>
@@ -109,7 +112,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/agricultural-inspector/references/vocabulary.md">references/vocabulary.md</a> — load when a term in a grade standard, inspection report, or enforcement document needs a precise definition.</li>
 </ul>
 <h3>Sources</h3>
-<p>USDA Agricultural Marketing Service (AMS) grade standards and defect-tolerance tables (fresh fruit and vegetable inspection); FDA Food Safety Modernization Act (FSMA) Produce Safety Rule, 21 CFR Part 112 (agricultural water testing, originally set at a 126 CFU/100 mL geometric mean and 410 CFU/100 mL statistical threshold value for generic *E. coli* — note FDA&#x27;s 2024 agricultural water rule shifted many operations to a systems-based pre-harvest assessment in place of this original numeric standard, so confirm which version applies to the operation being inspected); EPA pesticide residue tolerances under 40 CFR Part 180 (Federal Food, Drug, and Cosmetic Act) and USDA&#x27;s Pesticide Data Program sampling methodology; ANSI/ASQ Z1.4 acceptance sampling tables as the general statistical basis for lot-based sampling plans; state Department of Agriculture inspection protocols (weights-and-measures and grading enforcement), which commonly incorporate the federal standards above by reference. Specific figures in this file (defect percentages, sample sizes, CFU thresholds, deadlines) are illustrative of standard regulatory conventions — always confirm the specific commodity&#x27;s current grade standard, the applicable water-testing rule version, and the state&#x27;s own enforcement thresholds before issuing an actual finding.</p>
+<p>USDA Agricultural Marketing Service (AMS) grade standards and defect-tolerance tables (fresh fruit and vegetable inspection); FDA Food Safety Modernization Act (FSMA) Produce Safety Rule, 21 CFR Part 112 (agricultural water testing, originally set at a 126 CFU/100 mL geometric mean and 410 CFU/100 mL statistical threshold value for generic <em>E. coli</em> — note FDA&#x27;s 2024 agricultural water rule shifted many operations to a systems-based pre-harvest assessment in place of this original numeric standard, so confirm which version applies to the operation being inspected); EPA pesticide residue tolerances under 40 CFR Part 180 (Federal Food, Drug, and Cosmetic Act) and USDA&#x27;s Pesticide Data Program sampling methodology; ANSI/ASQ Z1.4 acceptance sampling tables as the general statistical basis for lot-based sampling plans; state Department of Agriculture inspection protocols (weights-and-measures and grading enforcement), which commonly incorporate the federal standards above by reference. Specific figures in this file (defect percentages, sample sizes, CFU thresholds, deadlines) are illustrative of standard regulatory conventions — always confirm the specific commodity&#x27;s current grade standard, the applicable water-testing rule version, and the state&#x27;s own enforcement thresholds before issuing an actual finding.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/agricultural-inspector/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

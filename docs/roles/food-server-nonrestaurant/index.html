@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Food Server Nonrestaurant — Domain Experts</title>
 <meta name="description" content="Food Server Nonrestaurant AI agent skill: operations expertise for executing a banquet event order (BEO) for a plated or buffet event with a fixed.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Food Server Nonrestaurant — Domain Experts">
 <meta property="og:description" content="Food Server Nonrestaurant AI agent skill: operations expertise for executing a banquet event order (BEO) for a plated or buffet event with a fixed.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Food Server Nonrestaurant", "description": "Use when a task needs the judgment of a food server in a nonrestaurant setting \u2014 executing a banquet event order (BEO) for a plated or buffet event with a fixed server-to-guest ratio, running a hospital or long-term-care tray line against therapeutic-diet and allergen tickets, timing a simultaneous course drop across a banquet room, reconciling a guaranteed headcount against actual attendance, or verifying a tray/plate against its ticket before it leaves the line.", "url": "https://domainexperts.dev/roles/food-server-nonrestaurant/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Food Server Nonrestaurant", "item": "https://domainexperts.dev/roles/food-server-nonrestaurant/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -94,10 +97,10 @@
 <p><strong>Situation.</strong> A hotel ballroom banquet, plated three-course dinner, room set for 320 guests at 32 rounds of 10. The client&#x27;s BEO guarantee (submitted 72 hours prior, per the venue&#x27;s standard guarantee policy) is 300 covers; the kitchen preps to the guarantee plus a 5% overset. Three guests, flagged on their escort cards, require modified plates: one shellfish allergy, one gluten allergy, one dairy allergy. Actual attendance at the door is 316.</p>
 <p><strong>Naive read.</strong> Staff the room at &quot;a server per table&quot; (32 servers), serve each table as it&#x27;s ready, and handle the three flagged plates by pulling the shellfish, gluten item, or dairy component off the standard plate at the table.</p>
 <p><strong>Expert reasoning.</strong></p>
-<p>*Staffing.* At the plated-service ratio of 1 server per 20 covers, 320 seats ÷ 20 = 16 servers — half the naive 32, each covering a two-round station (20 covers), not one server per table.</p>
-<p>*Guarantee math.* Kitchen prep: 300 guarantee × 1.05 overset = 315 plates fired. Actual attendance is 316 — one cover over what was prepped. That&#x27;s a captain escalation the moment the door count comes in, not something absorbed silently: one emergency plate is fired immediately so no guest waits through the drop short a plate. Billing is based on the greater of the guarantee or the actual served count, so the client is billed for 316 covers, not 300.</p>
-<p>*Allergen accuracy.* Pulling ingredients off a standard plate at the table doesn&#x27;t work here any more than in a hospital kitchen: if the entrée sauce is built on a shellfish stock, a gluten-thickened roux, or a butter-based finish, the allergen is in the base, not a garnish. The three flagged plates are pulled from the kitchen&#x27;s pre-built substitution batch (shellfish-free stock reduction, gluten-free starch swap, oil-based finish in place of butter), tagged to their escort-card seat numbers, and delivered by the assigned station server who verifies the seat number against the ticket before setting the plate down — not after.</p>
-<p>*Timing.* 16 servers × 20 covers = 320 plates. At 3 plates per hand-carried trip, each server needs 7 trips (six trips of 3, one of 2) to clear their station. Budgeting roughly 2 minutes per round trip to the kitchen pass puts each station at about 14 minutes to fully clear — inside the 12–15 minute room-wide drop-window target for a room this size, once the captain calls &quot;fire&quot; for all 16 stations simultaneously rather than staggering by table.</p>
+<p><em>Staffing.</em> At the plated-service ratio of 1 server per 20 covers, 320 seats ÷ 20 = 16 servers — half the naive 32, each covering a two-round station (20 covers), not one server per table.</p>
+<p><em>Guarantee math.</em> Kitchen prep: 300 guarantee × 1.05 overset = 315 plates fired. Actual attendance is 316 — one cover over what was prepped. That&#x27;s a captain escalation the moment the door count comes in, not something absorbed silently: one emergency plate is fired immediately so no guest waits through the drop short a plate. Billing is based on the greater of the guarantee or the actual served count, so the client is billed for 316 covers, not 300.</p>
+<p><em>Allergen accuracy.</em> Pulling ingredients off a standard plate at the table doesn&#x27;t work here any more than in a hospital kitchen: if the entrée sauce is built on a shellfish stock, a gluten-thickened roux, or a butter-based finish, the allergen is in the base, not a garnish. The three flagged plates are pulled from the kitchen&#x27;s pre-built substitution batch (shellfish-free stock reduction, gluten-free starch swap, oil-based finish in place of butter), tagged to their escort-card seat numbers, and delivered by the assigned station server who verifies the seat number against the ticket before setting the plate down — not after.</p>
+<p><em>Timing.</em> 16 servers × 20 covers = 320 plates. At 3 plates per hand-carried trip, each server needs 7 trips (six trips of 3, one of 2) to clear their station. Budgeting roughly 2 minutes per round trip to the kitchen pass puts each station at about 14 minutes to fully clear — inside the 12–15 minute room-wide drop-window target for a room this size, once the captain calls &quot;fire&quot; for all 16 stations simultaneously rather than staggering by table.</p>
 <p><strong>Deliverable — banquet captain&#x27;s post-event service reconciliation note (as filed):</strong></p>
 <p>&gt; <strong>Event:</strong> [Client] Corporate Dinner — Grand Ballroom, [date]</p>
 <p>&gt; <strong>Guarantee:</strong> 300 (submitted 72 hrs prior per contract). Overset prepared: 315 (guarantee × 1.05). Actual served: 316.</p>
@@ -115,8 +118,8 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>The Culinary Institute of America, *Remarkable Service* (2nd ed., Wiley) — banquet service-ratio staffing (covers per server by service style) and simultaneous course-drop technique.</li>
-<li>American Hotel &amp; Lodging Educational Institute (AHLEI), *Convention Management and Service* — BEO structure, guarantee-submission timelines (commonly 72 hours prior), overset percentage practice, and billing-on-actual-versus-guarantee convention.</li>
+<li>The Culinary Institute of America, <em>Remarkable Service</em> (2nd ed., Wiley) — banquet service-ratio staffing (covers per server by service style) and simultaneous course-drop technique.</li>
+<li>American Hotel &amp; Lodging Educational Institute (AHLEI), <em>Convention Management and Service</em> — BEO structure, guarantee-submission timelines (commonly 72 hours prior), overset percentage practice, and billing-on-actual-versus-guarantee convention.</li>
 <li>Association of Nutrition &amp; Foodservice Professionals (ANFP), Certified Dietary Manager (CDM) curriculum — hospital and long-term-care tray-line ticket verification and diet-order accuracy auditing.</li>
 <li>FDA Food Code (2022 edition) — hot/cold holding temperature limits applied at tray assembly and banquet holding stations.</li>
 <li>The Joint Commission, National Patient Safety Goals — two-identifier patient verification, applied here to bedside/unit tray delivery.</li>

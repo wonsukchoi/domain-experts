@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Oceanographer — Domain Experts</title>
 <meta name="description" content="Oceanographer AI agent skill: other expertise for designing or QC-ing a hydrographic cruise (CTD/rosette station plan, sensor calibration).">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Oceanographer — Domain Experts">
 <meta property="og:description" content="Oceanographer AI agent skill: other expertise for designing or QC-ing a hydrographic cruise (CTD/rosette station plan, sensor calibration).">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Oceanographer", "description": "Use when a task needs the judgment of an oceanographer \u2014 designing or QC-ing a hydrographic cruise (CTD/rosette station plan, sensor calibration), interpreting a mooring, glider, or ARGO float time series for a physical or biogeochemical anomaly, writing a ship-time or cruise-budget proposal, or assessing whether a water-quality or coastal-erosion signal is real versus an artifact of sensor drift or undersampling.", "url": "https://domainexperts.dev/roles/oceanographer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Oceanographer", "item": "https://domainexperts.dev/roles/oceanographer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -122,11 +125,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Talley, Pickard, Emery &amp; Swift, *Descriptive Physical Oceanography: An Introduction* (6th ed., Academic Press, 2011) — standard reference for water-mass analysis, T-S diagrams, and the physical-oceanography branch&#x27;s core methods.</li>
-<li>IOC, SCOR &amp; IAPSO, *The International Thermodynamic Equation of Seawater — 2010 (TEOS-10)*, IOC Manuals and Guides No. 56, UNESCO — the current standard replacing EOS-80 for Conservative Temperature/Absolute Salinity.</li>
-<li>GO-SHIP (Global Ocean Ship-based Hydrographic Investigations Program) *Repeat Hydrography Manual* — station spacing, full-depth CTD protocol, and the crossover/bottle-calibration QC practice used in the worked example.</li>
-<li>Argo Data Management Team, *Argo Quality Control Manual* and Argo network statistics (argo.ucsd.edu) — float array scale, profiling cycle, and delayed-mode QC flag conventions.</li>
-<li>Redfield, &quot;The biological control of chemical factors in the environment,&quot; *American Scientist* 46(3), 1958 — origin of the C:N:P stoichiometric ratio and its limits.</li>
+<li>Talley, Pickard, Emery &amp; Swift, <em>Descriptive Physical Oceanography: An Introduction</em> (6th ed., Academic Press, 2011) — standard reference for water-mass analysis, T-S diagrams, and the physical-oceanography branch&#x27;s core methods.</li>
+<li>IOC, SCOR &amp; IAPSO, <em>The International Thermodynamic Equation of Seawater — 2010 (TEOS-10)</em>, IOC Manuals and Guides No. 56, UNESCO — the current standard replacing EOS-80 for Conservative Temperature/Absolute Salinity.</li>
+<li>GO-SHIP (Global Ocean Ship-based Hydrographic Investigations Program) <em>Repeat Hydrography Manual</em> — station spacing, full-depth CTD protocol, and the crossover/bottle-calibration QC practice used in the worked example.</li>
+<li>Argo Data Management Team, <em>Argo Quality Control Manual</em> and Argo network statistics (argo.ucsd.edu) — float array scale, profiling cycle, and delayed-mode QC flag conventions.</li>
+<li>Redfield, &quot;The biological control of chemical factors in the environment,&quot; <em>American Scientist</em> 46(3), 1958 — origin of the C:N:P stoichiometric ratio and its limits.</li>
 <li>UNOLS (University-National Oceanographic Laboratory System) ship-scheduling documentation — lead times and piggyback-cruise practice cited in Mental models.</li>
 <li>Sourced from research on the occupation&#x27;s real practice as of 2026, not a direct practitioner review — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

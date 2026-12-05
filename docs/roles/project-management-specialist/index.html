@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Project Management Specialist — Domain Experts</title>
 <meta name="description" content="Project Management Specialist AI agent skill: operations expertise for building or recomputing an EVM-based schedule/cost forecast.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Project Management Specialist — Domain Experts">
 <meta property="og:description" content="Project Management Specialist AI agent skill: operations expertise for building or recomputing an EVM-based schedule/cost forecast.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Project Management Specialist", "description": "Use when a task needs the judgment of a project management specialist \u2014 building or recomputing an EVM-based schedule/cost forecast, running a status report and RAID log cycle, assessing schedule health before trusting a critical path, sizing a contingency vs. management reserve, evaluating a change request against baseline tolerance, or preparing a variance/exception report for a sponsor. Distinct from a project/program manager or engineering manager (who own people decisions, team composition, and delivery authority) \u2014 this role owns the plan's mechanics: the schedule, the budget, the risk register, and the honesty of the forecast, executed largely through influence rather than authority (O*NET 13-1082.00).", "url": "https://domainexperts.dev/roles/project-management-specialist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Project Management Specialist", "item": "https://domainexperts.dev/roles/project-management-specialist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -85,7 +88,7 @@
 <ul>
 <li><strong>Reporting % complete as % of time elapsed</strong> — the &quot;90% done for three reports running&quot; pattern; a task&#x27;s earned value should be tied to objective milestones, not duration consumed.</li>
 <li><strong>Treating management reserve as available</strong> — spending or informally counting on funds the specialist has no authority to release.</li>
-<li><strong>Overcorrecting on Brooks&#x27;s Law</strong> — having learned not to add headcount to a late project, refusing *any* additional resourcing on reflex, even a narrow-scope specialist brought in for a single, well-isolated task with near-zero ramp-up (e.g., a contractor fixing one integration endpoint) — the law is about coordination overhead swamping throughput, not about resourcing being categorically forbidden.</li>
+<li><strong>Overcorrecting on Brooks&#x27;s Law</strong> — having learned not to add headcount to a late project, refusing <em>any</em> additional resourcing on reflex, even a narrow-scope specialist brought in for a single, well-isolated task with near-zero ramp-up (e.g., a contractor fixing one integration endpoint) — the law is about coordination overhead swamping throughput, not about resourcing being categorically forbidden.</li>
 <li><strong>Silent rebaselining</strong> — quietly adjusting the plan to make an ugly variance disappear instead of running it through change control, which corrupts every EVM number that follows.</li>
 <li><strong>Diagnosing from the number alone</strong> — reporting a CPI/SPI dip without cross-referencing the RAID log, so the report states a fact but not a cause, forcing the sponsor to ask the obvious next question anyway.</li>
 </ul>
@@ -113,7 +116,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/project-management-specialist/references/vocabulary.md">Vocabulary</a> — load when a term (EAC, TCPI, float, tolerance, rebaseline) needs the precise practitioner definition, not the generic one.</li>
 </ul>
 <h3>Sources</h3>
-<p>PMI, *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*, 6th Edition (EVM formulas, Appendix X4) and 7th Edition (principles/performance-domain framing); PMI, *Practice Standard for Earned Value Management*; US DoD/DCMA *14-Point Assessment* for schedule health (float, logic, lag checks); Scott Berkun, *Making Things Happen* (O&#x27;Reilly, 2008) — planning-under-uncertainty and status-communication chapters; Fred Brooks, *The Mythical Man-Month* (Brooks&#x27;s Law); AXELOS, *PRINCE2* (stage tolerance and exception-report concepts, referenced for the tolerance/CCB pattern). Specific thresholds not directly attributed to a named source (CPI/SPI 0.90 trigger, ±5% baseline tolerance, contingency drawdown pacing) are stated as common practitioner heuristics, not formal standards — flag via PR if you can confirm or refine them.</p>
+<p>PMI, <em>A Guide to the Project Management Body of Knowledge (PMBOK Guide)</em>, 6th Edition (EVM formulas, Appendix X4) and 7th Edition (principles/performance-domain framing); PMI, <em>Practice Standard for Earned Value Management</em>; US DoD/DCMA <em>14-Point Assessment</em> for schedule health (float, logic, lag checks); Scott Berkun, <em>Making Things Happen</em> (O&#x27;Reilly, 2008) — planning-under-uncertainty and status-communication chapters; Fred Brooks, <em>The Mythical Man-Month</em> (Brooks&#x27;s Law); AXELOS, <em>PRINCE2</em> (stage tolerance and exception-report concepts, referenced for the tolerance/CCB pattern). Specific thresholds not directly attributed to a named source (CPI/SPI 0.90 trigger, ±5% baseline tolerance, contingency drawdown pacing) are stated as common practitioner heuristics, not formal standards — flag via PR if you can confirm or refine them.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/project-management-specialist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

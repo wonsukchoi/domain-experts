@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Commercial Industrial Electronics Repairer — Domain Experts</title>
 <meta name="description" content="Commercial Industrial Electronics Repairer AI agent skill: operations expertise for diagnosing a VFD fault trip on a production line.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Commercial Industrial Electronics Repairer — Domain Experts">
 <meta property="og:description" content="Commercial Industrial Electronics Repairer AI agent skill: operations expertise for diagnosing a VFD fault trip on a production line.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Commercial Industrial Electronics Repairer", "description": "Use when a task needs the judgment of a Commercial and Industrial Electronics Repairer \u2014 diagnosing a VFD fault trip on a production line, tracing a PLC I/O fault back to the sensor, the wiring, or the ladder logic, selecting arc-flash PPE for live-panel diagnostic work, triaging multiple simultaneous down-lines by downtime-cost-per-hour, or deciding drive/board swap versus component-level repair.", "url": "https://domainexperts.dev/roles/commercial-industrial-electronics-repairer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Commercial Industrial Electronics Repairer", "item": "https://domainexperts.dev/roles/commercial-industrial-electronics-repairer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -46,7 +49,7 @@
 <h3>First-principles core</h3>
 <ol>
 <li><strong>A ladder rung or a fault code shows you where a condition isn&#x27;t satisfied, not why.</strong> &quot;Input X07 false&quot; or &quot;F5 overvoltage&quot; names a location in the signal path or a fault category, not a root cause — the same rung-false condition is produced by a dead sensor, a broken wire, or a bad address mapping, and the same fault code is produced by three or four unrelated physical failures depending on category.</li>
-<li><strong>Energized diagnostic work is a permitted category, not a default.</strong> NFPA 70E&#x27;s exception list lets testing, troubleshooting, and voltage measurement proceed without a full written permit precisely because stopping to de-energize for every reading would make diagnosis impractical — but the exception covers the *task*, not a blanket license to skip the shock/arc-flash risk assessment or wear less PPE than the panel&#x27;s incident-energy label calls for.</li>
+<li><strong>Energized diagnostic work is a permitted category, not a default.</strong> NFPA 70E&#x27;s exception list lets testing, troubleshooting, and voltage measurement proceed without a full written permit precisely because stopping to de-energize for every reading would make diagnosis impractical — but the exception covers the <em>task</em>, not a blanket license to skip the shock/arc-flash risk assessment or wear less PPE than the panel&#x27;s incident-energy label calls for.</li>
 <li><strong>A VFD fault code&#x27;s category tells you which side of the drive to suspect before you suspect the drive itself.</strong> Input/line-side codes, output/motor-side codes, and drive-internal codes point at three different physical locations; guessing &quot;the drive is bad&quot; and swapping it is the least likely correct answer for the two most common trip categories.</li>
 <li><strong>Downtime-cost-per-hour is a triage input, not a mood.</strong> When two lines are down at once, the call that came in first and the call with the higher line-rate are frequently different lines, and treating them the same wastes real dollars every time it happens.</li>
 <li><strong>Board-swap-vs-component-repair is the same arithmetic on a drive as on any other module — price both, don&#x27;t default.</strong> A drive-board or VFD-power-module swap is faster and more certain; a component-level repair (a resistor, a gate-driver chip, a fan) is usually cheaper. Whichever one habit picks by default is wrong on a predictable fraction of calls.</li>
@@ -113,12 +116,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>NFPA 70E, *Standard for Electrical Safety in the Workplace* — arc-flash PPE category table (approximate incident-energy bands: Category 1 ≈1.2–4 cal/cm², Category 2 ≈&gt;4–8, Category 3 ≈&gt;8–25, Category 4 ≈&gt;25–40; verify exact bands against the edition and site arc-flash study in force), the testing/troubleshooting/voltage-measurement exception to the written Energized Electrical Work Permit under Article 130, and the shock/arc-flash risk-assessment requirement that survives the exception.</li>
-<li>IEEE 1584, *Guide for Performing Arc-Flash Hazard Calculations* — incident-energy calculation methodology behind the panel labels referenced above.</li>
+<li>NFPA 70E, <em>Standard for Electrical Safety in the Workplace</em> — arc-flash PPE category table (approximate incident-energy bands: Category 1 ≈1.2–4 cal/cm², Category 2 ≈&gt;4–8, Category 3 ≈&gt;8–25, Category 4 ≈&gt;25–40; verify exact bands against the edition and site arc-flash study in force), the testing/troubleshooting/voltage-measurement exception to the written Energized Electrical Work Permit under Article 130, and the shock/arc-flash risk-assessment requirement that survives the exception.</li>
+<li>IEEE 1584, <em>Guide for Performing Arc-Flash Hazard Calculations</em> — incident-energy calculation methodology behind the panel labels referenced above.</li>
 <li>IEC 61131-3 — the ladder-logic/function-block/structured-text programming-language standard underlying PLC ladder diagnostics.</li>
-<li>Frank D. Petruzella, *Programmable Logic Controllers* (McGraw-Hill) — the field-device/wiring/I/O-module/program signal-tracing sequence and the physical-LED-vs-software-status three-point check used in the decision framework.</li>
+<li>Frank D. Petruzella, <em>Programmable Logic Controllers</em> (McGraw-Hill) — the field-device/wiring/I/O-module/program signal-tracing sequence and the physical-LED-vs-software-status three-point check used in the decision framework.</li>
 <li>Rockwell Automation PowerFlex 700/750-series and ABB ACS880 fault/alarm code documentation — the input-side/output-side/internal/comm fault-category structure used to route VFD diagnosis (code numbers in this file are illustrative of the genre, not verbatim reproductions of a specific firmware manual).</li>
-<li>IPC-7711/7721, *Rework, Modification and Repair of Electronic Assemblies* — board-level component repair standards underlying the swap-vs-component-repair economics.</li>
+<li>IPC-7711/7721, <em>Rework, Modification and Repair of Electronic Assemblies</em> — board-level component repair standards underlying the swap-vs-component-repair economics.</li>
 <li>ARC Advisory Group and Aberdeen Group unplanned-downtime benchmarking surveys — the order-of-magnitude range for per-line downtime-cost-per-hour used in triage (a stated heuristic range, not a single universal figure; every plant&#x27;s actual $/hr comes from its own production/finance data).</li>
 <li>No direct industrial-controls field-service practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

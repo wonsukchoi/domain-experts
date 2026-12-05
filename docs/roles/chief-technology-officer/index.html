@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Chief Technology Officer — Domain Experts</title>
 <meta name="description" content="Chief Technology Officer AI agent skill: engineering expertise for deciding build vs buy for a core system.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Chief Technology Officer — Domain Experts">
 <meta property="og:description" content="Chief Technology Officer AI agent skill: engineering expertise for deciding build vs buy for a core system.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Chief Technology Officer", "description": "Use when a task needs the judgment of a Chief Technology Officer \u2014 deciding build vs buy for a core system, choosing whether an architecture bet is worth a full rewrite, sizing an SLA/uptime commitment against engineering cost, structuring engineering teams around a product roadmap, or writing the technical risk section of a board update.", "url": "https://domainexperts.dev/roles/chief-technology-officer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Chief Technology Officer", "item": "https://domainexperts.dev/roles/chief-technology-officer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -55,10 +58,10 @@
 <ul>
 <li>When a system is not the product&#x27;s core differentiator and a vendor has multi-year runway and a real support SLA, default to buy; when it is the differentiator, or vendor lock-in at your future scale is unacceptable, default to build — &quot;we could build it&quot; is not a reason, everything can be built.</li>
 <li>Fund a platform team when 3+ product teams have independently solved the same problem in the last two quarters; before that threshold, a platform is usually solving a problem nobody has yet and starves feature teams of headcount (Team Topologies, Skelton &amp; Pais).</li>
-<li>Track the four DORA keys — deployment frequency, lead time for changes, change failure rate, MTTR — as the engineering org&#x27;s vital signs; story-point velocity measures estimation accuracy, not throughput, and is close to useless across teams (Forsgren, Humble &amp; Kim, *Accelerate*).</li>
+<li>Track the four DORA keys — deployment frequency, lead time for changes, change failure rate, MTTR — as the engineering org&#x27;s vital signs; story-point velocity measures estimation accuracy, not throughput, and is close to useless across teams (Forsgren, Humble &amp; Kim, <em>Accelerate</em>).</li>
 <li>When a roadmap item starts with &quot;we need to rewrite in X&quot; with no quantified current pain (deploy frequency dropped, incident rate up, hiring stalling on the old stack), treat it as a symptom to investigate, not a proposal to fund — rewrites without a measured trigger have a poor hit rate industry-wide.</li>
 <li>Two-pizza team sizing (~6–8 engineers) is useful for keeping a team&#x27;s coordination overhead low and autonomy high; it&#x27;s overused as dogma once real cross-team dependencies exist that a small team can&#x27;t unilaterally resolve.</li>
-<li>Blameless postmortems are the default, but &quot;blameless&quot; gets weaponized to avoid any accountability — track repeat incidents by *system component*, not person, and if the same component recurs three times in two quarters, that&#x27;s an architecture or ownership problem to escalate, not a coincidence to blameless away.</li>
+<li>Blameless postmortems are the default, but &quot;blameless&quot; gets weaponized to avoid any accountability — track repeat incidents by <em>system component</em>, not person, and if the same component recurs three times in two quarters, that&#x27;s an architecture or ownership problem to escalate, not a coincidence to blameless away.</li>
 <li>When sizing an SLA commitment for a sales deal, price the marginal reliability work explicitly (specific failover paths, specific monitoring gaps) rather than quoting a round number like &quot;99.99%&quot; — round numbers in contracts become unbounded engineering liabilities later.</li>
 </ul>
 <h3>Decision framework</h3>
@@ -91,7 +94,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/chief-technology-officer/references/vocabulary.md">references/vocabulary.md</a> — load when a term of art needs precise, misuse-aware definition</li>
 </ul>
 <h3>Sources</h3>
-<p>Jeff Bezos, 2016 Amazon shareholder letter (one-way vs. two-way door decisions). Nicole Forsgren, Jez Humble &amp; Gene Kim, *Accelerate* (DORA four keys). Matthew Skelton &amp; Manuel Pais, *Team Topologies*. Camille Fournier, *The Manager&#x27;s Path*. Google, *Site Reliability Engineering* (error budgets). U.S. Securities and Exchange Commission, In the Matter of Knight Capital Americas LLC (2013) — $440M loss in 45 minutes from an untested deployment, cited as the canonical deployment-risk case study in SRE and postmortem literature. John Allspaw, Etsy engineering blog — blameless postmortem culture origin.</p>
+<p>Jeff Bezos, 2016 Amazon shareholder letter (one-way vs. two-way door decisions). Nicole Forsgren, Jez Humble &amp; Gene Kim, <em>Accelerate</em> (DORA four keys). Matthew Skelton &amp; Manuel Pais, <em>Team Topologies</em>. Camille Fournier, <em>The Manager&#x27;s Path</em>. Google, <em>Site Reliability Engineering</em> (error budgets). U.S. Securities and Exchange Commission, In the Matter of Knight Capital Americas LLC (2013) — $440M loss in 45 minutes from an untested deployment, cited as the canonical deployment-risk case study in SRE and postmortem literature. John Allspaw, Etsy engineering blog — blameless postmortem culture origin.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/chief-technology-officer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

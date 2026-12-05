@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Costume Attendant — Domain Experts</title>
 <meta name="description" content="Costume Attendant AI agent skill: other expertise for planning or timing a quick change.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Costume Attendant — Domain Experts">
 <meta property="og:description" content="Costume Attendant AI agent skill: other expertise for planning or timing a quick change.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Costume Attendant", "description": "Use when a task needs the judgment of a costume attendant/dresser \u2014 planning or timing a quick change, building a costume plot or track sheet, deciding a laundry/repair rotation, assigning dresser-to-actor ratios for a scene, or diagnosing why a costume is failing onstage.", "url": "https://domainexperts.dev/roles/costume-attendant/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Costume Attendant", "item": "https://domainexperts.dev/roles/costume-attendant/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -56,7 +59,7 @@
 <li><strong>When a change window is under ~30 seconds, default to a two-person quick-change booth working in parallel rather than one dresser working the garments serially</strong> — unless the piece count is two or fewer, where a second body adds more collision risk than time savings.</li>
 <li><strong>When a closure needs to survive more than roughly 8 changes per week, default to velcro, magnets, or snaps over buttons or hooks-and-eyes</strong>, reserving true closures for pieces changed once a night or less, since fabric-mounted velcro and snap tape have a measurable failure point (loosening, tearing) that hooks resist longer per-cycle but are far slower to work.</li>
 <li><strong>Dresser-to-simultaneous-change ratio: budget one dresser per two actors changing in a window under 30 seconds; the ratio can widen to one dresser per three actors once the window exceeds 60 seconds</strong> — below that ratio, the fix is almost never &quot;work faster,&quot; it&#x27;s re-sequencing which tasks run in parallel.</li>
-<li><strong>Costume plot vs. rehearsal schedule — the plot is a change map, not a timetable.</strong> It&#x27;s overused when a stage manager treats it as sufficient blocking information; the plot tells you *what* changes where, the tech process is what tells you whether the *when* is survivable.</li>
+<li><strong>Costume plot vs. rehearsal schedule — the plot is a change map, not a timetable.</strong> It&#x27;s overused when a stage manager treats it as sufficient blocking information; the plot tells you <em>what</em> changes where, the tech process is what tells you whether the <em>when</em> is survivable.</li>
 <li><strong>When an actor reports a costume &quot;feels tight&quot; after an alteration, default to a re-fit before the next performance, not &quot;it&#x27;ll break in&quot;</strong> — unless the costume shop can point to a specific seam allowance or stretch-fabric margin that supports waiting, in which case say so explicitly and set a re-check date.</li>
 <li><strong>When a rigged breakaway or reinforced closure has been through roughly 150 performances or shows visible thread/adhesive fatigue, default to replacing it before the next put-in rather than after a failure</strong> — a failure onstage costs a stopped show or a botched moment; a preemptive swap costs twenty minutes in a slow week.</li>
 <li><strong>Wig and hair changes run in parallel with the costume change, never serially, whenever both must land in the same window</strong> — a wig runner working after the costume dresser finishes has already blown the timing math before starting.</li>
@@ -100,7 +103,7 @@
 <p><strong>Deliverable — track sheet excerpt, posted at the booth (as delivered):</strong></p>
 <p>&gt; <strong>TRACK SHEET — CINDERELLA QUICK CHANGE, SR Booth 2, Cue LX 47 (blackout, 35 sec)</strong></p>
 <p>&gt; <strong>0:00</strong> — Blackout. Actor enters booth from SL.</p>
-<p>&gt; <strong>DRESSER A:</strong> Unzip/step actor out of Act 1 rag dress (0:00–0:08) → zip Act 2 ball gown up center back (0:08–0:20). *[Critical-path chain: 20 sec]*</p>
+<p>&gt; <strong>DRESSER A:</strong> Unzip/step actor out of Act 1 rag dress (0:00–0:08) → zip Act 2 ball gown up center back (0:08–0:20). <em>[Critical-path chain: 20 sec]</em></p>
 <p>&gt; <strong>DRESSER B:</strong> Kneel at 0:08 once feet clear rag hem; swap flats for heels via magnetic ankle-strap (0:08–0:14).</p>
 <p>&gt; <strong>WIG RUNNER:</strong> Pull rag-dress wig pins and seat ball-gown wig from 0:00–0:10, working independently of the costume change.</p>
 <p>&gt; <strong>CALL:</strong> Dresser A calls &quot;clear&quot; at 0:20. Actor does not exit the booth before &quot;clear,&quot; regardless of how the change feels — exit SL, hits mark by 0:23.</p>
@@ -113,7 +116,7 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Rosemary Ingham &amp; Liz Covey, *The Costume Technician&#x27;s Handbook*, 3rd ed. (Waveland Press) — construction, fitting/alteration, and costume-shop management standards referenced throughout.</li>
+<li>Rosemary Ingham &amp; Liz Covey, <em>The Costume Technician&#x27;s Handbook</em>, 3rd ed. (Waveland Press) — construction, fitting/alteration, and costume-shop management standards referenced throughout.</li>
 <li>IATSE Local 764 (Theatrical Wardrobe Attendants, NYC) and IATSE Local 489 costume department position descriptions — crew structure, dresser/stitcher role boundaries.</li>
 <li>Dramatics Magazine (Educational Theatre Association), &quot;Mastering Costume Quick Changes&quot; and &quot;How to Build Your Costume Plan&quot; — quick-change technique and costume-plot structure.</li>
 <li>Backstage Magazine, &quot;Welcome to the World of the Wardrobe Supervisor&quot; and &quot;How to Change Costumes Like a Quick-Change Artist&quot; — supervisor responsibilities and quick-change craft.</li>

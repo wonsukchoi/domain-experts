@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Art Director — Domain Experts</title>
 <meta name="description" content="Art Director AI agent skill: design expertise for commissioning and choosing between divergent creative concepts for a campaign.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Art Director — Domain Experts">
 <meta property="og:description" content="Art Director AI agent skill: design expertise for commissioning and choosing between divergent creative concepts for a campaign.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Art Director", "description": "Use when a task needs the judgment of an Art Director \u2014 commissioning and choosing between divergent creative concepts for a campaign, triaging client feedback into concept vs. execution notes, pressure-testing a concept against a production budget/timeline before it's locked in, or managing a shoot/production budget across a multi-deliverable campaign.", "url": "https://domainexperts.dev/roles/art-director/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Art Director", "item": "https://domainexperts.dev/roles/art-director/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -106,11 +109,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Luke Sullivan, *Hey, Whipple, Squeeze This: The Classic Guide to Creating Great Ads* (4th ed., Wiley, 2016) — source for divergent-concept development and the &quot;one idea refined three ways isn&#x27;t three concepts&quot; pattern.</li>
-<li>AIGA, *Standard Form of Agreement for Design Services* — source for scope, change-order, and revision-round budgeting practice.</li>
+<li>Luke Sullivan, <em>Hey, Whipple, Squeeze This: The Classic Guide to Creating Great Ads</em> (4th ed., Wiley, 2016) — source for divergent-concept development and the &quot;one idea refined three ways isn&#x27;t three concepts&quot; pattern.</li>
+<li>AIGA, <em>Standard Form of Agreement for Design Services</em> — source for scope, change-order, and revision-round budgeting practice.</li>
 <li>American Society of Media Photographers (ASMP), usage-licensing terminology and standard practice for day-rate vs. usage-fee separation in production budgets.</li>
 <li>Wieden+Kennedy&#x27;s &quot;The Man Your Man Could Smell Like&quot; (Old Spice, 2010) — named case study of a genuinely divergent concept beating incremental variation, widely documented in advertising-industry retrospectives.</li>
-<li>Michael Bierut, &quot;Warning: May Contain Non-Design Content,&quot; in *Seventy-Nine Short Essays on Design* (Princeton Architectural Press, 2007) — on separating a client&#x27;s literal request from the unstated problem behind it, applied here to campaign-level feedback triage.</li>
+<li>Michael Bierut, &quot;Warning: May Contain Non-Design Content,&quot; in <em>Seventy-Nine Short Essays on Design</em> (Princeton Architectural Press, 2007) — on separating a client&#x27;s literal request from the unstated problem behind it, applied here to campaign-level feedback triage.</li>
 </ul>
 <p>No direct practitioner review yet — flag via PR if you can confirm, correct, or add primary-source citations for the budget-allocation heuristics above.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/art-director/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

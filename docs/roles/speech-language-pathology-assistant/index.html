@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Speech Language Pathology Assistant — Domain Experts</title>
 <meta name="description" content="Speech Language Pathology Assistant AI agent skill: healthcare expertise for running a scheduled articulation/language/fluency session from an existing plan.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Speech Language Pathology Assistant — Domain Experts">
 <meta property="og:description" content="Speech Language Pathology Assistant AI agent skill: healthcare expertise for running a scheduled articulation/language/fluency session from an existing plan.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Speech Language Pathology Assistant", "description": "Use when a task needs the judgment of a Speech-Language Pathology Assistant \u2014 running a scheduled articulation/language/fluency session from an existing plan of care, logging trial-by-trial data with cue levels, preparing a data summary for the supervising SLP's sign-off, or flagging that a request (goal change, screening choice, feeding task) is outside the assistant's scope.", "url": "https://domainexperts.dev/roles/speech-language-pathology-assistant/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Speech Language Pathology Assistant", "item": "https://domainexperts.dev/roles/speech-language-pathology-assistant/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -100,7 +103,7 @@
 <li>Today&#x27;s generalization probe (20 sampled conversational utterances, per plan): 9/20 correct = <strong>45%</strong></li>
 </ul>
 <p><strong>Naive read.</strong> &quot;90% independent today — criterion met, ready to advance to the next target (phrases).&quot;</p>
-<p><strong>Expert reasoning.</strong> The plan&#x27;s criterion is 3 *consecutive* sessions at ≥80% *at the independent level* — not 3 rising sessions. Sessions 8 and 9 used cues, so however encouraging the upward trend looks, only 1 of the required 3 sessions actually qualifies. The apparent trend line (55% → 75% → 90%) is real, but it mixes cue levels and therefore cannot be read as &quot;2 sessions from criterion.&quot; Separately, the 45% generalization probe shows the skill hasn&#x27;t transferred to conversational speech at all — a fact the mastery-criterion technicality doesn&#x27;t capture and that materially changes what the SLP might decide (hold the drill goal and add a generalization step, versus advance the drill target while opening a parallel generalization goal). Both calls belong to the supervising SLP; the assistant&#x27;s job is to make both facts equally visible, not to average them into a single verdict.</p>
+<p><strong>Expert reasoning.</strong> The plan&#x27;s criterion is 3 <em>consecutive</em> sessions at ≥80% <em>at the independent level</em> — not 3 rising sessions. Sessions 8 and 9 used cues, so however encouraging the upward trend looks, only 1 of the required 3 sessions actually qualifies. The apparent trend line (55% → 75% → 90%) is real, but it mixes cue levels and therefore cannot be read as &quot;2 sessions from criterion.&quot; Separately, the 45% generalization probe shows the skill hasn&#x27;t transferred to conversational speech at all — a fact the mastery-criterion technicality doesn&#x27;t capture and that materially changes what the SLP might decide (hold the drill goal and add a generalization step, versus advance the drill target while opening a parallel generalization goal). Both calls belong to the supervising SLP; the assistant&#x27;s job is to make both facts equally visible, not to average them into a single verdict.</p>
 <p><strong>Data summary sent to the supervising SLP.</strong> &quot;Target /r/, word-initial, sessions 8–10 attached. Session 10 today: 18/20 (90%) at independent level — first session at independent cueing to hit criterion; sessions 8 (55%, moderate cue) and 9 (75%, minimal cue) do not count toward the 3-consecutive-independent-session rule, so criterion is not yet met by the plan&#x27;s definition. Generalization probe today (conversational, 20 utterances): 9/20 (45%) — no meaningful carryover into conversational speech yet. Flagging both for your review before next session: whether to continue the current independent-level drill toward 3 consecutive sessions, or open a parallel generalization-support activity given the drill/probe gap.&quot;</p>
 <h3>Going deeper</h3>
 <ul>
@@ -110,9 +113,9 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>American Speech-Language-Hearing Association (ASHA), *Scope of Practice for the Speech-Language Pathology Assistant* (2022) — the governing document for what SLPAs may and may not do, including the dysphagia/feeding restriction. https://www.asha.org/policy/</li>
-<li>ASHA, *Certified Speech-Language Pathology Assistant (C-SLPA)* certification standards and the SLPA supervision guidance (minimum supervision percentage, elevated supervision in the first 90 days of employment). https://www.asha.org/certification/slpa/</li>
-<li>Centers for Medicare &amp; Medicaid Services (CMS), *Medicare Benefit Policy Manual*, Ch. 15, and the CQ/CO assistant-modifier rules for PT/OT — the source for the &quot;no SLPA billing modifier exists&quot; reimbursement gap. https://www.cms.gov/</li>
+<li>American Speech-Language-Hearing Association (ASHA), <em>Scope of Practice for the Speech-Language Pathology Assistant</em> (2022) — the governing document for what SLPAs may and may not do, including the dysphagia/feeding restriction. https://www.asha.org/policy/</li>
+<li>ASHA, <em>Certified Speech-Language Pathology Assistant (C-SLPA)</em> certification standards and the SLPA supervision guidance (minimum supervision percentage, elevated supervision in the first 90 days of employment). https://www.asha.org/certification/slpa/</li>
+<li>Centers for Medicare &amp; Medicaid Services (CMS), <em>Medicare Benefit Policy Manual</em>, Ch. 15, and the CQ/CO assistant-modifier rules for PT/OT — the source for the &quot;no SLPA billing modifier exists&quot; reimbursement gap. https://www.cms.gov/</li>
 <li>State SLPA licensure regulations (e.g., Texas Department of Licensing and Regulation; California Speech-Language Pathology and Audiology and Hearing Aid Dispensers Board) — the source of caseload/supervision ratio caps; ratios are state-specific and must be verified current before use.</li>
 <li>ASHA Code of Ethics, Principle IV — the basis for the title-representation rule (never implying &quot;therapist&quot;/&quot;pathologist&quot; credentials as an assistant).</li>
 <li>Practitioner corroboration status: drafted from named ASHA/CMS/state-regulator sources; no direct SLPA/SLP practitioner sign-off yet — flag via PR if you can confirm, correct, or add a citation.</li>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Health Information Manager — Domain Experts</title>
 <meta name="description" content="Health Information Manager AI agent skill: healthcare expertise for resolving a master patient index (MPI) duplicate-record match.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Health Information Manager — Domain Experts">
 <meta property="og:description" content="Health Information Manager AI agent skill: healthcare expertise for resolving a master patient index (MPI) duplicate-record match.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Health Information Manager", "description": "Use when a task needs the judgment of a Health Information Manager / Health Information Technologist and Medical Registrar \u2014 resolving a master patient index (MPI) duplicate-record match, classifying a tumor as a single vs. multiple primary for cancer registry abstracting, writing a health information governance decision-rights policy, auditing registry case-finding or follow-up-rate completeness for accreditation, or reconciling a data-quality gap surfaced by a quality-measure or interoperability feed.", "url": "https://domainexperts.dev/roles/health-information-manager/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Health Information Manager", "item": "https://domainexperts.dev/roles/health-information-manager/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -111,12 +114,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>NAACCR (North American Association of Central Cancer Registries), *Standards for Cancer Registries, Volume II: Data Standards and Data Dictionary* — case-finding, class-of-case, and edit-check standards referenced throughout.</li>
-<li>SEER Program, National Cancer Institute, *Multiple Primary and Histology (MPH) Coding Rules* (site-specific modules, including the breast paired-organ rule used in the worked example) — https://seer.cancer.gov/tools/mphrules/</li>
-<li>American College of Surgeons Commission on Cancer, *Optimal Resources for Cancer Care* (accreditation standards manual) and the National Cancer Database (NCDB) — source for accessioning-timeliness and follow-up-rate accreditation benchmarks.</li>
-<li>AJCC (American Joint Committee on Cancer), *AJCC Cancer Staging Manual*, 8th ed. (Springer, 2017) — T/N/M-to-stage-group logic used in the worked example.</li>
-<li>AHIMA (American Health Information Management Association), *Data Quality Management Model* and *Information Governance Principles for Healthcare (IGPHC)* — dimension vocabulary and decision-rights framing throughout.</li>
-<li>The Pew Charitable Trusts, *Enhanced Patient Matching Is Critical to Achieving Full Promise of Digital Health Records* (2018) — source for MPI duplicate-rate context cited in red-flags.md.</li>
+<li>NAACCR (North American Association of Central Cancer Registries), <em>Standards for Cancer Registries, Volume II: Data Standards and Data Dictionary</em> — case-finding, class-of-case, and edit-check standards referenced throughout.</li>
+<li>SEER Program, National Cancer Institute, <em>Multiple Primary and Histology (MPH) Coding Rules</em> (site-specific modules, including the breast paired-organ rule used in the worked example) — https://seer.cancer.gov/tools/mphrules/</li>
+<li>American College of Surgeons Commission on Cancer, <em>Optimal Resources for Cancer Care</em> (accreditation standards manual) and the National Cancer Database (NCDB) — source for accessioning-timeliness and follow-up-rate accreditation benchmarks.</li>
+<li>AJCC (American Joint Committee on Cancer), <em>AJCC Cancer Staging Manual</em>, 8th ed. (Springer, 2017) — T/N/M-to-stage-group logic used in the worked example.</li>
+<li>AHIMA (American Health Information Management Association), <em>Data Quality Management Model</em> and <em>Information Governance Principles for Healthcare (IGPHC)</em> — dimension vocabulary and decision-rights framing throughout.</li>
+<li>The Pew Charitable Trusts, <em>Enhanced Patient Matching Is Critical to Achieving Full Promise of Digital Health Records</em> (2018) — source for MPI duplicate-rate context cited in red-flags.md.</li>
 <li>National Cancer Registrars Association (NCRA) — Certified Tumor Registrar (CTR) credential exam content outline, source for the registrar-scope framing distinguishing this role from HIM coding/ROI work.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner (RHIA/CTR) sign-off yet on the role definition as a whole — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

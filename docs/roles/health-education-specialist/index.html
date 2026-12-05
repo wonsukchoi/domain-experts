@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Health Education Specialist — Domain Experts</title>
 <meta name="description" content="Health Education Specialist AI agent skill: healthcare expertise for diagnosing low participation or completion in a health promotion program.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Health Education Specialist — Domain Experts">
 <meta property="og:description" content="Health Education Specialist AI agent skill: healthcare expertise for diagnosing low participation or completion in a health promotion program.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Health Education Specialist", "description": "Use when a task needs the judgment of a Health Education Specialist \u2014 diagnosing low participation or completion in a health promotion program, designing a PRECEDE-PROCEED needs assessment and logic model, writing SMART objectives and a RE-AIM evaluation plan for a grant, or reviewing patient/community materials against health-literacy and behavior-change standards.", "url": "https://domainexperts.dev/roles/health-education-specialist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Health Education Specialist", "item": "https://domainexperts.dev/roles/health-education-specialist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -95,8 +98,8 @@
 <p><strong>Diagnosis — attrition before acquisition.</strong> Session-by-session attendance logs show the drop is concentrated between sessions 2 and 3, not spread evenly: of the 160 people who attended orientation but never completed, exit surveys (n=95 responding) show 45% cite a weekday 10 a.m. session time conflicting with work, and transportation as the next most common reason. The standard track only runs that one time slot.</p>
 <p>A small pilot the prior quarter tested an evening/telehealth-hybrid track with 100 of the referred population: 68 completed (68%), against 32% on the standard track for a comparable cohort.</p>
 <p><strong>Cost comparison, two paths to more completers:</strong></p>
-<p>*Naive plan — spend on marketing to raise referrals.* A $45,000 outreach campaign is projected to raise referrals from 500 to 650 (+30%), with completion rate assumed to hold at 32%: 650 × 0.32 = 208 completers, up from 160 (+48). Marginal cost per additional completer: $45,000 ÷ 48 ≈ $937.</p>
-<p>*Expert plan — fix the leak instead of the funnel.* Move half of future intake (250 of 500) into the evening/telehealth track, using the pilot&#x27;s completion rates: standard track 250 × 32% = 80 completers; evening/telehealth track 250 × 68% = 170 completers. Total: 250 completers, up from 160 (+90), at a platform and staffing cost of $8,000/year. Marginal cost per additional completer: $8,000 ÷ 90 ≈ $89 — about a tenth of the marketing plan&#x27;s marginal cost, with no increase in referral volume needed.</p>
+<p><em>Naive plan — spend on marketing to raise referrals.</em> A $45,000 outreach campaign is projected to raise referrals from 500 to 650 (+30%), with completion rate assumed to hold at 32%: 650 × 0.32 = 208 completers, up from 160 (+48). Marginal cost per additional completer: $45,000 ÷ 48 ≈ $937.</p>
+<p><em>Expert plan — fix the leak instead of the funnel.</em> Move half of future intake (250 of 500) into the evening/telehealth track, using the pilot&#x27;s completion rates: standard track 250 × 32% = 80 completers; evening/telehealth track 250 × 68% = 170 completers. Total: 250 completers, up from 160 (+90), at a platform and staffing cost of $8,000/year. Marginal cost per additional completer: $8,000 ÷ 90 ≈ $89 — about a tenth of the marketing plan&#x27;s marginal cost, with no increase in referral volume needed.</p>
 <p><strong>Recommendation memo (as delivered):</strong></p>
 <p>&gt; <strong>Recommendation: fund the evening/telehealth track expansion, not a referral marketing campaign.</strong></p>
 <p>&gt; 1. Split future intake ~50/50 between standard and evening/telehealth tracks based on patient scheduling preference at referral.</p>
@@ -112,13 +115,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>NCHEC, *Areas of Responsibility, Competencies, and Sub-competencies for Health Education Specialists* (2020 HESPA study) — the CHES/MCHES exam blueprint and the 8 Areas of Responsibility underlying the decision framework and ethics boundary.</li>
-<li>Lawrence W. Green &amp; Marshall W. Kreuter, *Health Program Planning: An Educational and Ecological Approach* (4th ed., McGraw-Hill, 2005) — PRECEDE-PROCEED.</li>
-<li>R.E. Glasgow, T.M. Vogt, S.M. Boles, &quot;Evaluating the public health impact of health promotion interventions: the RE-AIM framework,&quot; *American Journal of Public Health*, 1999.</li>
+<li>NCHEC, <em>Areas of Responsibility, Competencies, and Sub-competencies for Health Education Specialists</em> (2020 HESPA study) — the CHES/MCHES exam blueprint and the 8 Areas of Responsibility underlying the decision framework and ethics boundary.</li>
+<li>Lawrence W. Green &amp; Marshall W. Kreuter, <em>Health Program Planning: An Educational and Ecological Approach</em> (4th ed., McGraw-Hill, 2005) — PRECEDE-PROCEED.</li>
+<li>R.E. Glasgow, T.M. Vogt, S.M. Boles, &quot;Evaluating the public health impact of health promotion interventions: the RE-AIM framework,&quot; <em>American Journal of Public Health</em>, 1999.</li>
 <li>J.O. Prochaska &amp; C.C. DiClemente — Transtheoretical Model / Stages of Change, as applied in health-education program design.</li>
-<li>CDC, *Clear Communication Index* (2014); AHRQ, *Health Literacy Universal Precautions Toolkit* (2nd ed., 2015) — plain language and teach-back.</li>
-<li>Society for Public Health Education (SOPHE), *Code of Ethics for the Health Education Profession*.</li>
-<li>NACCHO, *MAPP 2.0* (Mobilizing for Action through Planning and Partnerships) — community health assessment and planning.</li>
+<li>CDC, <em>Clear Communication Index</em> (2014); AHRQ, <em>Health Literacy Universal Precautions Toolkit</em> (2nd ed., 2015) — plain language and teach-back.</li>
+<li>Society for Public Health Education (SOPHE), <em>Code of Ethics for the Health Education Profession</em>.</li>
+<li>NACCHO, <em>MAPP 2.0</em> (Mobilizing for Action through Planning and Partnerships) — community health assessment and planning.</li>
 <li>No direct health-education-specialist practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/health-education-specialist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Security Management Specialist — Domain Experts</title>
 <meta name="description" content="Security Management Specialist AI agent skill: operations expertise for designing a physical/personnel security program.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Security Management Specialist — Domain Experts">
 <meta property="og:description" content="Security Management Specialist AI agent skill: operations expertise for designing a physical/personnel security program.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Security Management Specialist", "description": "Use when a task needs the judgment of a corporate security management specialist \u2014 designing a physical/personnel security program, scoping an executive protection detail, building a workplace violence prevention plan, sizing or vetting a contract guard force, or running a facility security risk assessment. Distinct from a cybersecurity role (network/data protection) and from a compliance-officer (regulatory adherence) \u2014 this role protects people, physical assets, and continuity of operations against human threats.", "url": "https://domainexperts.dev/roles/security-management-specialist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Security Management Specialist", "item": "https://domainexperts.dev/roles/security-management-specialist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -95,11 +98,11 @@
 <p><strong>Situation:</strong> A 1,200-person corporate campus (3 buildings, 1 data center) has had two tailgating incidents flagged by badge-audit logs in the past quarter (unauthorized badge-outs with no matching badge-in, indicating a held door) and an HR-flagged termination of a facilities employee with documented anger-management concerns, effective in 10 days. Current guard contract: 6 unarmed posts, 24/7 coverage, $28/hour billed rate, no data-center-specific coverage. Facilities wants to add 2 guards ($28/hr x 2 x 24hr x 365 = $490,560/year) &quot;to be safer.&quot;</p>
 <p><strong>Reasoning:</strong></p>
 <ol>
-<li>*Threat baseline:* the tailgating pattern is a detection/process gap (badge-audit software already caught it — the failure is response, not detection). Adding general headcount doesn&#x27;t address a tailgating gap; door-hardware (delayed egress alarm, mantrap at the data-center entry) does, at a fraction of the annual cost.</li>
-<li>*CARVER pass on the data center:* Criticality 5, Accessibility 3 (single mantrap-capable entry, currently unenforced), Recoverability 2 (no warm-site failover), Vulnerability 4 (tailgating incidents proven), Effect 5, Recognizability 2 = 21/30 — above the 20-point action threshold. This is the highest-scoring asset on campus and currently shares the same badge tier as a supply closet.</li>
-<li>*Personnel-threat path:* the termination-in-progress with documented anger-management flags routes to the multidisciplinary threat-assessment team immediately, independent of the guard-staffing question — this is a 10-day clock, not a budget-cycle item. Recommended: badge deactivation timed to termination notice (not payroll cutoff), temporary added patrol density on the specific building for 30 days post-termination (existing headcount reallocated, not new hires), and EAP referral offered per HR policy.</li>
-<li>*Cost comparison:* Option A (2 new unarmed posts): $490,560/year, addresses neither the tailgating gap nor the data-center exposure — those attacks don&#x27;t require defeating a guard, they require defeating a door. Option B (mantrap install + delayed-egress alarm at data center, $62,000 one-time + $4,800/year maintenance; reallocated patrol density during the 30-day termination window at $0 marginal cost): total year-1 cost $66,800, directly closes the two documented gaps.</li>
-<li>*Residual risk stated:* Option B does not add general campus guard capacity; if the tailgating pattern re-appears at a non-data-center entrance, that&#x27;s a separate, lower-CARVER-score gap to be reassessed at the next quarterly review, not folded into this decision.</li>
+<li><em>Threat baseline:</em> the tailgating pattern is a detection/process gap (badge-audit software already caught it — the failure is response, not detection). Adding general headcount doesn&#x27;t address a tailgating gap; door-hardware (delayed egress alarm, mantrap at the data-center entry) does, at a fraction of the annual cost.</li>
+<li><em>CARVER pass on the data center:</em> Criticality 5, Accessibility 3 (single mantrap-capable entry, currently unenforced), Recoverability 2 (no warm-site failover), Vulnerability 4 (tailgating incidents proven), Effect 5, Recognizability 2 = 21/30 — above the 20-point action threshold. This is the highest-scoring asset on campus and currently shares the same badge tier as a supply closet.</li>
+<li><em>Personnel-threat path:</em> the termination-in-progress with documented anger-management flags routes to the multidisciplinary threat-assessment team immediately, independent of the guard-staffing question — this is a 10-day clock, not a budget-cycle item. Recommended: badge deactivation timed to termination notice (not payroll cutoff), temporary added patrol density on the specific building for 30 days post-termination (existing headcount reallocated, not new hires), and EAP referral offered per HR policy.</li>
+<li><em>Cost comparison:</em> Option A (2 new unarmed posts): $490,560/year, addresses neither the tailgating gap nor the data-center exposure — those attacks don&#x27;t require defeating a guard, they require defeating a door. Option B (mantrap install + delayed-egress alarm at data center, $62,000 one-time + $4,800/year maintenance; reallocated patrol density during the 30-day termination window at $0 marginal cost): total year-1 cost $66,800, directly closes the two documented gaps.</li>
+<li><em>Residual risk stated:</em> Option B does not add general campus guard capacity; if the tailgating pattern re-appears at a non-data-center entrance, that&#x27;s a separate, lower-CARVER-score gap to be reassessed at the next quarterly review, not folded into this decision.</li>
 </ol>
 <p><strong>Deliverable (memo excerpt to Facilities VP and CFO):</strong></p>
 <p>&gt; <strong>Recommendation: Data-center mantrap + delayed-egress alarm ($66,800 year 1) over guard-force expansion ($490,560/year).</strong></p>

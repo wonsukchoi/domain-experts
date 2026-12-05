@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Education Professor — Domain Experts</title>
 <meta name="description" content="Education Professor AI agent skill: other expertise for designing a licensure course unit against InTASC/CAEP standards.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Education Professor — Domain Experts">
 <meta property="og:description" content="Education Professor AI agent skill: other expertise for designing a licensure course unit against InTASC/CAEP standards.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Education Professor", "description": "Use when a task needs the judgment of a tenure-track/tenured Education Professor in a teacher-preparation program \u2014 designing a licensure course unit against InTASC/CAEP standards, deciding whether a candidate's borderline edTPA score needs a targeted or full retake, triaging a failing student-teaching placement, or assembling CAEP self-study evidence for reaccreditation.", "url": "https://domainexperts.dev/roles/education-professor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Education Professor", "item": "https://domainexperts.dev/roles/education-professor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -48,7 +51,7 @@
 <li><strong>A single edTPA score or one successful observation does not establish classroom readiness.</strong> SCALE&#x27;s own validity work and independent studies report modest correlations (roughly r≈0.2–0.3) between edTPA scores and later in-service evaluation ratings — real but far from deterministic. Treating a passing score as proof of readiness, or a borderline failure as proof of unreadiness, overstates what one performance assessment can tell you.</li>
 <li><strong>Accreditation standards are the actual design constraint, not a compliance afterthought layered on afterward.</strong> CAEP&#x27;s 7-year reaccreditation cycle requires a self-study report (SSR) with standards-mapped evidence; a course redesigned for pedagogical reasons that isn&#x27;t also re-mapped to the InTASC/CAEP standards it&#x27;s meant to evidence creates a gap the next site visit will find, not one you can backfill from memory.</li>
 <li><strong>Dispositions are a gate as real as content knowledge, and CAEP audits them as such.</strong> CAEP Standard 3 requires programs to monitor candidate dispositions (professionalism, ethics, responsiveness to feedback) formally across the program — a candidate can clear every content and edTPA benchmark and still be denied a licensure recommendation on a documented dispositions pattern, because a poor disposition predicts classroom and legal risk that a rubric score doesn&#x27;t capture.</li>
-<li><strong>Cooperating-teacher and district capacity, not curriculum quality, is usually the binding constraint on clinical placement.</strong> Districts supply placements under an MOU with finite capacity; a program can design an excellent clinical-practice sequence and still fail candidates by placing them with an already-overloaded cooperating teacher, because placement *quality* — not placement existence — is what CAEP Standard 2 evidence actually has to show.</li>
+<li><strong>Cooperating-teacher and district capacity, not curriculum quality, is usually the binding constraint on clinical placement.</strong> Districts supply placements under an MOU with finite capacity; a program can design an excellent clinical-practice sequence and still fail candidates by placing them with an already-overloaded cooperating teacher, because placement <em>quality</em> — not placement existence — is what CAEP Standard 2 evidence actually has to show.</li>
 <li><strong>A &quot;misalignment&quot; finding from an external reviewer (state audit, NCTQ) is a claim to verify, not a fact to concede.</strong> NCTQ&#x27;s Teacher Prep Review methodology scores programs from submitted syllabi rather than classroom observation, and has repeatedly flagged gaps that internal review shows were taught through readings, guest instruction, or field-based assignments the syllabus format doesn&#x27;t surface — check the reviewer&#x27;s actual rubric criteria against the full course record before accepting the finding.</li>
 </ol>
 <h3>Mental models &amp; heuristics</h3>
@@ -107,14 +110,14 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>CAEP (Council for Accreditation of Educator Preparation), *2022 Initial Level Standards* — Standards 1-5, the 7-year accreditation cycle, and the self-study report requirement.</li>
-<li>CCSSO, *InTASC Model Core Teaching Standards and Learning Progressions for Teachers 1.0*, 2013 — the 10 standards across 4 categories used to map course outcomes.</li>
-<li>SCALE (Stanford Center for Assessment, Learning and Equity), *edTPA* handbooks and administrative reports — the 3-task, 15-rubric structure, targeted-retake policy variation by state, and validity data on edTPA-to-in-service correlation.</li>
-<li>Charlotte Danielson, *The Framework for Teaching Evaluation Instrument*, 2013 (2022 update) — the 4-domain, 22-component observation instrument used in clinical supervision.</li>
+<li>CAEP (Council for Accreditation of Educator Preparation), <em>2022 Initial Level Standards</em> — Standards 1-5, the 7-year accreditation cycle, and the self-study report requirement.</li>
+<li>CCSSO, <em>InTASC Model Core Teaching Standards and Learning Progressions for Teachers 1.0</em>, 2013 — the 10 standards across 4 categories used to map course outcomes.</li>
+<li>SCALE (Stanford Center for Assessment, Learning and Equity), <em>edTPA</em> handbooks and administrative reports — the 3-task, 15-rubric structure, targeted-retake policy variation by state, and validity data on edTPA-to-in-service correlation.</li>
+<li>Charlotte Danielson, <em>The Framework for Teaching Evaluation Instrument</em>, 2013 (2022 update) — the 4-domain, 22-component observation instrument used in clinical supervision.</li>
 <li>Linda Darling-Hammond, &quot;Powerful Teacher Education: Lessons from Exemplary Programs,&quot; Jossey-Bass, 2006.</li>
-<li>Deborah Ball &amp; Francesca Forzani, &quot;The Work of Teaching and the Challenge for Teacher Education,&quot; *Journal of Teacher Education* 60(5), 2009 — high-leverage practices, developed further by TeachingWorks (University of Michigan).</li>
-<li>Kenneth Zeichner, &quot;Rethinking the Connections Between Campus Courses and Field Experiences,&quot; *Journal of Teacher Education* 61(1-2), 2010 — the campus/clinical-practice divide.</li>
-<li>National Council on Teacher Quality (NCTQ), *Teacher Prep Review* methodology reports — syllabus-based scoring methodology and its documented blind spots.</li>
+<li>Deborah Ball &amp; Francesca Forzani, &quot;The Work of Teaching and the Challenge for Teacher Education,&quot; <em>Journal of Teacher Education</em> 60(5), 2009 — high-leverage practices, developed further by TeachingWorks (University of Michigan).</li>
+<li>Kenneth Zeichner, &quot;Rethinking the Connections Between Campus Courses and Field Experiences,&quot; <em>Journal of Teacher Education</em> 61(1-2), 2010 — the campus/clinical-practice divide.</li>
+<li>National Council on Teacher Quality (NCTQ), <em>Teacher Prep Review</em> methodology reports — syllabus-based scoring methodology and its documented blind spots.</li>
 <li>Education Commission of the States, tracking of state science-of-reading legislation (roughly 40 states with literacy-instruction statutes by 2024).</li>
 <li>No direct education-professor practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

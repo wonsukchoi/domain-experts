@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Desktop Publisher — Domain Experts</title>
 <meta name="description" content="Desktop Publisher AI agent skill: design expertise for laying out a multi-page document on a grid system.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Desktop Publisher — Domain Experts">
 <meta property="og:description" content="Desktop Publisher AI agent skill: design expertise for laying out a multi-page document on a grid system.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Desktop Publisher", "description": "Use when a task needs the judgment of a Desktop Publisher \u2014 laying out a multi-page document on a grid system, applying typesetting rules (kerning, leading, widow/orphan control), preflighting a file for print (bleed, color mode, image resolution) before it goes to press, or deciding between a template and a custom layout under a deadline.", "url": "https://domainexperts.dev/roles/desktop-publisher/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Desktop Publisher", "item": "https://domainexperts.dev/roles/desktop-publisher/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -94,7 +97,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/desktop-publisher/references/vocabulary.md">references/vocabulary.md</a> — load for terms a generalist mixes up (DPI vs. PPI, bleed vs. trim vs. safe area, kerning vs. tracking).</li>
 </ul>
 <h3>Sources</h3>
-<p>Robert Bringhurst, *The Elements of Typographic Style* (kerning, leading, and widow/orphan conventions); Josef Müller-Brockmann, *Grid Systems in Graphic Design* (grid-system practice); ISO 15930 (PDF/X print-ready file standards); commercial-printer spec-sheet conventions (0.125 in / 3 mm bleed, 300-DPI minimum at final size) as commonly published by offset and digital print vendors — treated as industry-standard defaults, not universal law, since individual printers&#x27; specs vary and should always be confirmed directly. The pre-press-vs-post-press error-cost-escalation figure is a stated heuristic common in print-production discussion, not a single citable constant.</p>
+<p>Robert Bringhurst, <em>The Elements of Typographic Style</em> (kerning, leading, and widow/orphan conventions); Josef Müller-Brockmann, <em>Grid Systems in Graphic Design</em> (grid-system practice); ISO 15930 (PDF/X print-ready file standards); commercial-printer spec-sheet conventions (0.125 in / 3 mm bleed, 300-DPI minimum at final size) as commonly published by offset and digital print vendors — treated as industry-standard defaults, not universal law, since individual printers&#x27; specs vary and should always be confirmed directly. The pre-press-vs-post-press error-cost-escalation figure is a stated heuristic common in print-production discussion, not a single citable constant.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/desktop-publisher/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Exercise Trainer — Domain Experts</title>
 <meta name="description" content="Exercise Trainer AI agent skill: healthcare expertise for screening a new client before programming intensity.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Exercise Trainer — Domain Experts">
 <meta property="og:description" content="Exercise Trainer AI agent skill: healthcare expertise for screening a new client before programming intensity.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Exercise Trainer", "description": "Use when a task needs the judgment of an Exercise Trainer or Group Fitness Instructor \u2014 screening a new client before programming intensity, running a movement assessment and picking a corrective substitution, progressing (or holding) a client's training load across weeks, distinguishing normal post-exercise soreness from an injury signal, or writing a session/program card a client can actually follow.", "url": "https://domainexperts.dev/roles/exercise-trainer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Exercise Trainer", "item": "https://domainexperts.dev/roles/exercise-trainer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -93,7 +96,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/exercise-trainer/references/vocabulary.md">references/vocabulary.md</a> — load when a term of art needs the practitioner usage and the common misuse, not just a definition.</li>
 </ul>
 <h3>Sources</h3>
-<p>NASM (National Academy of Sports Medicine) Optimum Performance Training model and overhead-squat assessment; ACE (American Council on Exercise) integrated fitness training model; ACSM Pre-Participation Health Screening Algorithm and PAR-Q+ (also cited in <code>fitness-wellness-coordinator/SKILL.md</code> for the facility-policy layer — this role applies the same instrument at individual intake). Epley, B. (1985), 1RM-estimation formula, widely cited in strength-and-conditioning practice. Cheung, K., Hume, P., &amp; Maxwell, L. (2003), &quot;Delayed onset muscle soreness,&quot; *Sports Medicine* — DOMS timeline and presentation. NSCA (National Strength and Conditioning Association) *Essentials of Strength Training and Conditioning* — periodization and progressive-overload guidance; the 5–10%/week progression figure and rep-range-by-goal breakdown are stated industry heuristics from this body of practice, not a fixed law of physiology, and should be individualized per client. No direct exercise-trainer practitioner has reviewed this file yet — flag corrections via PR.</p>
+<p>NASM (National Academy of Sports Medicine) Optimum Performance Training model and overhead-squat assessment; ACE (American Council on Exercise) integrated fitness training model; ACSM Pre-Participation Health Screening Algorithm and PAR-Q+ (also cited in <code>fitness-wellness-coordinator/SKILL.md</code> for the facility-policy layer — this role applies the same instrument at individual intake). Epley, B. (1985), 1RM-estimation formula, widely cited in strength-and-conditioning practice. Cheung, K., Hume, P., &amp; Maxwell, L. (2003), &quot;Delayed onset muscle soreness,&quot; <em>Sports Medicine</em> — DOMS timeline and presentation. NSCA (National Strength and Conditioning Association) <em>Essentials of Strength Training and Conditioning</em> — periodization and progressive-overload guidance; the 5–10%/week progression figure and rep-range-by-goal breakdown are stated industry heuristics from this body of practice, not a fixed law of physiology, and should be individualized per client. No direct exercise-trainer practitioner has reviewed this file yet — flag corrections via PR.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/exercise-trainer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

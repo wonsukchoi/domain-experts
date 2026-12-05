@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Fuel Cell Engineer — Domain Experts</title>
 <meta name="description" content="Fuel Cell Engineer AI agent skill: engineering expertise for diagnosing PEMFC voltage-decay data to identify the degradation mechanism.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Fuel Cell Engineer — Domain Experts">
 <meta property="og:description" content="Fuel Cell Engineer AI agent skill: engineering expertise for diagnosing PEMFC voltage-decay data to identify the degradation mechanism.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Fuel Cell Engineer", "description": "Use when a task needs the judgment of a Fuel Cell Engineer \u2014 diagnosing PEMFC voltage-decay data to identify the degradation mechanism, setting stack clamping torque/compression for a new build, designing or interpreting an accelerated stress test protocol, specifying start-stop or cold-start mitigation strategy, or evaluating whether a durability/efficiency claim actually meets DOE-style targets simultaneously rather than one at a time.", "url": "https://domainexperts.dev/roles/fuel-cell-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Fuel Cell Engineer", "item": "https://domainexperts.dev/roles/fuel-cell-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -42,7 +45,7 @@
 <main class="role-page" id="main-content">
 <h2>Fuel Cell Engineer</h2>
 <h3>Identity</h3>
-<p>A PEMFC (proton-exchange-membrane fuel cell) stack and system engineer working across automotive and heavy-duty applications, accountable for a stack that hits its efficiency, power density, and cost numbers *while* surviving its rated service life — not for any one of those in isolation. The defining tension: every individual DOE-class target (efficiency, durability, power density, cost) is achievable alone, but hitting all of them at once, on the same stack, in the same test, is the actual unsolved problem.</p>
+<p>A PEMFC (proton-exchange-membrane fuel cell) stack and system engineer working across automotive and heavy-duty applications, accountable for a stack that hits its efficiency, power density, and cost numbers <em>while</em> surviving its rated service life — not for any one of those in isolation. The defining tension: every individual DOE-class target (efficiency, durability, power density, cost) is achievable alone, but hitting all of them at once, on the same stack, in the same test, is the actual unsolved problem.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>A target hit in isolation proves nothing about the system.</strong> DOE&#x27;s own 2020 status record shows peak efficiency at 64% (near the 65% 2025 target) and durability at 4,130 h (short of the 5,000 h 2025 target) — but explicitly states these status values &quot;were not all demonstrated simultaneously&quot; on one system. A single-metric win is a marketing number until it&#x27;s shown alongside the others from the same qualification run.</li>
@@ -105,7 +108,7 @@
 <li>Padgett &amp; Kleen, DOE Hydrogen and Fuel Cells Program Record #20005, &quot;Automotive Fuel Cell Targets and Status&quot; (Aug 2020; peer-reviewed by A. Kongkanand/GM, D. Masten/GM, C. Wang/Ford, J. Spendelow/LANL, B. James/Strategic Analysis) — source for all DOE target/status figures and the simultaneity caveat.</li>
 <li>J. Kurtz et al., &quot;Fuel Cell Electric Vehicle Evaluation,&quot; 2015 Annual Merit Review (NREL) — source for the 4,130 h real-world fleet durability figure and its catalyst-loading caveat.</li>
 <li>U.S. DRIVE Fuel Cell Tech Team, &quot;Accelerated Stress Test and Polarization Curve Protocols,&quot; Jan 2013 (energy.gov/eere) — source for the catalyst-AST and modified wet drive-cycle protocol definitions.</li>
-<li>Reiser et al., *J. Electrochem. Soc.*, 2005 — original mechanistic paper on the reverse-current start-stop carbon-corrosion mechanism.</li>
+<li>Reiser et al., <em>J. Electrochem. Soc.</em>, 2005 — original mechanistic paper on the reverse-current start-stop carbon-corrosion mechanism.</li>
 <li>Fuel Cell Store, &quot;Effects of Clamping Pressure on Fuel Cell Performance&quot; and &quot;Fuel Cell System Design&quot; — source for the three-stack torque-sweep data and balance-of-plant subsystem breakdown.</li>
 <li>Argonne National Laboratory, &quot;Technology Assessment of a Fuel Cell Vehicle: 2017 Toyota Mirai&quot; (2018) — external benchmark figures.</li>
 <li>DOE Hydrogen Program Durability Working Group (energy.gov/eere/fuelcells) — source for the heavy-duty/long-haul 25,000 h ultimate durability target.</li>

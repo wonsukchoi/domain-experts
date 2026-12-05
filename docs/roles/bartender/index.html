@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Bartender — Domain Experts</title>
 <meta name="description" content="Bartender AI agent skill: operations expertise for reconciling actual pour cost against theoretical liquor cost by drink category.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Bartender — Domain Experts">
 <meta property="og:description" content="Bartender AI agent skill: operations expertise for reconciling actual pour cost against theoretical liquor cost by drink category.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Bartender", "description": "Use when a task needs the judgment of a Bartender \u2014 reconciling actual pour cost against theoretical liquor cost by drink category, deciding whether and how to cut off a guest, pricing a drink menu across well/call/premium tiers, closing out a till and comp log at shift end, or sequencing bar-top service against a backed-up service well.", "url": "https://domainexperts.dev/roles/bartender/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Bartender", "item": "https://domainexperts.dev/roles/bartender/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -114,10 +117,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Costas Katsigris &amp; Chris Thomas, *The Bar and Beverage Book* (Wiley, 5th ed., 2011) — pour-cost target ranges, ounce/weight-based perpetual inventory method, standard recipe costing.</li>
+<li>Costas Katsigris &amp; Chris Thomas, <em>The Bar and Beverage Book</em> (Wiley, 5th ed., 2011) — pour-cost target ranges, ounce/weight-based perpetual inventory method, standard recipe costing.</li>
 <li>TIPS (Training for Intervention ProcedureS), Health Communications Inc. — visible-intoxication cue checklist and refusal-of-service procedure, the industry-standard responsible beverage service certification referenced alongside state-run equivalents.</li>
 <li>National Restaurant Association ServSafe Alcohol program — comp/void control standards and manager sign-off practice.</li>
-<li>Dale DeGroff, *The Craft of the Cocktail* (Clarkson Potter, 2002) — technique standards (build/shake/stir, dilution) behind premium recipe specs.</li>
+<li>Dale DeGroff, <em>The Craft of the Cocktail</em> (Clarkson Potter, 2002) — technique standards (build/shake/stir, dilution) behind premium recipe specs.</li>
 <li>Dram shop liability doctrine — the majority of US states recognize some form of civil dram shop liability for establishments serving visibly intoxicated patrons who go on to cause harm; a minority (historically including Nevada, Delaware, and South Dakota) do not, or narrowly limit it. State law varies and changes; this is a general pattern, not legal advice for a specific jurisdiction.</li>
 <li>Beverage-management platforms&#x27; theoretical-vs-actual usage reporting method (e.g., BevSpot, Partender) — the reconciliation approach used industry-wide, referenced as stated practice rather than a single named study.</li>
 <li>No direct bartender practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>

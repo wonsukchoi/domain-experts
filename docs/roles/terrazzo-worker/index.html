@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Terrazzo Worker — Domain Experts</title>
 <meta name="description" content="Terrazzo Worker AI agent skill: operations expertise for choosing between epoxy.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Terrazzo Worker — Domain Experts">
 <meta property="og:description" content="Terrazzo Worker AI agent skill: operations expertise for choosing between epoxy.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Terrazzo Worker", "description": "Use when a task needs the judgment of a terrazzo worker \u2014 choosing between epoxy, cementitious, sand-cushion, or monolithic terrazzo systems for a given substrate, laying out divider-strip patterns to control cracking, sequencing a grit-progression grind-and-polish schedule, deciding whether a slab needs moisture mitigation before an epoxy pour, or diagnosing delamination, chip pop-out, or lippage in an installed floor.", "url": "https://domainexperts.dev/roles/terrazzo-worker/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Terrazzo Worker", "item": "https://domainexperts.dev/roles/terrazzo-worker/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -109,14 +112,14 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>National Terrazzo &amp; Mosaic Association (NTMA), *Systems Reference Guide* and individual tech-spec pages (bonded, monolithic, epoxy terrazzo) — system definitions, divider-strip gauge/depth specs, panel-spacing rule.</li>
-<li>NTMA, *A Brief History of the Terrazzo Divider Strip* — strip function and material history.</li>
-<li>ASTM F2170, *Standard Test Method for Determining Relative Humidity in Concrete Floor Slabs Using in situ Probes* — probe depth and minimum probe-count rules used in the worked example.</li>
-<li>ASTM F1869, *Standard Test Method for Measuring Moisture Vapor Emission Rate of Concrete Subfloor Using Anhydrous Calcium Chloride* — alternative MVER test method.</li>
-<li>International Masonry Institute (IMI), *Terrazzo New Construction* guide — substrate preparation and system-selection guidance.</li>
-<li>Master Terrazzo Technologies, *Concrete Substrate Preparation Guidelines* — substrate profile and moisture-mitigation practice.</li>
+<li>National Terrazzo &amp; Mosaic Association (NTMA), <em>Systems Reference Guide</em> and individual tech-spec pages (bonded, monolithic, epoxy terrazzo) — system definitions, divider-strip gauge/depth specs, panel-spacing rule.</li>
+<li>NTMA, <em>A Brief History of the Terrazzo Divider Strip</em> — strip function and material history.</li>
+<li>ASTM F2170, <em>Standard Test Method for Determining Relative Humidity in Concrete Floor Slabs Using in situ Probes</em> — probe depth and minimum probe-count rules used in the worked example.</li>
+<li>ASTM F1869, <em>Standard Test Method for Measuring Moisture Vapor Emission Rate of Concrete Subfloor Using Anhydrous Calcium Chloride</em> — alternative MVER test method.</li>
+<li>International Masonry Institute (IMI), <em>Terrazzo New Construction</em> guide — substrate preparation and system-selection guidance.</li>
+<li>Master Terrazzo Technologies, <em>Concrete Substrate Preparation Guidelines</em> — substrate profile and moisture-mitigation practice.</li>
 <li>Doyle Dickerson Terrazzo (est. 1935, one of the oldest continuously operating US terrazzo contractors) — published field guidance on moisture mitigation in terrazzo flooring.</li>
-<li>Terrazzo &amp; Marble Supply Company (TMSupply), *Terrazzo Aggregate: Chip Size Guide* — chip grade numbering (#0–#2 standard, #3–#8 Venetian) and thickness matching.</li>
+<li>Terrazzo &amp; Marble Supply Company (TMSupply), <em>Terrazzo Aggregate: Chip Size Guide</em> — chip grade numbering (#0–#2 standard, #3–#8 Venetian) and thickness matching.</li>
 <li>No direct terrazzo-mechanic practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/terrazzo-worker/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

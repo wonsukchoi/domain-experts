@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Broadcast Technical Director — Domain Experts</title>
 <meta name="description" content="Broadcast Technical Director AI agent skill: engineering expertise for calling a live broadcast switcher and owning the technical readiness sign-off.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Broadcast Technical Director — Domain Experts">
 <meta property="og:description" content="Broadcast Technical Director AI agent skill: engineering expertise for calling a live broadcast switcher and owning the technical readiness sign-off.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Broadcast Technical Director", "description": "Use when a task needs the judgment of a Media Technical Director/Manager \u2014 calling a live broadcast switcher and owning the technical readiness sign-off, designing router/path redundancy and PTP failover for an IP production, resolving a timecode or loudness compliance defect found in rehearsal, or running the post-incident review after an on-air technical failure.", "url": "https://domainexperts.dev/roles/broadcast-technical-director/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Broadcast Technical Director", "item": "https://domainexperts.dev/roles/broadcast-technical-director/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -56,9 +59,9 @@
 <li><strong>When a signal path&#x27;s health metric crosses a pre-set threshold sustained for more than a few seconds, default to failing over to the protected path immediately, unless the fault has already visibly cleared</strong> — waiting to &quot;see if it recovers&quot; converts a silent redundancy save into an on-air glitch. [heuristic — exact hold-time varies by facility SLA]</li>
 <li><strong>When PTP/genlock reference and downstream device disagree, treat the reference as suspect first, not the device</strong> — a grandmaster clock issue cascades to every downstream box identically, while a single device fault is isolated; check for the pattern before swapping hardware.</li>
 <li><strong>When a compliance number (loudness, caption latency) reads clean in isolation but the source is new or recently changed, verify with a fresh spot-check rather than trusting the last calibration</strong> — automated normalizers drift or get bypassed by a new codec/router path far more often than anyone remembers to recheck.</li>
-<li><strong>Every redundant path needs a stated exclusion</strong>, i.e., what it does *not* protect against (shared power feed, shared building fiber entrance, same vendor firmware bug) — &quot;we have a backup&quot; without naming the shared point of failure is not a redundancy plan, it&#x27;s a hope.</li>
+<li><strong>Every redundant path needs a stated exclusion</strong>, i.e., what it does <em>not</em> protect against (shared power feed, shared building fiber entrance, same vendor firmware bug) — &quot;we have a backup&quot; without naming the shared point of failure is not a redundancy plan, it&#x27;s a hope.</li>
 <li><strong>When scheduling a mandated compliance test (EAS Required Monthly Test) against a live broadcast window, default to moving the test rather than risking it colliding with the real event</strong> — a misfired test during a high-profile live broadcast is a career-ending, not just embarrassing, event.</li>
-<li><strong>Rehearse the failover, don&#x27;t just design it</strong> — a switch plan or router protect-path that has only ever been tested in isolation, never under a live rehearsal with the actual crew calling it, routinely fails on the first real trigger because the *procedure*, not just the hardware, was untested.</li>
+<li><strong>Rehearse the failover, don&#x27;t just design it</strong> — a switch plan or router protect-path that has only ever been tested in isolation, never under a live rehearsal with the actual crew calling it, routinely fails on the first real trigger because the <em>procedure</em>, not just the hardware, was untested.</li>
 <li><strong>When frame-accurate timing matters (ad avails, network joins), default to drop-frame timecode referenced to the network&#x27;s master clock, not a locally free-running clock</strong>, unless the show is fully self-contained with no external join points — non-drop timecode drifts against real elapsed time at a known, compounding rate.</li>
 </ul>
 <h3>Decision framework</h3>
@@ -110,8 +113,8 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Gerald Millerson &amp; Jim Owens, *Television Production*, 16th ed. (Focal Press, 2016) — switcher/vision-mix operation, tally and preview/program bus discipline, control-room roles.</li>
-<li>*NAB Engineering Handbook*, 11th ed., ed. Skip Pizzi &amp; Graham Jones (National Association of Broadcasters / Focal Press, 2013) — facility engineering management, redundancy design, EAS compliance obligations.</li>
+<li>Gerald Millerson &amp; Jim Owens, <em>Television Production</em>, 16th ed. (Focal Press, 2016) — switcher/vision-mix operation, tally and preview/program bus discipline, control-room roles.</li>
+<li><em>NAB Engineering Handbook</em>, 11th ed., ed. Skip Pizzi &amp; Graham Jones (National Association of Broadcasters / Focal Press, 2013) — facility engineering management, redundancy design, EAS compliance obligations.</li>
 <li>47 CFR Part 11 (FCC Emergency Alert System rules) — Required Weekly/Monthly Test schedule and logging obligations (§11.61, §11.55).</li>
 <li>ATSC A/85 Recommended Practice and the CALM Act (2010) — U.S. broadcast loudness target of −24 LKFS with a ±2 dB tolerance.</li>
 <li>SMPTE ST 2110 (2017, professional media over managed IP networks) and SMPTE ST 2059 (PTP profile for media) — the IP infrastructure replacing SDI/black-burst genlock in modern facilities.</li>

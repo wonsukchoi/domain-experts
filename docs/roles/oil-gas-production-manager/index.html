@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Oil Gas Production Manager — Domain Experts</title>
 <meta name="description" content="Oil Gas Production Manager AI agent skill: operations expertise for diagnosing a production shortfall against plan.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Oil Gas Production Manager — Domain Experts">
 <meta property="og:description" content="Oil Gas Production Manager AI agent skill: operations expertise for diagnosing a production shortfall against plan.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Oil Gas Production Manager", "description": "Use when a task needs the judgment of an oil and gas production manager \u2014 diagnosing a production shortfall against plan, prioritizing well intervention or workover capital against decline curve economics, deciding whether a well integrity anomaly requires halting production, weighing a shut-in decision against formation damage risk, or evaluating whether stand-down/safety reporting patterns signal normalized deviance building toward an incident.", "url": "https://domainexperts.dev/roles/oil-gas-production-manager/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Oil Gas Production Manager", "item": "https://domainexperts.dev/roles/oil-gas-production-manager/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -53,7 +56,7 @@
 </ol>
 <h3>Mental models &amp; heuristics</h3>
 <ul>
-<li>Use decline curve analysis (Arps exponential, hyperbolic, or harmonic models) as the production forecast baseline; treat deviation from the *curve*, not from a flat historical average, as the real diagnostic signal worth investigating.</li>
+<li>Use decline curve analysis (Arps exponential, hyperbolic, or harmonic models) as the production forecast baseline; treat deviation from the <em>curve</em>, not from a flat historical average, as the real diagnostic signal worth investigating.</li>
 <li>When production is below plan, diagnose in this order: measurement/allocation error first (cheapest to rule out and surprisingly common), then mechanical or artificial-lift issues, then genuine reservoir decline or interference last — reversing this order wastes intervention capital chasing a reservoir explanation for what&#x27;s actually a meter calibration problem.</li>
 <li>Rank workover and intervention capital by NPV per dollar of spend against each well&#x27;s remaining decline curve economics, not by which well is generating the most operational attention or complaints.</li>
 <li>Treat any well integrity anomaly — sustained casing pressure, an unexplained wellhead pressure shift — as requiring investigation before continued production, never as something to &quot;monitor for now&quot; while production continues uninterrupted.</li>
@@ -90,7 +93,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/oil-gas-production-manager/references/vocabulary.md">references/vocabulary.md</a> — load when a production or reservoir term of art needs precise, misuse-aware definition</li>
 </ul>
 <h3>Sources</h3>
-<p>J.J. Arps, &quot;Analysis of Decline Curves&quot; (1945), *Transactions of the AIME* — the foundational decline curve methodology still in standard use. Diane Vaughan, *The Challenger Launch Decision* — the normalized deviance concept, widely cited across safety-critical industries including oil and gas. U.S. Chemical Safety Board and the Deepwater Horizon investigation findings — the canonical case study of overridden safety signals compounding into catastrophic failure. American Petroleum Institute (API) standards for well integrity and production operations. SEC Regulation S-X reserves reporting requirements for oil and gas disclosure.</p>
+<p>J.J. Arps, &quot;Analysis of Decline Curves&quot; (1945), <em>Transactions of the AIME</em> — the foundational decline curve methodology still in standard use. Diane Vaughan, <em>The Challenger Launch Decision</em> — the normalized deviance concept, widely cited across safety-critical industries including oil and gas. U.S. Chemical Safety Board and the Deepwater Horizon investigation findings — the canonical case study of overridden safety signals compounding into catastrophic failure. American Petroleum Institute (API) standards for well integrity and production operations. SEC Regulation S-X reserves reporting requirements for oil and gas disclosure.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/oil-gas-production-manager/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

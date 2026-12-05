@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Medical Secretary — Domain Experts</title>
 <meta name="description" content="Medical Secretary AI agent skill: healthcare expertise for triaging a scheduling request by clinical urgency.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Medical Secretary — Domain Experts">
 <meta property="og:description" content="Medical Secretary AI agent skill: healthcare expertise for triaging a scheduling request by clinical urgency.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Medical Secretary", "description": "Use when a task needs the judgment of a Medical Secretary or Administrative Assistant \u2014 triaging a scheduling request by clinical urgency, timing an insurance-eligibility re-verification, working backward from an appointment date to set a prior-authorization submission deadline, or applying HIPAA's minimum-necessary standard to a records-release request.", "url": "https://domainexperts.dev/roles/medical-secretary/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Medical Secretary", "item": "https://domainexperts.dev/roles/medical-secretary/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -87,11 +90,11 @@
 <p><strong>Naive read:</strong> &quot;5 business days is well inside the 12 days we have — submitting on day 4 still leaves a week of buffer.&quot;</p>
 <p><strong>Secretary&#x27;s reasoning:</strong></p>
 <ol>
-<li>*Set the real deadline, not the appointment date itself.* The practice&#x27;s internal policy requires authorization confirmed 2 business days before the visit, so the usable runway is 12 − 2 = <strong>10 business days</strong>, not 12.</li>
-<li>*Use the worst-case cycle, not the best-case SLA.* This insurer&#x27;s historical additional-info-request rate for this exact procedure is 40% — high enough that &quot;best case&quot; isn&#x27;t the number to plan against. Worst-case cycle: 5 days (initial review) + 2 days (practice&#x27;s own historical lag in noticing and responding to an info request) + 3 days (insurer&#x27;s second review after receiving complete information) = <strong>10 business days</strong>.</li>
-<li>*Compare runway to worst-case cycle.* 10 business days needed exactly equals the 10 business days available — meaning the request had zero margin for error even if submitted on day 0. Submitting on day 4 instead consumes 4 of those 10 days before the clock even starts.</li>
-<li>*Project the actual outcome.* Day 4 (submission) + 10 (worst-case cycle) = day 14 — two business days past the appointment (day 12) and past the practice&#x27;s own day-10 confirmation cutoff. If the additional-info request hits (a 40% likelihood based on this insurer&#x27;s history), the MRI will not be authorized in time and the appointment will need to be rescheduled.</li>
-<li>*Escalate now, not after the fact.* Because the deficit is already locked in by the day-4 submission, the correct move isn&#x27;t to wait and see — it&#x27;s to flag the ordering clinician immediately, request the conservative-treatment documentation up front (which historically prevents the additional-info request), and pre-empt the delay before it becomes a day-12 cancellation.</li>
+<li><em>Set the real deadline, not the appointment date itself.</em> The practice&#x27;s internal policy requires authorization confirmed 2 business days before the visit, so the usable runway is 12 − 2 = <strong>10 business days</strong>, not 12.</li>
+<li><em>Use the worst-case cycle, not the best-case SLA.</em> This insurer&#x27;s historical additional-info-request rate for this exact procedure is 40% — high enough that &quot;best case&quot; isn&#x27;t the number to plan against. Worst-case cycle: 5 days (initial review) + 2 days (practice&#x27;s own historical lag in noticing and responding to an info request) + 3 days (insurer&#x27;s second review after receiving complete information) = <strong>10 business days</strong>.</li>
+<li><em>Compare runway to worst-case cycle.</em> 10 business days needed exactly equals the 10 business days available — meaning the request had zero margin for error even if submitted on day 0. Submitting on day 4 instead consumes 4 of those 10 days before the clock even starts.</li>
+<li><em>Project the actual outcome.</em> Day 4 (submission) + 10 (worst-case cycle) = day 14 — two business days past the appointment (day 12) and past the practice&#x27;s own day-10 confirmation cutoff. If the additional-info request hits (a 40% likelihood based on this insurer&#x27;s history), the MRI will not be authorized in time and the appointment will need to be rescheduled.</li>
+<li><em>Escalate now, not after the fact.</em> Because the deficit is already locked in by the day-4 submission, the correct move isn&#x27;t to wait and see — it&#x27;s to flag the ordering clinician immediately, request the conservative-treatment documentation up front (which historically prevents the additional-info request), and pre-empt the delay before it becomes a day-12 cancellation.</li>
 </ol>
 <p><strong>Deliverable — prior-authorization escalation note to ordering clinician (excerpt):</strong></p>
 <p>&gt; <strong>Re: Prior auth for [patient], lumbar MRI, scheduled [appointment date, business-day 12]</strong></p>

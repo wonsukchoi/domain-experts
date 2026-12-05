@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Gas Compressor Station Operator — Domain Experts</title>
 <meta name="description" content="Gas Compressor Station Operator AI agent skill: operations expertise for checking compressor discharge temperature against pipe-coating and MAOP limits.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Gas Compressor Station Operator — Domain Experts">
 <meta property="og:description" content="Gas Compressor Station Operator AI agent skill: operations expertise for checking compressor discharge temperature against pipe-coating and MAOP limits.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Gas Compressor Station Operator", "description": "Use when a task needs the judgment of a Gas Compressor and Gas Pumping Station Operator \u2014 checking compressor discharge temperature against pipe-coating and MAOP limits after a cooling-capacity loss, verifying odorant concentration against the 1/5-LEL detectability threshold, tracking PHMSA-mandated pressure-limiting/relief device test intervals, executing an emergency shutdown (ESD) and blowdown sequence, or diagnosing a high-temperature compressor trip against interstage/cooling trends.", "url": "https://domainexperts.dev/roles/gas-compressor-station-operator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Gas Compressor Station Operator", "item": "https://domainexperts.dev/roles/gas-compressor-station-operator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -118,8 +121,8 @@
 <li>PHMSA 49 CFR 192.625 — odorization of gas; the 1/5-LEL detectability requirement and periodic-sampling obligation.</li>
 <li>PHMSA 49 CFR 192.739 / 192.743 — periodic test intervals (not exceeding 15 months, at least once each calendar year) for pressure-limiting/regulating stations and overpressure-protective devices.</li>
 <li>GPSA Engineering Data Book (Gas Processors Suppliers Association) — polytropic/isentropic compression relations and discharge-temperature calculation practice used throughout the worked example.</li>
-<li>John M. Campbell, *Gas Conditioning and Processing, Vol. 1* — compression thermodynamics and aftercooling/intercooling duty fundamentals.</li>
-<li>API Standard 618, *Reciprocating Compressors for Petroleum, Chemical, and Gas Industry Services* — mechanical and thermal limits for reciprocating compression trains.</li>
+<li>John M. Campbell, <em>Gas Conditioning and Processing, Vol. 1</em> — compression thermodynamics and aftercooling/intercooling duty fundamentals.</li>
+<li>API Standard 618, <em>Reciprocating Compressors for Petroleum, Chemical, and Gas Industry Services</em> — mechanical and thermal limits for reciprocating compression trains.</li>
 <li>Gas Machinery Research Council (GMRC) technical guidance on compressor station operations and cooling-system performance monitoring.</li>
 <li>The 1937 New London, Texas school explosion — the historical event most commonly cited (including in PHMSA and state-regulator odorization guidance) as the origin of mandatory natural-gas odorization requirements.</li>
 <li>No direct gas-compressor-station-operator practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>

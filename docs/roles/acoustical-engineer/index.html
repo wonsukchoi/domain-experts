@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Acoustical Engineer — Domain Experts</title>
 <meta name="description" content="Acoustical Engineer AI agent skill: engineering expertise for calculating room reverberation time (RT60) and specifying absorption/reflection treatment.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Acoustical Engineer — Domain Experts">
 <meta property="og:description" content="Acoustical Engineer AI agent skill: engineering expertise for calculating room reverberation time (RT60) and specifying absorption/reflection treatment.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Acoustical Engineer", "description": "Use when a task needs the judgment of an Acoustical Engineer \u2014 calculating room reverberation time (RT60) and specifying absorption/reflection treatment for a space, evaluating a wall or floor assembly's STC/IIC rating against a code or design target, diagnosing why a completed space fails its acoustic design intent, specifying industrial or mechanical equipment noise controls against OSHA/NIOSH exposure limits, or writing an acoustic design report or noise-control specification for a construction or renovation project.", "url": "https://domainexperts.dev/roles/acoustical-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Acoustical Engineer", "item": "https://domainexperts.dev/roles/acoustical-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -102,7 +105,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/acoustical-engineer/references/vocabulary.md">Working vocabulary</a> — terms of art generalists misuse (RT60, NC, STC, IIC, flanking, and more).</li>
 </ul>
 <h3>Sources</h3>
-<p>M. David Egan, *Architectural Acoustics* (McGraw-Hill, 2000); William J. Cavanaugh, Gregory C. Tocci, Joseph A. Wilkes, *Architectural Acoustics: Principles and Practice*, 2nd ed. (Wiley, 2010); Leo Beranek, *Concert Halls and Opera Houses: Music, Acoustics, and Architecture*, 2nd ed. (Springer, 2004); the 1962/1976 Philharmonic Hall (now David Geffen Hall) design history (Bolt Beranek and Newman; Cyril Harris; Philip Johnson); Yasuhisa Toyota/Nagata Acoustics vineyard-hall design practice; ASTM E90, E413, E492, E1007; ANSI/ASA S12.60-2010; OSHA 29 CFR 1910.95 and NIOSH occupational noise-exposure criteria; National Council of Acoustical Consultants (NCAC) and Institute of Noise Control Engineering (INCE) as the field&#x27;s professional bodies; Gearspace &quot;Studio Building/Acoustics&quot; forum practitioner consensus. No direct practitioner review yet — flag via PR if you can confirm or correct. The operating-room worked example is an illustrative composite, not a named project; the NC-target methodology and the OSHA/NIOSH figures it draws on are sourced above.</p>
+<p>M. David Egan, <em>Architectural Acoustics</em> (McGraw-Hill, 2000); William J. Cavanaugh, Gregory C. Tocci, Joseph A. Wilkes, <em>Architectural Acoustics: Principles and Practice</em>, 2nd ed. (Wiley, 2010); Leo Beranek, <em>Concert Halls and Opera Houses: Music, Acoustics, and Architecture</em>, 2nd ed. (Springer, 2004); the 1962/1976 Philharmonic Hall (now David Geffen Hall) design history (Bolt Beranek and Newman; Cyril Harris; Philip Johnson); Yasuhisa Toyota/Nagata Acoustics vineyard-hall design practice; ASTM E90, E413, E492, E1007; ANSI/ASA S12.60-2010; OSHA 29 CFR 1910.95 and NIOSH occupational noise-exposure criteria; National Council of Acoustical Consultants (NCAC) and Institute of Noise Control Engineering (INCE) as the field&#x27;s professional bodies; Gearspace &quot;Studio Building/Acoustics&quot; forum practitioner consensus. No direct practitioner review yet — flag via PR if you can confirm or correct. The operating-room worked example is an illustrative composite, not a named project; the NC-target methodology and the OSHA/NIOSH figures it draws on are sourced above.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/acoustical-engineer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

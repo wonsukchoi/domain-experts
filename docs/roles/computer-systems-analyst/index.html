@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Computer Systems Analyst — Domain Experts</title>
 <meta name="description" content="Computer Systems Analyst AI agent skill: engineering expertise for running requirements elicitation and gap analysis against a target system.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Computer Systems Analyst — Domain Experts">
 <meta property="og:description" content="Computer Systems Analyst AI agent skill: engineering expertise for running requirements elicitation and gap analysis against a target system.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Computer Systems Analyst", "description": "Use when a task needs the judgment of a Computer Systems Analyst \u2014 running requirements elicitation and gap analysis against a target system, writing a feasibility study for a build-vs-buy-vs-customize decision, designing a system integration approach (point-to-point vs middleware vs API-led), scoping data-migration risk before a cutover, or choosing between phased and big-bang implementation strategies.", "url": "https://domainexperts.dev/roles/computer-systems-analyst/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Computer Systems Analyst", "item": "https://domainexperts.dev/roles/computer-systems-analyst/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -116,12 +119,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>IIBA, *A Guide to the Business Analysis Body of Knowledge (BABOK Guide)* — standard reference for elicitation techniques, requirements classification, and traceability practice underlying the gap-analysis method here.</li>
+<li>IIBA, <em>A Guide to the Business Analysis Body of Knowledge (BABOK Guide)</em> — standard reference for elicitation techniques, requirements classification, and traceability practice underlying the gap-analysis method here.</li>
 <li>Martin Fowler, <a href="https://martinfowler.com/bliki/StranglerFigApplication.html">&quot;StranglerFigApplication&quot;</a> (martinfowler.com, 2004) — source of the phased-replacement pattern used against big-bang cutover in the worked example.</li>
-<li>Panorama Consulting Group, *2024 ERP Report* — industry benchmark data (median implementation timeline, over-budget rate) cited in the schedule-feasibility check; verify against the current year&#x27;s edition before quoting figures.</li>
-<li>Johny Morris, *Practical Data Migration* (BCS, 2012) — source for treating data-migration risk as a property of the source system&#x27;s history rather than the target schema, and for profiling-before-migrating discipline.</li>
+<li>Panorama Consulting Group, <em>2024 ERP Report</em> — industry benchmark data (median implementation timeline, over-budget rate) cited in the schedule-feasibility check; verify against the current year&#x27;s edition before quoting figures.</li>
+<li>Johny Morris, <em>Practical Data Migration</em> (BCS, 2012) — source for treating data-migration risk as a property of the source system&#x27;s history rather than the target schema, and for profiling-before-migrating discipline.</li>
 <li>TOGAF (The Open Group Architecture Framework) — reference for gap-analysis method between current and target architecture states.</li>
-<li>Standish Group, *CHAOS Report* — long-running source on project outcome rates by scope-change and requirements-clarity factors; cited generally for the &quot;orphaned requirement&quot; failure mode, not for a specific year&#x27;s figure.</li>
+<li>Standish Group, <em>CHAOS Report</em> — long-running source on project outcome rates by scope-change and requirements-clarity factors; cited generally for the &quot;orphaned requirement&quot; failure mode, not for a specific year&#x27;s figure.</li>
 <li>No direct practitioner review of this role file yet — flag via PR if you can confirm, correct, or sharpen any of the above.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/computer-systems-analyst/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

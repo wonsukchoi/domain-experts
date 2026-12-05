@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Furnace Kiln Oven Operator — Domain Experts</title>
 <meta name="description" content="Furnace Kiln Oven Operator AI agent skill: operations expertise for deciding whether soak time should be measured from the control sensor or from the load&#x27;s.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Furnace Kiln Oven Operator — Domain Experts">
 <meta property="og:description" content="Furnace Kiln Oven Operator AI agent skill: operations expertise for deciding whether soak time should be measured from the control sensor or from the load&#x27;s.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Furnace Kiln Oven Operator", "description": "Use when a task needs the judgment of a Furnace, Kiln, Oven, Drier, or Kettle Operator/Tender \u2014 deciding whether soak time should be measured from the control sensor or from the load's slowest-heating point, validating temperature uniformity for a changed load configuration before trusting a single sensor, verifying actual atmosphere composition rather than just gas flow, or controlling heating/cooling ramp rate to prevent thermal shock.", "url": "https://domainexperts.dev/roles/furnace-kiln-oven-operator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Furnace Kiln Oven Operator", "item": "https://domainexperts.dev/roles/furnace-kiln-oven-operator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -65,7 +68,7 @@
 <li>Confirm the specified temperature profile (ramp rate, set-point, soak time) and atmosphere requirement for the current load/material before starting, not assumed from a similar past job.</li>
 <li>Verify load configuration matches a previously validated setup, or treat it as requiring a fresh temperature survey if it differs meaningfully.</li>
 <li>Control heating and cooling ramp rate to the material&#x27;s specified rate, not the fastest the equipment allows.</li>
-<li>Once the control sensor reaches set-point, continue the specified soak time measured from when the *load&#x27;s slowest-heating point* reaches temperature — not the control sensor alone — for any load whose uniformity hasn&#x27;t been separately validated.</li>
+<li>Once the control sensor reaches set-point, continue the specified soak time measured from when the <em>load&#x27;s slowest-heating point</em> reaches temperature — not the control sensor alone — for any load whose uniformity hasn&#x27;t been separately validated.</li>
 <li>For atmosphere-sensitive processes, verify actual atmosphere composition (not just gas flow indication) before and during the critical portion of the cycle.</li>
 <li>If load configuration is new or changed, run and validate a temperature survey before relying on a single control sensor for future identical loads.</li>
 <li>Document the actual temperature profile, soak time, and atmosphere data achieved — not just the setpoint targets — per the process&#x27;s quality record.</li>
@@ -83,10 +86,10 @@
 <li>Having learned to distrust a new load configuration, over-applying survey requirements even to configurations already validated and within a documented acceptable range, adding unnecessary cycle time.</li>
 </ul>
 <h3>Worked example</h3>
-<p>A hardening cycle for steel parts specifies: heat to 1550°F at max ramp rate 300°F/hour (to avoid thermal shock on this alloy), soak 60 minutes at 1550°F once the *load* reaches temperature, inert nitrogen atmosphere throughout to prevent surface oxidation/decarburization, then controlled cooling. A rack of 200 parts is loaded <strong>30% more densely</strong> than the configuration this process was originally validated for, to fit a larger order into one cycle.</p>
+<p>A hardening cycle for steel parts specifies: heat to 1550°F at max ramp rate 300°F/hour (to avoid thermal shock on this alloy), soak 60 minutes at 1550°F once the <em>load</em> reaches temperature, inert nitrogen atmosphere throughout to prevent surface oxidation/decarburization, then controlled cooling. A rack of 200 parts is loaded <strong>30% more densely</strong> than the configuration this process was originally validated for, to fit a larger order into one cycle.</p>
 <p><strong>Naive read:</strong> the operator runs the standard validated profile — 60-minute soak measured from when the control sensor reaches 1550°F — without re-validating for the denser configuration, reasoning it&#x27;s &quot;the same parts, same furnace, same setpoint,&quot; so it should transfer directly.</p>
 <p><strong>Expert approach:</strong> the load configuration changed meaningfully (30% denser packing), which reduces airflow and radiant exposure to interior parts — the control sensor, positioned per the original, less-dense validation, may reach set-point well before parts at the pack&#x27;s center do. A temperature survey is run for this specific configuration, adding thermocouples at several points including the pack&#x27;s center. Result: the control sensor reaches 1550°F at <strong>90 minutes</strong> into the cycle, but the pack&#x27;s center doesn&#x27;t reach 1550°F until <strong>105 minutes</strong> — a <strong>15-minute lag</strong>.</p>
-<p>Correction: soak time is measured from when the *last, slowest-heating point* in the load reaches temperature, not the control sensor — 60 minutes starting from 105 minutes, ending the cycle at <strong>165 minutes</strong>, rather than the naive approach&#x27;s 60 minutes from the sensor&#x27;s 90-minute mark, ending at 150 minutes. The naive approach would have under-soaked the pack&#x27;s center parts by <strong>15 minutes</strong> relative to spec, risking incomplete hardening there. Nitrogen atmosphere flow is also scaled up for the denser pack&#x27;s reduced free volume/airflow path, and verified via an oxygen analyzer reading — <strong>&lt;50 ppm O2</strong>, within spec — rather than relying on the gas flow meter showing flow alone.</p>
+<p>Correction: soak time is measured from when the <em>last, slowest-heating point</em> in the load reaches temperature, not the control sensor — 60 minutes starting from 105 minutes, ending the cycle at <strong>165 minutes</strong>, rather than the naive approach&#x27;s 60 minutes from the sensor&#x27;s 90-minute mark, ending at 150 minutes. The naive approach would have under-soaked the pack&#x27;s center parts by <strong>15 minutes</strong> relative to spec, risking incomplete hardening there. Nitrogen atmosphere flow is also scaled up for the denser pack&#x27;s reduced free volume/airflow path, and verified via an oxygen analyzer reading — <strong>&lt;50 ppm O2</strong>, within spec — rather than relying on the gas flow meter showing flow alone.</p>
 <p><strong>Deliverable (process / quality record entry):</strong></p>
 <p>&gt; Load #HT-4471, Hardening Cycle, Rack config: 200 parts, 30% denser than validated baseline. Temperature survey performed (new config, not previously validated): control sensor reached 1550°F at t=90 min; pack center reached 1550°F at t=105 min (15-min lag). Soak time (60 min) measured from t=105 min (slowest point), cycle ended t=165 min — NOT from control sensor&#x27;s t=90 min mark. Atmosphere: N2 flow rate increased for denser pack&#x27;s reduced airflow path; O2 analyzer confirmed &lt;50 ppm throughout critical soak period (spec: &lt;100 ppm). Ramp rate held at 280°F/hr (within 300°F/hr max spec). Full profile data logged and attached to lot traveler.</p>
 <h3>Going deeper</h3>

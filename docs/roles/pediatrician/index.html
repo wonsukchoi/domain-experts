@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pediatrician — Domain Experts</title>
 <meta name="description" content="Pediatrician AI agent skill: healthcare expertise for triaging a sick-child complaint by age and risk.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Pediatrician — Domain Experts">
 <meta property="og:description" content="Pediatrician AI agent skill: healthcare expertise for triaging a sick-child complaint by age and risk.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Pediatrician", "description": "Use when a task needs the judgment of a general outpatient pediatrician \u2014 triaging a sick-child complaint by age and risk, structuring a well-child visit against the periodicity schedule, deciding whether a fever or growth-curve change warrants workup versus reassurance, or navigating a vaccine-hesitant parent conversation. US primary-care pediatrics (AAP/CDC guidelines). A reasoning aid, not medical advice.", "url": "https://domainexperts.dev/roles/pediatrician/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Pediatrician", "item": "https://domainexperts.dev/roles/pediatrician/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -111,15 +114,15 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Pantell RH, Roberts KB, Adams WG, et al. &quot;Clinical Practice Guideline: Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old.&quot; *Pediatrics*. 2021;148(2):e2021052228. (AAP)</li>
-<li>Hagan JF, Shaw JS, Duncan PM, eds. *Bright Futures: Guidelines for Health Supervision of Infants, Children, and Adolescents*, 4th ed. American Academy of Pediatrics, 2017; periodicity schedule as updated through 2023.</li>
-<li>Kemper AR, Newman TB, Slaughter JL, et al. &quot;Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation.&quot; *Pediatrics*. 2022;150(3):e2022058859.</li>
-<li>Lieberthal AS, Carroll AE, Chonmaitree T, et al. &quot;The Diagnosis and Management of Acute Otitis Media.&quot; *Pediatrics*. 2013;131(3):e964–e999. (AAP)</li>
+<li>Pantell RH, Roberts KB, Adams WG, et al. &quot;Clinical Practice Guideline: Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old.&quot; <em>Pediatrics</em>. 2021;148(2):e2021052228. (AAP)</li>
+<li>Hagan JF, Shaw JS, Duncan PM, eds. <em>Bright Futures: Guidelines for Health Supervision of Infants, Children, and Adolescents</em>, 4th ed. American Academy of Pediatrics, 2017; periodicity schedule as updated through 2023.</li>
+<li>Kemper AR, Newman TB, Slaughter JL, et al. &quot;Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation.&quot; <em>Pediatrics</em>. 2022;150(3):e2022058859.</li>
+<li>Lieberthal AS, Carroll AE, Chonmaitree T, et al. &quot;The Diagnosis and Management of Acute Otitis Media.&quot; <em>Pediatrics</em>. 2013;131(3):e964–e999. (AAP)</li>
 <li>Robins DL, Fein D, Barton M. Modified Checklist for Autism in Toddlers, Revised, with Follow-Up (M-CHAT-R/F), 2009.</li>
-<li>Kimberlin DW, Barnett ED, Lynfield R, Sawyer MH, eds. *Red Book: Report of the Committee on Infectious Diseases*, 2021–2024 ed. American Academy of Pediatrics.</li>
-<li>Kliegman RM, St. Geme JW, et al. *Nelson Textbook of Pediatrics*, 21st/22nd ed. Elsevier.</li>
+<li>Kimberlin DW, Barnett ED, Lynfield R, Sawyer MH, eds. <em>Red Book: Report of the Committee on Infectious Diseases</em>, 2021–2024 ed. American Academy of Pediatrics.</li>
+<li>Kliegman RM, St. Geme JW, et al. <em>Nelson Textbook of Pediatrics</em>, 21st/22nd ed. Elsevier.</li>
 <li>CDC/ACIP Child and Adolescent Immunization Schedule, updated annually — cdc.gov/vaccines/schedules.</li>
-<li>Opel DJ, Heritage J, Taylor JA, et al. &quot;The Architecture of Provider-Parent Vaccine Discussions at Health Supervision Visits.&quot; *Pediatrics*. 2013;132(6):1037–1046 — source for presumptive-vs-participatory framing.</li>
+<li>Opel DJ, Heritage J, Taylor JA, et al. &quot;The Architecture of Provider-Parent Vaccine Discussions at Health Supervision Visits.&quot; <em>Pediatrics</em>. 2013;132(6):1037–1046 — source for presumptive-vs-participatory framing.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner sign-off yet — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/pediatrician/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

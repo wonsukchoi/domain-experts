@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Bill Account Collector — Domain Experts</title>
 <meta name="description" content="Bill Account Collector AI agent skill: finance expertise for prioritizing a delinquent-account portfolio by recovery likelihood.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Bill Account Collector — Domain Experts">
 <meta property="og:description" content="Bill Account Collector AI agent skill: finance expertise for prioritizing a delinquent-account portfolio by recovery likelihood.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Bill Account Collector", "description": "Use when a task needs the judgment of a bill and account collector \u2014 prioritizing a delinquent-account portfolio by recovery likelihood, structuring a payment plan against a debtor's stated ability to pay, drafting an FDCPA/Reg F-compliant collection communication, handling a cease-and-desist or debt dispute, or deciding when an account should be written off or referred to legal.", "url": "https://domainexperts.dev/roles/bill-account-collector/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Bill Account Collector", "item": "https://domainexperts.dev/roles/bill-account-collector/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -47,7 +50,7 @@
 <ol>
 <li><strong>Recovery probability decays with account age faster than most collectors&#x27; gut sense of it.</strong> A 30-day-past-due account and a 180-day-past-due account are not the same asset with a different label — the older account has typically already survived multiple missed self-cure opportunities, which is itself informative about ability or willingness to pay, not just a longer wait. Portfolios should be worked in age-and-balance-weighted order, not alphabetically or by whoever&#x27;s file is on top.</li>
 <li><strong>A payment plan is a renegotiated contract, not a courtesy.</strong> The plan only has value if it&#x27;s sized to what the debtor can actually sustain — a plan built around what the collector wants (the whole balance in three payments) rather than what cash flow supports breaks on payment two, and a broken plan collects less over time than a smaller plan honored to completion, because each broken promise also raises the debtor&#x27;s resistance to the next call.</li>
-<li><strong>The validation notice and the dispute window are not paperwork — they cap what you can do next.</strong> Once a consumer disputes a debt within the 30-day window (FDCPA §1692g), continued collection activity is fine, but continued *reporting* of it as undisputed to a credit bureau, or continued collection language that ignores the dispute, converts an ordinary account into a compliance violation with statutory damages exposure that dwarfs the account balance.</li>
+<li><strong>The validation notice and the dispute window are not paperwork — they cap what you can do next.</strong> Once a consumer disputes a debt within the 30-day window (FDCPA §1692g), continued collection activity is fine, but continued <em>reporting</em> of it as undisputed to a credit bureau, or continued collection language that ignores the dispute, converts an ordinary account into a compliance violation with statutory damages exposure that dwarfs the account balance.</li>
 <li><strong>A cease-and-desist letter stops the phone, not the debt.</strong> After a written cease-and-desist, the collector can still send required notices, respond to the consumer&#x27;s own contact, or notify of a specific intended action like litigation — but initiating further calls to negotiate is a violation regardless of how reasonable the offer would have been.</li>
 <li><strong>Time-barred debt is still owed but not enforceable in court — and misstating that distinction is the single most common FDCPA trap.</strong> Collecting on debt past the state statute of limitations is legal in most states as long as the collector never represents or implies it can be sued over; once a &quot;we may take further action&quot; line reads as a litigation threat on time-barred debt, it&#x27;s a §1692e false-representation violation even if payment was never actually demanded under threat.</li>
 </ol>

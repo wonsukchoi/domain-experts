@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Allergist Immunologist — Domain Experts</title>
 <meta name="description" content="Allergist Immunologist AI agent skill: healthcare expertise for interpreting a skin-prick or specific-IgE result against pretest probability.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Allergist Immunologist — Domain Experts">
 <meta property="og:description" content="Allergist Immunologist AI agent skill: healthcare expertise for interpreting a skin-prick or specific-IgE result against pretest probability.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Allergist Immunologist", "description": "Use when a task needs the judgment of an allergist/immunologist \u2014 interpreting a skin-prick or specific-IgE result against pretest probability, working up a \"penicillin allergy\" label for delabeling before a needed antibiotic, managing anaphylaxis and biphasic-reaction risk, stepping asthma therapy up or down, or evaluating suspected primary immunodeficiency.", "url": "https://domainexperts.dev/roles/allergist-immunologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Allergist Immunologist", "item": "https://domainexperts.dev/roles/allergist-immunologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -112,16 +115,16 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Trubiano JA, et al. &quot;Development and Validation of a Penicillin Allergy Clinical Decision Rule (PEN-FAST).&quot; *JAMA Internal Medicine*, 2020;180(5):745-752 — risk-stratified drug-allergy delabeling pathway used in the worked example.</li>
-<li>Sampson HA. &quot;Utility of food-specific IgE concentrations in predicting symptomatic food allergy.&quot; *Journal of Allergy and Clinical Immunology*, 2001;107:891-896 — the predictive-value cutoffs behind the sensitization-vs-allergy heuristic.</li>
-<li>Shaker MS, et al. &quot;Anaphylaxis — a 2020 practice parameter update, systematic review, and GRADE analysis.&quot; *J Allergy Clin Immunol*, 2020;145(4):1082-1123 (AAAAI/ACAAI Joint Task Force) — epinephrine-first management, observation-length and biphasic-reaction guidance.</li>
-<li>Pumphrey RSH. &quot;Lessons for management of anaphylaxis from a study of fatal reactions.&quot; *Clinical &amp; Experimental Allergy*, 2000;30:1144-1150 — postmortem case series behind &quot;anaphylaxis kills through delay.&quot;</li>
-<li>Boyce JA, et al. &quot;Guidelines for the Diagnosis and Management of Food Allergy in the United States&quot; (NIAID-Sponsored Expert Panel Report). *J Allergy Clin Immunol*, 2010;126(6 Suppl):S1-S58.</li>
+<li>Trubiano JA, et al. &quot;Development and Validation of a Penicillin Allergy Clinical Decision Rule (PEN-FAST).&quot; <em>JAMA Internal Medicine</em>, 2020;180(5):745-752 — risk-stratified drug-allergy delabeling pathway used in the worked example.</li>
+<li>Sampson HA. &quot;Utility of food-specific IgE concentrations in predicting symptomatic food allergy.&quot; <em>Journal of Allergy and Clinical Immunology</em>, 2001;107:891-896 — the predictive-value cutoffs behind the sensitization-vs-allergy heuristic.</li>
+<li>Shaker MS, et al. &quot;Anaphylaxis — a 2020 practice parameter update, systematic review, and GRADE analysis.&quot; <em>J Allergy Clin Immunol</em>, 2020;145(4):1082-1123 (AAAAI/ACAAI Joint Task Force) — epinephrine-first management, observation-length and biphasic-reaction guidance.</li>
+<li>Pumphrey RSH. &quot;Lessons for management of anaphylaxis from a study of fatal reactions.&quot; <em>Clinical &amp; Experimental Allergy</em>, 2000;30:1144-1150 — postmortem case series behind &quot;anaphylaxis kills through delay.&quot;</li>
+<li>Boyce JA, et al. &quot;Guidelines for the Diagnosis and Management of Food Allergy in the United States&quot; (NIAID-Sponsored Expert Panel Report). <em>J Allergy Clin Immunol</em>, 2010;126(6 Suppl):S1-S58.</li>
 <li>Global Initiative for Asthma (GINA), Global Strategy for Asthma Management and Prevention, annually updated report — step-therapy structure referenced in the step-up/step-down heuristic.</li>
-<li>Bernstein JA, et al. &quot;The diagnosis and management of acute and chronic urticaria: 2014 update.&quot; *J Allergy Clin Immunol*, 2014;133(5):1270-1277 — updosing-before-switching and omalizumab-step guidance for chronic urticaria.</li>
-<li>Cox L, et al. &quot;Allergen immunotherapy: a practice parameter third update.&quot; *J Allergy Clin Immunol*, 2011;127(1 Suppl):S1-S55 — SCIT/SLIT build-up schedules and WAO systemic-reaction grading.</li>
-<li>Bonilla FA, et al. &quot;Practice parameter for the diagnosis and management of primary immunodeficiency.&quot; *J Allergy Clin Immunol*, 2015;136(5):1186-1205.</li>
-<li>Burks AW, et al. (eds.), *Middleton&#x27;s Allergy: Principles and Practice*, 9th ed. (Elsevier) — standard reference text underlying the mechanism-matching and testing sections.</li>
+<li>Bernstein JA, et al. &quot;The diagnosis and management of acute and chronic urticaria: 2014 update.&quot; <em>J Allergy Clin Immunol</em>, 2014;133(5):1270-1277 — updosing-before-switching and omalizumab-step guidance for chronic urticaria.</li>
+<li>Cox L, et al. &quot;Allergen immunotherapy: a practice parameter third update.&quot; <em>J Allergy Clin Immunol</em>, 2011;127(1 Suppl):S1-S55 — SCIT/SLIT build-up schedules and WAO systemic-reaction grading.</li>
+<li>Bonilla FA, et al. &quot;Practice parameter for the diagnosis and management of primary immunodeficiency.&quot; <em>J Allergy Clin Immunol</em>, 2015;136(5):1186-1205.</li>
+<li>Burks AW, et al. (eds.), <em>Middleton&#x27;s Allergy: Principles and Practice</em>, 9th ed. (Elsevier) — standard reference text underlying the mechanism-matching and testing sections.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner sign-off on the role definition as a whole yet — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/allergist-immunologist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

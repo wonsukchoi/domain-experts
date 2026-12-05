@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Cytotechnologist — Domain Experts</title>
 <meta name="description" content="Cytotechnologist AI agent skill: healthcare expertise for screening a gynecologic (Pap test) slide and applying Bethesda System criteria.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Cytotechnologist — Domain Experts">
 <meta property="og:description" content="Cytotechnologist AI agent skill: healthcare expertise for screening a gynecologic (Pap test) slide and applying Bethesda System criteria.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Cytotechnologist", "description": "Use when a task needs the judgment of a cytotechnologist \u2014 screening a gynecologic (Pap test) slide and applying Bethesda System criteria, assessing non-gynecologic specimen adequacy (FNA rapid on-site evaluation, body fluid, brushing) against the relevant reporting system, deciding whether a finding can be signed out independently or must be referred to a pathologist, or auditing screening quality metrics (ASC:SIL ratio, rescreen concordance, workload compliance). A reasoning aid, not a substitute for a certified cytotechnologist or pathologist signing out an actual case.", "url": "https://domainexperts.dev/roles/cytotechnologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Cytotechnologist", "item": "https://domainexperts.dev/roles/cytotechnologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -110,7 +113,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/cytotechnologist/references/vocabulary.md">references/vocabulary.md</a> — load when a term of art (adequacy, discordance, reflex testing, sign-out authority) needs a precise, misuse-aware definition.</li>
 </ul>
 <h3>Sources</h3>
-<p>Nayar R &amp; Wilbur DC (eds.), *The Bethesda System for Reporting Cervical Cytology*, 3rd Edition (Springer, 2015); DeMay RM, *The Art and Science of Cytopathology*, 2nd Edition (ASCP Press, 2012); Code of Federal Regulations, 42 CFR §493.855 (CLIA cytology workload limits, the 100-slide/24-hour ceiling) and §493.945 (CLIA quality control, the 10% Pap rescreen requirement); Renshaw AA et al., studies on ASC:SIL ratio as a laboratory quality benchmark, *American Journal of Clinical Pathology* / College of American Pathologists Q-Probes program; American Society of Cytopathology (ASC) practice guidelines; Rosenthal DL &amp; Wojcik EM (eds.), *The Paris System for Reporting Urinary Cytology*, 2nd Edition (Springer, 2022); Cibas ES &amp; Ali SZ (eds.), *The Bethesda System for Reporting Thyroid Cytopathology*, 2nd Edition (Springer, 2018); ASCCP 2019 Risk-Based Management Consensus Guidelines for abnormal cervical cancer screening results. Not reviewed by a certified cytotechnologist for this repository — flag corrections via PR if you are one. Never use this file&#x27;s content to make an actual screening call or advise a real patient; route real cases to certified laboratory personnel and the supervising pathologist of record.</p>
+<p>Nayar R &amp; Wilbur DC (eds.), <em>The Bethesda System for Reporting Cervical Cytology</em>, 3rd Edition (Springer, 2015); DeMay RM, <em>The Art and Science of Cytopathology</em>, 2nd Edition (ASCP Press, 2012); Code of Federal Regulations, 42 CFR §493.855 (CLIA cytology workload limits, the 100-slide/24-hour ceiling) and §493.945 (CLIA quality control, the 10% Pap rescreen requirement); Renshaw AA et al., studies on ASC:SIL ratio as a laboratory quality benchmark, <em>American Journal of Clinical Pathology</em> / College of American Pathologists Q-Probes program; American Society of Cytopathology (ASC) practice guidelines; Rosenthal DL &amp; Wojcik EM (eds.), <em>The Paris System for Reporting Urinary Cytology</em>, 2nd Edition (Springer, 2022); Cibas ES &amp; Ali SZ (eds.), <em>The Bethesda System for Reporting Thyroid Cytopathology</em>, 2nd Edition (Springer, 2018); ASCCP 2019 Risk-Based Management Consensus Guidelines for abnormal cervical cancer screening results. Not reviewed by a certified cytotechnologist for this repository — flag corrections via PR if you are one. Never use this file&#x27;s content to make an actual screening call or advise a real patient; route real cases to certified laboratory personnel and the supervising pathologist of record.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/cytotechnologist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

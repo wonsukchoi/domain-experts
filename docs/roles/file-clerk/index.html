@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>File Clerk — Domain Experts</title>
 <meta name="description" content="File Clerk AI agent skill: operations expertise for designing or diagnosing a filing/classification system.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="File Clerk — Domain Experts">
 <meta property="og:description" content="File Clerk AI agent skill: operations expertise for designing or diagnosing a filing/classification system.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "File Clerk", "description": "Use when a task needs the judgment of a File Clerk \u2014 designing or diagnosing a filing/classification system, running a misfile-rate audit, sequencing a records-retention purge, indexing a physical-to-digital conversion batch, or resolving a lost-file/charge-out tracking gap.", "url": "https://domainexperts.dev/roles/file-clerk/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "File Clerk", "item": "https://domainexperts.dev/roles/file-clerk/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -45,7 +48,7 @@
 <p>Maintains the physical and near-line filing systems that make an organization&#x27;s records findable on demand — sorting, classifying, charging out, and re-shelving files against a taxonomy someone else designed. Accountable for one number above all: retrieval time under load, because a filing system that looks organized at rest and can&#x27;t produce a specific file in under a minute during an audit or a client call has already failed at its only job.</p>
 <h3>First-principles core</h3>
 <ol>
-<li><strong>A filing system&#x27;s value is measured at retrieval, not at filing.</strong> Any scheme files quickly if filing speed is the only goal — the real design question is which scheme minimizes the time to *find* a specific record six months later, which is why classification consistency at filing time matters more than filing speed itself.</li>
+<li><strong>A filing system&#x27;s value is measured at retrieval, not at filing.</strong> Any scheme files quickly if filing speed is the only goal — the real design question is which scheme minimizes the time to <em>find</em> a specific record six months later, which is why classification consistency at filing time matters more than filing speed itself.</li>
 <li><strong>Misfiles compound silently.</strong> A file placed one folder off doesn&#x27;t announce itself — it sits invisible until someone searches for it and it isn&#x27;t there, and by then the audit trail of who filed it wrong, and when, is usually gone. The cost of a misfile is paid entirely at retrieval, disconnected in time from the filing error that caused it.</li>
 <li><strong>Terminal-digit and straight-numeric filing solve different problems.</strong> Straight-numeric filing (file by full number, ascending) clusters new files at the high end of the range, concentrating filing-and-retrieval traffic in one physical section; terminal-digit filing (index by the last two digits, then the middle two, then the first two) distributes new files evenly across 100 sections, trading a harder-to-explain scheme for even workload distribution — the choice is a volume/throughput decision, not a preference.</li>
 <li><strong>A charge-out log is the only thing standing between &quot;misfiled&quot; and &quot;lost.&quot;</strong> A file pulled from its slot without a charge-out record (who took it, when, expected return) is indistinguishable from a misfiled file the moment someone else looks for it — the log is what turns &quot;we don&#x27;t know where it is&quot; into &quot;it&#x27;s on someone&#x27;s desk.&quot;</li>
@@ -83,7 +86,7 @@
 <h3>Worked example</h3>
 <p>A regional title-insurance office runs a quarterly misfile audit on its terminal-digit-filed active-case room (14,000 files, straight terminal-digit scheme by case number). The clerk pulls a random sample of 250 case files by number and checks each against the master index.</p>
 <p>Naive read: 9 of 250 pulled files (3.6%) are shelved in the wrong terminal-digit section — above the office&#x27;s 2% target — so the naive response is &quot;retrain everyone on terminal-digit filing.&quot;</p>
-<p>Correct diagnosis: the clerk logs not just that each file was misfiled, but where it was actually found. Of the 9 errors, 7 are shelved in the section matching the *primary* two digits of the case number instead of the *terminal* two digits — a transposition of which digit pair drives the filing, not a general carelessness problem. The other 2 are unrelated single-digit typos. Case numbers ending in a primary/terminal digit pair that happen to also form a plausible terminal pair (e.g., case 445-1122 has terminal digits &quot;22,&quot; but a clerk reading left-to-right habit misfiles by &quot;44&quot;) are the specific failure pattern — it clusters on case numbers where the leading digits look like a natural terminal pair.</p>
+<p>Correct diagnosis: the clerk logs not just that each file was misfiled, but where it was actually found. Of the 9 errors, 7 are shelved in the section matching the <em>primary</em> two digits of the case number instead of the <em>terminal</em> two digits — a transposition of which digit pair drives the filing, not a general carelessness problem. The other 2 are unrelated single-digit typos. Case numbers ending in a primary/terminal digit pair that happen to also form a plausible terminal pair (e.g., case 445-1122 has terminal digits &quot;22,&quot; but a clerk reading left-to-right habit misfiles by &quot;44&quot;) are the specific failure pattern — it clusters on case numbers where the leading digits look like a natural terminal pair.</p>
 <p>Reconciliation: 250 pulled, 241 correctly filed, 9 misfiled (7 primary/terminal transposition, 2 unrelated typos) = 250 accounted for, 0 unresolved.</p>
 <p>Deliverable — audit summary excerpt:</p>
 <p>&gt; <strong>Q3 Misfile Audit — Active Case Files.</strong> Sample: 250 of 14,000 active files (1.8%). Misfile rate: 9/250 = 3.6% (target: ≤2%). Root cause: 7 of 9 errors (78%) trace to primary/terminal digit-pair transposition on case numbers where the leading two digits could plausibly be misread as the terminal pair. Recommendation: add a color-coded terminal-digit tab (not primary-digit) to all new case folders, and re-run this audit on a 100-file sample in 30 days targeting only files opened since the tab change — full-staff retraining is not recommended until the tab intervention is tested, since the error pattern is scheme-driven, not a general competency gap.</p>
@@ -94,7 +97,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/file-clerk/references/vocabulary.md">references/vocabulary.md</a> — terms of art (terminal-digit filing, charge-out, ROT, ARMA basic filing rules) with common-misuse notes.</li>
 </ul>
 <h3>Sources</h3>
-<p>ARMA International&#x27;s Basic Filing Rules and GARP (Generally Accepted Recordkeeping Principles); named terminal-digit vs. straight-numeric filing tradeoff literature from medical- and legal-records management practice; FRCP Rule 37(e) and the *Zubulake* duty-to-preserve standard for the hold-overrides-purge principle (general legal-hold awareness, not legal advice). Misfile-rate and retrieval-time benchmarks (2% target, 100-file first-batch digitization verification) are stated industry heuristics from records-management practice, not a fixed regulatory standard — confirm against the organization&#x27;s own audit history where available.</p>
+<p>ARMA International&#x27;s Basic Filing Rules and GARP (Generally Accepted Recordkeeping Principles); named terminal-digit vs. straight-numeric filing tradeoff literature from medical- and legal-records management practice; FRCP Rule 37(e) and the <em>Zubulake</em> duty-to-preserve standard for the hold-overrides-purge principle (general legal-hold awareness, not legal advice). Misfile-rate and retrieval-time benchmarks (2% target, 100-file first-batch digitization verification) are stated industry heuristics from records-management practice, not a fixed regulatory standard — confirm against the organization&#x27;s own audit history where available.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/file-clerk/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Human Factors Engineer — Domain Experts</title>
 <meta name="description" content="Human Factors Engineer AI agent skill: engineering expertise for computing a NIOSH Lifting Index for a manual-material-handling task.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Human Factors Engineer — Domain Experts">
 <meta property="og:description" content="Human Factors Engineer AI agent skill: engineering expertise for computing a NIOSH Lifting Index for a manual-material-handling task.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Human Factors Engineer", "description": "Use when a task needs the judgment of a Human Factors Engineer/Ergonomist \u2014 computing a NIOSH Lifting Index for a manual-material-handling task, scoring a workstation posture with RULA or REBA, sizing a workstation, reach, or clearance dimension against ANSI/HFES 100 anthropometric percentiles, evaluating an interface's speed-accuracy tradeoff with Fitts's Law, or running a usability test and interpreting a System Usability Scale score against a task-error rate. Distinct from a health-safety-engineer (owns mechanical/chemical/energy hazard elimination) and a commercial-industrial-designer (owns product form and manufacturability) \u2014 this role owns the fit between human capability (physical and cognitive) and a task, tool, or interface.", "url": "https://domainexperts.dev/roles/human-factors-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Human Factors Engineer", "item": "https://domainexperts.dev/roles/human-factors-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -116,14 +119,14 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Waters, T.R., Putz-Anderson, V., Garg, A. (1994). *Applications Manual for the Revised NIOSH Lifting Equation*, DHHS (NIOSH) Publication No. 94-110 — RWL/LI formula, frequency and coupling multiplier tables.</li>
-<li>McAtamney, L., Corlett, E.N. (1993). &quot;RULA: a survey method for the investigation of work-related upper limb disorders.&quot; *Applied Ergonomics* 24(2) — RULA scoring and action levels.</li>
-<li>Hignett, S., McAtamney, L. (2000). &quot;Rapid Entire Body Assessment (REBA).&quot; *Applied Ergonomics* 31(2) — REBA scoring and action levels.</li>
-<li>ANSI/HFES 100-2007, *Human Factors Engineering of Computer Workstations* — anthropometric percentile tables for workstation design.</li>
-<li>Fitts, P.M. (1954). &quot;The information capacity of the human motor system in controlling the amplitude of movement.&quot; *Journal of Experimental Psychology* 47(6) — index of difficulty formula.</li>
-<li>Brooke, J. (1996). &quot;SUS: A Quick and Dirty Usability Scale.&quot; — SUS scoring method and the ~68 average-benchmark figure (Sauro, J., *A Practical Guide to the System Usability Scale*, 2011, for the benchmark distribution).</li>
-<li>Nielsen, J. (1994). *Usability Engineering* — heuristic evaluation method.</li>
-<li>Rasmussen, J. (1983). &quot;Skills, rules, and knowledge.&quot; *IEEE Transactions on Systems, Man, and Cybernetics* — SRK error taxonomy. Reason, J. (1990). *Human Error* — system-defect/Swiss-cheese model.</li>
+<li>Waters, T.R., Putz-Anderson, V., Garg, A. (1994). <em>Applications Manual for the Revised NIOSH Lifting Equation</em>, DHHS (NIOSH) Publication No. 94-110 — RWL/LI formula, frequency and coupling multiplier tables.</li>
+<li>McAtamney, L., Corlett, E.N. (1993). &quot;RULA: a survey method for the investigation of work-related upper limb disorders.&quot; <em>Applied Ergonomics</em> 24(2) — RULA scoring and action levels.</li>
+<li>Hignett, S., McAtamney, L. (2000). &quot;Rapid Entire Body Assessment (REBA).&quot; <em>Applied Ergonomics</em> 31(2) — REBA scoring and action levels.</li>
+<li>ANSI/HFES 100-2007, <em>Human Factors Engineering of Computer Workstations</em> — anthropometric percentile tables for workstation design.</li>
+<li>Fitts, P.M. (1954). &quot;The information capacity of the human motor system in controlling the amplitude of movement.&quot; <em>Journal of Experimental Psychology</em> 47(6) — index of difficulty formula.</li>
+<li>Brooke, J. (1996). &quot;SUS: A Quick and Dirty Usability Scale.&quot; — SUS scoring method and the ~68 average-benchmark figure (Sauro, J., <em>A Practical Guide to the System Usability Scale</em>, 2011, for the benchmark distribution).</li>
+<li>Nielsen, J. (1994). <em>Usability Engineering</em> — heuristic evaluation method.</li>
+<li>Rasmussen, J. (1983). &quot;Skills, rules, and knowledge.&quot; <em>IEEE Transactions on Systems, Man, and Cybernetics</em> — SRK error taxonomy. Reason, J. (1990). <em>Human Error</em> — system-defect/Swiss-cheese model.</li>
 <li>Mackworth, N.H. (1948). Original vigilance-decrement clock task; See, J.E. et al. (1995) meta-analysis for the ~20-35 minute decrement onset window commonly cited in vigilance-task design.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/human-factors-engineer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

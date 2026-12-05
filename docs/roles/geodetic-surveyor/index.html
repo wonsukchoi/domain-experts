@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Geodetic Surveyor — Domain Experts</title>
 <meta name="description" content="Geodetic Surveyor AI agent skill: engineering expertise for designing a static GNSS control network and choosing session length/redundancy for a target.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Geodetic Surveyor — Domain Experts">
 <meta property="og:description" content="Geodetic Surveyor AI agent skill: engineering expertise for designing a static GNSS control network and choosing session length/redundancy for a target.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Geodetic Surveyor", "description": "Use when a task needs the judgment of a geodetic surveyor \u2014 designing a static GNSS control network and choosing session length/redundancy for a target order/class, processing baselines through OPUS and running a minimally- then fully-constrained least-squares adjustment, converting GNSS ellipsoidal heights to orthometric elevations with the correct geoid model, evaluating whether a coordinate deliverable's datum/frame/epoch is stated correctly, or deciding whether existing published NSRS control is adequate to tie a new project to.", "url": "https://domainexperts.dev/roles/geodetic-surveyor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Geodetic Surveyor", "item": "https://domainexperts.dev/roles/geodetic-surveyor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -116,12 +119,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>NGS/NOAA, *National Spatial Reference System (NSRS)* documentation, OPUS and OPUS-Projects user guidance, NGS Data Explorer/datasheet system.</li>
-<li>Federal Geodetic Control Committee (FGCC), *Geometric Geodetic Accuracy Standards and Specifications for Using GPS Relative Positioning Techniques* (1988) — AA/A/B GPS relative-positioning classification table.</li>
-<li>Federal Geodetic Control Subcommittee (FGCS), *Standards and Specifications for Geodetic Control Networks* (1984) — classical order/class relative-accuracy table.</li>
-<li>FGDC-STD-007.2-1998, *Geospatial Positioning Accuracy Standards, Part 2: Standards for Geodetic Networks* — network accuracy vs. local accuracy definitions.</li>
+<li>NGS/NOAA, <em>National Spatial Reference System (NSRS)</em> documentation, OPUS and OPUS-Projects user guidance, NGS Data Explorer/datasheet system.</li>
+<li>Federal Geodetic Control Committee (FGCC), <em>Geometric Geodetic Accuracy Standards and Specifications for Using GPS Relative Positioning Techniques</em> (1988) — AA/A/B GPS relative-positioning classification table.</li>
+<li>Federal Geodetic Control Subcommittee (FGCS), <em>Standards and Specifications for Geodetic Control Networks</em> (1984) — classical order/class relative-accuracy table.</li>
+<li>FGDC-STD-007.2-1998, <em>Geospatial Positioning Accuracy Standards, Part 2: Standards for Geodetic Networks</em> — network accuracy vs. local accuracy definitions.</li>
 <li>NGS, GEOID18 documentation and NAPGD2022 modernization plan (GEOID2022/NATRF2022) for hybrid geoid models and the ongoing NSRS reference-frame replacement.</li>
-<li>FAA AC 150/5300-18, *General Guidance and Specifications for Submission of Aeronautical Surveys to NGS* — airport geodetic control accuracy requirements.</li>
+<li>FAA AC 150/5300-18, <em>General Guidance and Specifications for Submission of Aeronautical Surveys to NGS</em> — airport geodetic control accuracy requirements.</li>
 <li>North American plate motion rate relative to ITRF (~2–2.5 cm/yr across CONUS) — commonly cited NGS/geodesy figure, flagged as an order-of-magnitude stated heuristic; exact rate varies by location and should be checked against a current velocity model (e.g., NGS&#x27;s HTDP) for precise work.</li>
 <li>No direct geodetic-surveyor practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

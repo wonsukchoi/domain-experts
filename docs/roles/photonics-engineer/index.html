@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Photonics Engineer — Domain Experts</title>
 <meta name="description" content="Photonics Engineer AI agent skill: engineering expertise for sizing a Gaussian-beam coupling lens system between a laser source and a single-mode fiber.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Photonics Engineer — Domain Experts">
 <meta property="og:description" content="Photonics Engineer AI agent skill: engineering expertise for sizing a Gaussian-beam coupling lens system between a laser source and a single-mode fiber.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Photonics Engineer", "description": "Use when a task needs the judgment of a Photonics Engineer \u2014 sizing a Gaussian-beam coupling lens system between a laser source and a single-mode fiber, closing an optical fiber link power budget in dB with end-of-life margin, specifying a diffraction-limited focusing or imaging lens against the Rayleigh criterion, classifying a laser source's hazard class and computing MPE/NOHD per ANSI Z136.1, or diagnosing a beam-quality or link-loss failure.", "url": "https://domainexperts.dev/roles/photonics-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Photonics Engineer", "item": "https://domainexperts.dev/roles/photonics-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -111,13 +114,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Saleh &amp; Teich, *Fundamentals of Photonics* — Gaussian beam propagation, Rayleigh range, ABCD-matrix beam transformation through lens systems.</li>
-<li>Self, S.A., &quot;Focusing of spherical Gaussian beams,&quot; *Applied Optics* 22(5), 1983 — the Gaussian beam focusing/coupling-lens relations used in the worked example&#x27;s coupling-lens sizing.</li>
-<li>Hecht, Eugene, *Optics* — Rayleigh criterion, Airy disk diffraction limit, f-number relations.</li>
+<li>Saleh &amp; Teich, <em>Fundamentals of Photonics</em> — Gaussian beam propagation, Rayleigh range, ABCD-matrix beam transformation through lens systems.</li>
+<li>Self, S.A., &quot;Focusing of spherical Gaussian beams,&quot; <em>Applied Optics</em> 22(5), 1983 — the Gaussian beam focusing/coupling-lens relations used in the worked example&#x27;s coupling-lens sizing.</li>
+<li>Hecht, Eugene, <em>Optics</em> — Rayleigh criterion, Airy disk diffraction limit, f-number relations.</li>
 <li>ITU-T G.652 — single-mode fiber attenuation and mode-field-diameter specifications used for SMF-28-class fiber in the worked example.</li>
 <li>Telcordia GR-1435 (and common carrier optical-safety practice) — no viewing of an energized fiber connector with a magnifying optical instrument.</li>
-<li>ANSI Z136.1, *Safe Use of Lasers*, and IEC 60825-1 — MPE tables, AEL/hazard-class boundaries, and the NOHD formula; the worked example&#x27;s specific MPE value and fiber-aging/connector-wear allowances are stated design heuristics — verify against the current edition and the specific wavelength sub-band before use in an actual classification or hazard report.</li>
-<li>Paschotta, Rüdiger, *RP Photonics Encyclopedia* — coupling efficiency for mismatched Gaussian modes, beam quality factor M².</li>
+<li>ANSI Z136.1, <em>Safe Use of Lasers</em>, and IEC 60825-1 — MPE tables, AEL/hazard-class boundaries, and the NOHD formula; the worked example&#x27;s specific MPE value and fiber-aging/connector-wear allowances are stated design heuristics — verify against the current edition and the specific wavelength sub-band before use in an actual classification or hazard report.</li>
+<li>Paschotta, Rüdiger, <em>RP Photonics Encyclopedia</em> — coupling efficiency for mismatched Gaussian modes, beam quality factor M².</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/photonics-engineer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>

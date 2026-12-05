@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Order Clerk — Domain Experts</title>
 <meta name="description" content="Order Clerk AI agent skill: operations expertise for verifying an order entry against a price list and inventory availability.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Order Clerk — Domain Experts">
 <meta property="og:description" content="Order Clerk AI agent skill: operations expertise for verifying an order entry against a price list and inventory availability.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Order Clerk", "description": "Use when a task needs the judgment of an order clerk \u2014 verifying an order entry against a price list and inventory availability, deciding whether a shortfall needs a substitution offer or a straight backorder, resolving a SKU or unit-of-measure mismatch before it reaches fulfillment, or handling an order-change/cancellation request against a cutoff window.", "url": "https://domainexperts.dev/roles/order-clerk/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Order Clerk", "item": "https://domainexperts.dev/roles/order-clerk/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -63,7 +66,7 @@
 <ol>
 <li>Confirm the SKU: does the part number match the description on the same line? If not, resolve the mismatch before anything else — a correct price applied to the wrong item is still a wrong order.</li>
 <li>Confirm the quantity and unit of measure against the customer&#x27;s order history or an explicit statement — don&#x27;t let the system&#x27;s default unit stand in for an unstated one.</li>
-<li>Look up the current price list and apply the tier the *total order quantity* earns, per the account&#x27;s pricing policy (order-total-based vs. per-shipment-based).</li>
+<li>Look up the current price list and apply the tier the <em>total order quantity</em> earns, per the account&#x27;s pricing policy (order-total-based vs. per-shipment-based).</li>
 <li>Check inventory availability (on-hand plus any confirmed incoming) against the order quantity. If it fully covers the order, proceed to confirmation.</li>
 <li>If it doesn&#x27;t, work out the shortfall and check for a compatible substitution in stock before assuming a backorder is the only option.</li>
 <li>Present the customer the shortfall situation and their options — don&#x27;t silently ship partial or silently backorder unless a standing account instruction says to.</li>
@@ -85,8 +88,8 @@
 <p>A distributor&#x27;s order clerk receives an email: &quot;Please send 340 of SKU-7734 for the Riverside job — need it by Friday.&quot; Today is Monday.</p>
 <p><strong>Price list for SKU-7734:</strong> 1–99 units = $4.20/unit; 100–499 units = $3.85/unit; 500+ units = $3.40/unit. The account&#x27;s pricing policy is order-total-based: the tier applies to the full order quantity regardless of how many shipments it takes to fulfill it.</p>
 <p><strong>Inventory check:</strong> 250 units on hand (available to promise today). 90 more units due in on a confirmed inbound PO in 5 business days (next Monday) — after the customer&#x27;s Friday deadline.</p>
-<p>A generalist reads &quot;340 units, in stock 250, backordered 90&quot; and enters two shipments priced separately: 250 units at the 100–499 tier ($3.85) and treats the remaining 90-unit shipment as a *new, smaller order* — which falls in the 1–99 tier and gets priced at $4.20. Total: (250 × $3.85) + (90 × $4.20) = $962.50 + $378.00 = <strong>$1,340.50</strong> — an $31.50 overcharge relative to policy, invisible on either shipment&#x27;s confirmation individually.</p>
-<p>The correct read: the order-total-based policy means the *entire 340-unit order* earns the 100–499 tier, regardless of how many shipments it takes. 340 × $3.85 = <strong>$1,309.00</strong> total, split as 250 × $3.85 = $962.50 (ships now) and 90 × $3.85 = $346.50 (ships when the backorder arrives) — $962.50 + $346.50 = $1,309.00, reconciling to the same total either way it&#x27;s split.</p>
+<p>A generalist reads &quot;340 units, in stock 250, backordered 90&quot; and enters two shipments priced separately: 250 units at the 100–499 tier ($3.85) and treats the remaining 90-unit shipment as a <em>new, smaller order</em> — which falls in the 1–99 tier and gets priced at $4.20. Total: (250 × $3.85) + (90 × $4.20) = $962.50 + $378.00 = <strong>$1,340.50</strong> — an $31.50 overcharge relative to policy, invisible on either shipment&#x27;s confirmation individually.</p>
+<p>The correct read: the order-total-based policy means the <em>entire 340-unit order</em> earns the 100–499 tier, regardless of how many shipments it takes. 340 × $3.85 = <strong>$1,309.00</strong> total, split as 250 × $3.85 = $962.50 (ships now) and 90 × $3.85 = $346.50 (ships when the backorder arrives) — $962.50 + $346.50 = $1,309.00, reconciling to the same total either way it&#x27;s split.</p>
 <p>Second: the 90-unit shortfall won&#x27;t arrive until after Friday&#x27;s deadline. A check of substitutable SKUs shows SKU-7735 (compatible spec, same price tier structure) has 400 units on hand. Rather than silently backordering the 90 units and missing the customer&#x27;s deadline, or silently substituting without asking, the clerk emails the customer the choice.</p>
 <p>Quoted deliverable — email sent to the customer:</p>
 <p>&gt; Subject: SKU-7734 order — availability update for Riverside job</p>

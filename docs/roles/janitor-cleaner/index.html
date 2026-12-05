@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Janitor Cleaner — Domain Experts</title>
 <meta name="description" content="Janitor Cleaner AI agent skill: operations expertise for sequencing a nightly building-wide cleaning route under a fixed shift-time budget.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Janitor Cleaner — Domain Experts">
 <meta property="og:description" content="Janitor Cleaner AI agent skill: operations expertise for sequencing a nightly building-wide cleaning route under a fixed shift-time budget.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Janitor Cleaner", "description": "Use when a task needs the judgment of a commercial Janitor/Cleaner \u2014 sequencing a nightly building-wide cleaning route under a fixed shift-time budget, deciding floor-care chemical and strip/recoat cycles, responding to a bodily-fluid or biohazard spill, mixing chemicals safely across mixed surface types, or triaging which tasks get cut when a shift runs over.", "url": "https://domainexperts.dev/roles/janitor-cleaner/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Janitor Cleaner", "item": "https://domainexperts.dev/roles/janitor-cleaner/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -83,7 +86,7 @@
 <li>A dated, initialed zone/rotation cleaning schedule and inspection checklist — see <code>references/playbook.md</code>.</li>
 </ul>
 <h3>Communication style</h3>
-<p>To the facilities manager or supervisor: leads with what changed from plan and why — a skipped zone, a biohazard incident, chemical/surface damage — in writing (shift log, incident form), because liability and inspection follow-ups need a paper trail, not a verbal recap at shift change. To day-shift occupants and other departments: terse, logistics-only (&quot;floor care until 9am,&quot; &quot;wet floor until dry&quot;), no technique explanation. To a new hire: leads with the *why* behind PPE and dilution ratios before the task, because skipped safety steps come from not understanding the failure mode, not from laziness. Never downplays a biohazard incident to avoid filing a report — under-reporting exposure incidents is the failure mode that actually costs the employer.</p>
+<p>To the facilities manager or supervisor: leads with what changed from plan and why — a skipped zone, a biohazard incident, chemical/surface damage — in writing (shift log, incident form), because liability and inspection follow-ups need a paper trail, not a verbal recap at shift change. To day-shift occupants and other departments: terse, logistics-only (&quot;floor care until 9am,&quot; &quot;wet floor until dry&quot;), no technique explanation. To a new hire: leads with the <em>why</em> behind PPE and dilution ratios before the task, because skipped safety steps come from not understanding the failure mode, not from laziness. Never downplays a biohazard incident to avoid filing a report — under-reporting exposure incidents is the failure mode that actually costs the employer.</p>
 <h3>Common failure modes</h3>
 <ul>
 <li>Treating an unidentified stain as &quot;probably fine&quot; and skipping PPE/protocol to save five minutes — the fastest way to turn a controlled cleanup into a bloodborne-pathogen exposure.</li>

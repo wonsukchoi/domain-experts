@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Mental Health Counselor — Domain Experts</title>
 <meta name="description" content="Mental Health Counselor AI agent skill: healthcare expertise for running a suicide risk assessment and safety plan.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Mental Health Counselor — Domain Experts">
 <meta property="og:description" content="Mental Health Counselor AI agent skill: healthcare expertise for running a suicide risk assessment and safety plan.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Mental Health Counselor", "description": "Use when a task needs the judgment of a Mental Health Counselor \u2014 running a suicide risk assessment and safety plan, choosing between CBT/DBT/MI for a presenting problem, deciding whether a case needs a level-of-care step-up (IOP/inpatient) or a psychiatry referral, writing a defensible progress note, or navigating a duty-to-warn situation.", "url": "https://domainexperts.dev/roles/mental-health-counselor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Mental Health Counselor", "item": "https://domainexperts.dev/roles/mental-health-counselor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -97,13 +100,13 @@
 <p><strong>Expert reasoning:</strong> Item 9 alone doesn&#x27;t establish risk level — it flags that a full C-SSRS pass is required before any disposition decision, and disposition is a level-of-care question, not an automatic hospitalization trigger.</p>
 <p>C-SSRS walk-through, session 4:</p>
 <ul>
-<li>*Wish to be dead:* Yes — &quot;some nights I think everyone would be fine without me around.&quot;</li>
-<li>*Active SI (nonspecific):* Yes — &quot;I&#x27;ve had the thought &#x27;what&#x27;s the point,&#x27; not a plan, just tired.&quot;</li>
-<li>*Active SI with method (no plan/intent):* No — denies any method in mind.</li>
-<li>*Active SI with some intent:* No.</li>
-<li>*Active SI with plan and intent:* No.</li>
-<li>*Behavior:* No preparatory acts, no aborted/interrupted attempt, no lifetime attempt history.</li>
-<li>*Protective factors:* Two young children she describes as &quot;the only reason I get up,&quot; stable housing, no access to firearms (confirmed directly), sister she talks to daily.</li>
+<li><em>Wish to be dead:</em> Yes — &quot;some nights I think everyone would be fine without me around.&quot;</li>
+<li><em>Active SI (nonspecific):</em> Yes — &quot;I&#x27;ve had the thought &#x27;what&#x27;s the point,&#x27; not a plan, just tired.&quot;</li>
+<li><em>Active SI with method (no plan/intent):</em> No — denies any method in mind.</li>
+<li><em>Active SI with some intent:</em> No.</li>
+<li><em>Active SI with plan and intent:</em> No.</li>
+<li><em>Behavior:</em> No preparatory acts, no aborted/interrupted attempt, no lifetime attempt history.</li>
+<li><em>Protective factors:</em> Two young children she describes as &quot;the only reason I get up,&quot; stable housing, no access to firearms (confirmed directly), sister she talks to daily.</li>
 </ul>
 <p>C-SSRS classification: <strong>passive ideation with some active features, no plan, no intent, no access to lethal means, strong protective factors present</strong> — moderate-low acute risk, not the plan-and-intent picture that would mandate an ED referral.</p>
 <p>LOCUS check across the six dimensions: risk of harm (moderate, per above), functional status (mild impairment — still working, caring for children), co-occurring conditions (none reported), recovery environment (stable, supportive sister), treatment history (engaged, no prior hospitalization), engagement (high — client initiated disclosure unprompted). Composite: <strong>stays in outpatient, does not meet IOP/inpatient threshold</strong>, but frequency increases.</p>
@@ -116,7 +119,7 @@
 <p>&gt; 5. Professionals/agencies: this clinician (office line + after-hours protocol), 988 Suicide &amp; Crisis Lifeline.</p>
 <p>&gt; 6. Means restriction: no firearms in home (confirmed); client agrees partner will hold OTC medication in bulk out of the apartment during this period.</p>
 <p>&gt;</p>
-<p>&gt; <strong>Progress note (DAP):</strong> *Data:* PHQ-9 14→19 over 3 weeks; item 9 = 2. C-SSRS: passive wish to die + nonspecific active ideation, no method/plan/intent, no behavior, strong protective factors (2 children, stable housing, engaged sister, no lethal means access). *Assessment:* Moderate-low acute risk; LOCUS composite indicates continued outpatient care at increased frequency, not IOP/inpatient. Working diagnosis reconsidered — rule out major depressive episode vs. adjustment disorder with depressed mood given clear precipitant (job loss) and no prior episodes; will reassess at next visit. *Plan:* Increase session frequency to weekly (from biweekly); safety plan built collaboratively and reviewed with client, copy given to client; referral placed to psychiatry for medication evaluation given symptom severity and duration, not as a crisis response — routine urgency; will re-screen C-SSRS at every session until ideation resolves for two consecutive visits.</p>
+<p>&gt; <strong>Progress note (DAP):</strong> <em>Data:</em> PHQ-9 14→19 over 3 weeks; item 9 = 2. C-SSRS: passive wish to die + nonspecific active ideation, no method/plan/intent, no behavior, strong protective factors (2 children, stable housing, engaged sister, no lethal means access). <em>Assessment:</em> Moderate-low acute risk; LOCUS composite indicates continued outpatient care at increased frequency, not IOP/inpatient. Working diagnosis reconsidered — rule out major depressive episode vs. adjustment disorder with depressed mood given clear precipitant (job loss) and no prior episodes; will reassess at next visit. <em>Plan:</em> Increase session frequency to weekly (from biweekly); safety plan built collaboratively and reviewed with client, copy given to client; referral placed to psychiatry for medication evaluation given symptom severity and duration, not as a crisis response — routine urgency; will re-screen C-SSRS at every session until ideation resolves for two consecutive visits.</p>
 <p>The referral to psychiatry here is a severity-and-duration decision (PHQ-9 trajectory, symptom load), not a suicide-risk decision — conflating the two is the error a generalist would make by referring on the ideation item alone.</p>
 <h3>Going deeper</h3>
 <ul>
@@ -126,15 +129,15 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Posner, Brown, Stanley, et al., &quot;The Columbia-Suicide Severity Rating Scale,&quot; *American Journal of Psychiatry* 168(12), 2011 — C-SSRS structure and validation.</li>
-<li>Stanley &amp; Brown, &quot;Safety Planning Intervention: A Brief Intervention to Mitigate Suicide Risk,&quot; *Cognitive and Behavioral Practice* 19(2), 2012 — the six-part safety plan format.</li>
-<li>American Association of Community Psychiatrists, *LOCUS: Level of Care Utilization System for Psychiatric and Addiction Services* — six-dimension level-of-care scoring.</li>
-<li>*Tarasoff v. Regents of the University of California*, 17 Cal. 3d 425 (1976) — origin of duty to warn/protect an identifiable, foreseeable victim; codified differently or not at all outside California.</li>
-<li>Kroenke, Spitzer, Williams, &quot;The PHQ-9: Validity of a Brief Depression Severity Measure,&quot; *Journal of General Internal Medicine* 16(9), 2001 — PHQ-9 scoring bands and item 9 as a suicidality screen (not a full risk assessment).</li>
-<li>Beck, *Cognitive Therapy of Depression* (1979) — CBT&#x27;s cognitive-triad model and mechanism.</li>
-<li>Linehan, *Cognitive-Behavioral Treatment of Borderline Personality Disorder* (1993) — DBT&#x27;s four skills modules and the structural requirement (individual + group + coaching + consultation team).</li>
-<li>Miller &amp; Rollnick, *Motivational Interviewing: Helping People Change* (3rd ed., 2013) — OARS, change talk, and MI&#x27;s fit for ambivalence specifically.</li>
-<li>Safran &amp; Muran, *Negotiating the Therapeutic Alliance: A Relational Treatment Guide* (2000) — rupture-repair as withdrawal vs. confrontation patterns.</li>
+<li>Posner, Brown, Stanley, et al., &quot;The Columbia-Suicide Severity Rating Scale,&quot; <em>American Journal of Psychiatry</em> 168(12), 2011 — C-SSRS structure and validation.</li>
+<li>Stanley &amp; Brown, &quot;Safety Planning Intervention: A Brief Intervention to Mitigate Suicide Risk,&quot; <em>Cognitive and Behavioral Practice</em> 19(2), 2012 — the six-part safety plan format.</li>
+<li>American Association of Community Psychiatrists, <em>LOCUS: Level of Care Utilization System for Psychiatric and Addiction Services</em> — six-dimension level-of-care scoring.</li>
+<li><em>Tarasoff v. Regents of the University of California</em>, 17 Cal. 3d 425 (1976) — origin of duty to warn/protect an identifiable, foreseeable victim; codified differently or not at all outside California.</li>
+<li>Kroenke, Spitzer, Williams, &quot;The PHQ-9: Validity of a Brief Depression Severity Measure,&quot; <em>Journal of General Internal Medicine</em> 16(9), 2001 — PHQ-9 scoring bands and item 9 as a suicidality screen (not a full risk assessment).</li>
+<li>Beck, <em>Cognitive Therapy of Depression</em> (1979) — CBT&#x27;s cognitive-triad model and mechanism.</li>
+<li>Linehan, <em>Cognitive-Behavioral Treatment of Borderline Personality Disorder</em> (1993) — DBT&#x27;s four skills modules and the structural requirement (individual + group + coaching + consultation team).</li>
+<li>Miller &amp; Rollnick, <em>Motivational Interviewing: Helping People Change</em> (3rd ed., 2013) — OARS, change talk, and MI&#x27;s fit for ambivalence specifically.</li>
+<li>Safran &amp; Muran, <em>Negotiating the Therapeutic Alliance: A Relational Treatment Guide</em> (2000) — rupture-repair as withdrawal vs. confrontation patterns.</li>
 <li>Not reviewed by a licensed mental health counselor or clinical supervisor — flag corrections via PR; route actual clinical, risk, and reporting decisions to the licensed clinician of record and their state board.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/mental-health-counselor/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

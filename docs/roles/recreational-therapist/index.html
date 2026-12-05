@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Recreational Therapist — Domain Experts</title>
 <meta name="description" content="Recreational Therapist AI agent skill: healthcare expertise for writing or auditing a recreational-therapy goal.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Recreational Therapist — Domain Experts">
 <meta property="og:description" content="Recreational Therapist AI agent skill: healthcare expertise for writing or auditing a recreational-therapy goal.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Recreational Therapist", "description": "Use when a task needs the judgment of a Certified Therapeutic Recreation Specialist (CTRS) \u2014 writing or auditing a recreational-therapy goal, deciding whether a leisure/activity intervention counts as billable treatment versus diversion, grading an activity for a dementia or behavioral-health client who is disengaging, or planning discharge/community-reintegration handoff.", "url": "https://domainexperts.dev/roles/recreational-therapist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Recreational Therapist", "item": "https://domainexperts.dev/roles/recreational-therapist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -106,11 +109,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>American Therapeutic Recreation Association, *Standards for the Practice of Therapeutic Recreation* (1991, rev.) — https://www.atra-online.com/standards-of-practice</li>
-<li>National Council for Therapeutic Recreation Certification, *2021 CTRS Job Analysis Study* — https://nctrc.org/wp-content/uploads/2021JobAnalysisReport.pdf</li>
-<li>Norma J. Stumbo &amp; Carol Ann Peterson, *Therapeutic Recreation Program Design: Principles and Procedures* (5th ed., Benjamin Cummings, 2009) — source for the Leisure Ability Model and the APIE program-design sequence.</li>
-<li>Peter A. Witt &amp; Gary Ellis, *Leisure Diagnostic Battery* (1989) and &quot;The Leisure Diagnostic Battery: Past, Present, and Future,&quot; *Therapeutic Recreation Journal* — source for perceived freedom in leisure as the instrument&#x27;s core construct.</li>
-<li>Megan L. Malone &amp; Cameron J. Camp, &quot;Montessori-Based Dementia Programming: Providing Tools for Engagement,&quot; *Dementia*, 6(1), 2007 — source for task-grading and engagement outcomes in dementia programming.</li>
+<li>American Therapeutic Recreation Association, <em>Standards for the Practice of Therapeutic Recreation</em> (1991, rev.) — https://www.atra-online.com/standards-of-practice</li>
+<li>National Council for Therapeutic Recreation Certification, <em>2021 CTRS Job Analysis Study</em> — https://nctrc.org/wp-content/uploads/2021JobAnalysisReport.pdf</li>
+<li>Norma J. Stumbo &amp; Carol Ann Peterson, <em>Therapeutic Recreation Program Design: Principles and Procedures</em> (5th ed., Benjamin Cummings, 2009) — source for the Leisure Ability Model and the APIE program-design sequence.</li>
+<li>Peter A. Witt &amp; Gary Ellis, <em>Leisure Diagnostic Battery</em> (1989) and &quot;The Leisure Diagnostic Battery: Past, Present, and Future,&quot; <em>Therapeutic Recreation Journal</em> — source for perceived freedom in leisure as the instrument&#x27;s core construct.</li>
+<li>Megan L. Malone &amp; Cameron J. Camp, &quot;Montessori-Based Dementia Programming: Providing Tools for Engagement,&quot; <em>Dementia</em>, 6(1), 2007 — source for task-grading and engagement outcomes in dementia programming.</li>
 <li>42 CFR § 412.622 and CMS&#x27;s IRF PPS rulemaking on the intensity-of-therapy (&quot;3-hour&quot;) requirement — source for how recreational therapy minutes count toward IRF classification, used in the worked example&#x27;s arithmetic.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner sign-off on the role definition as a whole yet — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

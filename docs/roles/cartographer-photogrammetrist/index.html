@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Cartographer Photogrammetrist — Domain Experts</title>
 <meta name="description" content="Cartographer Photogrammetrist AI agent skill: engineering expertise for designing an aerial or LiDAR acquisition flight plan against a stated accuracy class.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Cartographer Photogrammetrist — Domain Experts">
 <meta property="og:description" content="Cartographer Photogrammetrist AI agent skill: engineering expertise for designing an aerial or LiDAR acquisition flight plan against a stated accuracy class.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Cartographer Photogrammetrist", "description": "Use when a task needs the judgment of a Cartographer/Photogrammetrist \u2014 designing an aerial or LiDAR acquisition flight plan against a stated accuracy class, running an NSSDA checkpoint accuracy test on a delivered orthophoto or DTM, choosing a horizontal/vertical datum and geoid model for a georeferencing project, diagnosing why a state-plane grid distance disagrees with a field-surveyed ground distance, or specifying LiDAR point-density and classification requirements for a bare-earth deliverable.", "url": "https://domainexperts.dev/roles/cartographer-photogrammetrist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Cartographer Photogrammetrist", "item": "https://domainexperts.dev/roles/cartographer-photogrammetrist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -94,10 +97,10 @@
 <p><strong>Situation.</strong> A county engineering department contracts new orthophotography and a bare-earth DTM for stormwater master planning over a 40 sq mi (103.6 km²) block. The RFP specifies compliance with ASPRS Positional Accuracy Standards for Digital Geospatial Data (2014): Horizontal Accuracy Class RMSEx = RMSEy = 10 cm, Vertical Accuracy Class (non-vegetated) RMSEz = 10 cm, tested per NSSDA against a minimum of 20 independent checkpoints.</p>
 <p><strong>Naive read.</strong> A junior planner proposes flying at 6 cm GSD, reasoning &quot;6 cm pixels comfortably beat a 10 cm requirement&quot; — treating the resolution number itself as satisfying the accuracy class, and skipping a checkpoint budget line from the cost estimate.</p>
 <p><strong>Expert reasoning.</strong></p>
-<p>*GSD/flying-height back-solve:* using the camera&#x27;s calibration-certificate values (pixel pitch 4.6 µm, calibrated focal length 100.5 mm) and a target GSD of 6 cm (0.06 m) — chosen per the N/2 heuristic against the 10 cm horizontal class — flying height above ground:</p>
+<p><em>GSD/flying-height back-solve:</em> using the camera&#x27;s calibration-certificate values (pixel pitch 4.6 µm, calibrated focal length 100.5 mm) and a target GSD of 6 cm (0.06 m) — chosen per the N/2 heuristic against the 10 cm horizontal class — flying height above ground:</p>
 <p>H = GSD × f / pixel_pitch = 0.06 m × 0.1005 m / 0.0000046 m ≈ <strong>1,310.9 m AGL</strong> (≈ 4,301 ft), rounded to 1,310 m for flight planning.</p>
-<p>*Why GSD alone doesn&#x27;t close the spec:* GSD sets the theoretical resolution ceiling, but the RFP&#x27;s 10 cm class is an RMSE requirement measured against 20 independent, never-reused checkpoints — a firm still has to budget and fly that survey, price it, and pass it, regardless of how fine the GSD is.</p>
-<p>*Checkpoint test, post-delivery (20 independent GNSS-RTK checkpoints, NAD83(2011) epoch 2010.00 / NAVD88 via GEOID18, residuals in cm, computed against the adjusted block):*</p>
+<p><em>Why GSD alone doesn&#x27;t close the spec:</em> GSD sets the theoretical resolution ceiling, but the RFP&#x27;s 10 cm class is an RMSE requirement measured against 20 independent, never-reused checkpoints — a firm still has to budget and fly that survey, price it, and pass it, regardless of how fine the GSD is.</p>
+<p><em>Checkpoint test, post-delivery (20 independent GNSS-RTK checkpoints, NAD83(2011) epoch 2010.00 / NAVD88 via GEOID18, residuals in cm, computed against the adjusted block):</em></p>
 <p>Horizontal residuals (dx, dy) sum of squares: Σdx² = 162 cm², Σdy² = 162 cm² across n = 20 points.</p>
 <p>RMSEx = √(162/20) = √8.1 = <strong>2.85 cm</strong>; RMSEy = √(162/20) = √8.1 = <strong>2.85 cm</strong>.</p>
 <p>RMSEr = √(RMSEx² + RMSEy²) = √(8.1 + 8.1) = √16.2 = <strong>4.03 cm</strong>.</p>
@@ -121,11 +124,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ASPRS, &quot;Positional Accuracy Standards for Digital Geospatial Data&quot; (2014), *Photogrammetric Engineering &amp; Remote Sensing* 81(3) — horizontal/vertical accuracy classes, NVA/VVA testing methodology, minimum checkpoint counts.</li>
+<li>ASPRS, &quot;Positional Accuracy Standards for Digital Geospatial Data&quot; (2014), <em>Photogrammetric Engineering &amp; Remote Sensing</em> 81(3) — horizontal/vertical accuracy classes, NVA/VVA testing methodology, minimum checkpoint counts.</li>
 <li>Federal Geographic Data Committee, FGDC-STD-007.3-1998, &quot;Geospatial Positioning Accuracy Standards, Part 3: National Standard for Spatial Data Accuracy (NSSDA)&quot; — the 1.9600 (vertical, linear) and 1.7308 (horizontal, radial) 95%-confidence multipliers applied to RMSE.</li>
 <li>USGS National Geospatial Program, 3D Elevation Program (3DEP) Base Lidar Specification (USGS Techniques and Methods 11-B4) — Quality Level point-density and vertical-accuracy specifications (QL2: ~2 points/m², RMSEz ≤ 10 cm non-vegetated).</li>
 <li>NOAA National Geodetic Survey — NAD83(2011) epoch 2010.00 realization, GEOID18 hybrid geoid model documentation, NSRS modernization status.</li>
-<li>Wolf, DeWitt &amp; Wilkinson, *Elements of Photogrammetry with Applications in GIS* — interior/exterior orientation, bundle adjustment, relief displacement (d = h·r/H).</li>
+<li>Wolf, DeWitt &amp; Wilkinson, <em>Elements of Photogrammetry with Applications in GIS</em> — interior/exterior orientation, bundle adjustment, relief displacement (d = h·r/H).</li>
 <li>ASPRS LAS Specification v1.4 — point classification codes, multi-return LiDAR data structure.</li>
 <li>NOAA NGS Manual NOS NGS 5, State Plane Coordinate System documentation — combined scale factor and grid-to-ground distance reduction.</li>
 <li>No direct cartographer/photogrammetrist practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>

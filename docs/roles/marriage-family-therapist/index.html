@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Marriage Family Therapist — Domain Experts</title>
 <meta name="description" content="Marriage Family Therapist AI agent skill: healthcare expertise for establishing a no-secrets policy before starting individual/collateral sessions.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Marriage Family Therapist — Domain Experts">
 <meta property="og:description" content="Marriage Family Therapist AI agent skill: healthcare expertise for establishing a no-secrets policy before starting individual/collateral sessions.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Marriage Family Therapist", "description": "Use when a task needs the judgment of a Marriage and Family Therapist \u2014 establishing a no-secrets policy before starting individual/collateral sessions within couples or family work, screening for intimate partner violence individually before proceeding with conjoint therapy, reframing a family's presenting problem (e.g. \"our teenager is the problem\") into a systemic assessment, maintaining multipartiality across family members, or designing a treatment plan that targets the relational pattern rather than only the identified patient.", "url": "https://domainexperts.dev/roles/marriage-family-therapist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Marriage Family Therapist", "item": "https://domainexperts.dev/roles/marriage-family-therapist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -96,12 +99,12 @@
 <p><strong>Naive read:</strong> &quot;Focus treatment on the daughter individually — a behavioral contract for school attendance, individual CBT for the withdrawal and grades, with the parents involved only as the reporting and supporting party.&quot;</p>
 <p><strong>Marriage and family therapist&#x27;s reasoning:</strong></p>
 <ol>
-<li>*Conduct a systemic assessment before accepting the presenting frame.* Per the no-secrets policy established at intake, individual sessions with each parent surface that the parents have been in escalating marital conflict for 8 months, sleeping in separate rooms for the last 3 months, with frequent late-night arguments the daughter can hear from her adjacent bedroom.</li>
-<li>*Map the timeline against the presenting symptoms.* The daughter&#x27;s grade decline began roughly 4 months ago and worsened significantly in the last 6–8 weeks — correlating closely with the parents&#x27; own account that the marital conflict &quot;got a lot worse&quot; around the same 4-month mark. This is not simply a developmental or individually-originating pattern.</li>
-<li>*Consider the triangulation/detouring hypothesis.* A structural family therapy concept: the daughter&#x27;s symptoms may be functioning to redirect parental attention and conflict onto a shared concern (her behavior) rather than the marital conflict itself — a common systemic pattern where a child&#x27;s symptom stabilizes a strained marital system by giving the parents a shared, less threatening focus.</li>
-<li>*Screen for safety before adding conjoint couples work.* Individual screening with each parent confirms the conflict is verbal and high-intensity but does not involve coercive control, threats, or violence — standard conjoint couples-focused work is appropriate to add, not contraindicated.</li>
-<li>*Reframe the treatment plan without assigning blame.* Rather than telling the parents &quot;your conflict caused this&quot; (which would shift blame and risk rupturing the alliance), the therapist proposes a dual-track plan: continued individual-focused work with the daughter on her specific presenting symptoms, alongside a marital-conflict-focused track for the parents — framed collaboratively as a family system under strain where every member&#x27;s experience matters, not as identifying a culprit.</li>
-<li>*The naive daughter-only plan would have treated a symptom while leaving its likely systemic driver untouched.* Behavioral contracts and individual therapy for the daughter alone, without addressing the marital conflict correlating with her symptom onset, risks symptom persistence or displacement even if short-term compliance improves.</li>
+<li><em>Conduct a systemic assessment before accepting the presenting frame.</em> Per the no-secrets policy established at intake, individual sessions with each parent surface that the parents have been in escalating marital conflict for 8 months, sleeping in separate rooms for the last 3 months, with frequent late-night arguments the daughter can hear from her adjacent bedroom.</li>
+<li><em>Map the timeline against the presenting symptoms.</em> The daughter&#x27;s grade decline began roughly 4 months ago and worsened significantly in the last 6–8 weeks — correlating closely with the parents&#x27; own account that the marital conflict &quot;got a lot worse&quot; around the same 4-month mark. This is not simply a developmental or individually-originating pattern.</li>
+<li><em>Consider the triangulation/detouring hypothesis.</em> A structural family therapy concept: the daughter&#x27;s symptoms may be functioning to redirect parental attention and conflict onto a shared concern (her behavior) rather than the marital conflict itself — a common systemic pattern where a child&#x27;s symptom stabilizes a strained marital system by giving the parents a shared, less threatening focus.</li>
+<li><em>Screen for safety before adding conjoint couples work.</em> Individual screening with each parent confirms the conflict is verbal and high-intensity but does not involve coercive control, threats, or violence — standard conjoint couples-focused work is appropriate to add, not contraindicated.</li>
+<li><em>Reframe the treatment plan without assigning blame.</em> Rather than telling the parents &quot;your conflict caused this&quot; (which would shift blame and risk rupturing the alliance), the therapist proposes a dual-track plan: continued individual-focused work with the daughter on her specific presenting symptoms, alongside a marital-conflict-focused track for the parents — framed collaboratively as a family system under strain where every member&#x27;s experience matters, not as identifying a culprit.</li>
+<li><em>The naive daughter-only plan would have treated a symptom while leaving its likely systemic driver untouched.</em> Behavioral contracts and individual therapy for the daughter alone, without addressing the marital conflict correlating with her symptom onset, risks symptom persistence or displacement even if short-term compliance improves.</li>
 </ol>
 <p><strong>Deliverable — initial case formulation and treatment plan (excerpt):</strong></p>
 <p>&gt; <strong>Presenting problem:</strong> 14-year-old daughter, declining grades (B+ to C-/D over ~4 months), social withdrawal, one school-skipping incident.</p>
@@ -116,7 +119,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/marriage-family-therapist/references/vocabulary.md">references/vocabulary.md</a> — load when a systemic or confidentiality term needs precision (triangulation vs. detouring, multipartiality, no-secrets policy variants).</li>
 </ul>
 <h3>Sources</h3>
-<p>Salvador Minuchin, *Families and Family Therapy* (structural family therapy, triangulation/detouring concepts); Murray Bowen&#x27;s family systems theory (differentiation of self, multigenerational transmission); American Association for Marriage and Family Therapy (AAMFT) Code of Ethics (confidentiality in conjoint treatment, no-secrets policy guidance); Danger Assessment (Campbell) and similar validated IPV screening instruments. No direct marriage-and-family-therapist practitioner review yet — flag corrections via PR.</p>
+<p>Salvador Minuchin, <em>Families and Family Therapy</em> (structural family therapy, triangulation/detouring concepts); Murray Bowen&#x27;s family systems theory (differentiation of self, multigenerational transmission); American Association for Marriage and Family Therapy (AAMFT) Code of Ethics (confidentiality in conjoint treatment, no-secrets policy guidance); Danger Assessment (Campbell) and similar validated IPV screening instruments. No direct marriage-and-family-therapist practitioner review yet — flag corrections via PR.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/marriage-family-therapist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

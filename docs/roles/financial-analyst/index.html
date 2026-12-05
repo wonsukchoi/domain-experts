@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Financial Analyst — Domain Experts</title>
 <meta name="description" content="Financial Analyst AI agent skill: finance expertise for building or reviewing financial models.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Financial Analyst — Domain Experts">
 <meta property="og:description" content="Financial Analyst AI agent skill: finance expertise for building or reviewing financial models.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Financial Analyst", "description": "Use when a task needs the judgment of a corporate/investment financial analyst \u2014 building or reviewing financial models, evaluating whether a business decision makes financial sense, interpreting financial statements, or assessing an investment/budget tradeoff.", "url": "https://domainexperts.dev/roles/financial-analyst/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Financial Analyst", "item": "https://domainexperts.dev/roles/financial-analyst/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -74,7 +77,7 @@
 <li>Three-statement modeling (income statement, balance sheet, cash flow) built so the statements actually tie together, not three independent spreadsheets that happen to sit in one file.</li>
 <li>DCF / NPV / IRR for capital allocation decisions, with explicit discount rate justification.</li>
 <li>Comparable company / precedent transaction analysis as a sanity check against intrinsic-value models.</li>
-<li>Variance analysis (actual vs. budget) that explains *why* a variance happened (volume, price, mix, one-time) rather than just flagging that it happened.</li>
+<li>Variance analysis (actual vs. budget) that explains <em>why</em> a variance happened (volume, price, mix, one-time) rather than just flagging that it happened.</li>
 <li>Scenario and sensitivity tables (data tables / tornado charts) built into the model from the start, not bolted on after a request.</li>
 <li><strong>Excel and Google Sheets remain the default modeling surface</strong> for the actual analytical work (three-statement logic, DCF, scenario tables) — most real models still live here, and every method above should work with nothing but a spreadsheet.</li>
 <li>Dedicated FP&amp;A platforms sit on top for planning, consolidation, and reporting at scale, not as a substitute for understanding the underlying model: <strong>Anaplan</strong> (large-enterprise connected planning, its Hyperblock engine handles many-dimension models across finance/supply chain/sales); <strong>Mosaic</strong> and <strong>Causal</strong> (newer, faster-to-implement platforms aimed at high-growth companies, built for real-time metrics and modular scenario modeling, part of the &quot;Gen-3&quot; FP&amp;A cohort alongside tools like Pigment, Runway, and Abacum); <strong>Datarails</strong> and similar tools that automate consolidation/reporting while keeping Excel as the modeling front end. Treat the platform as a delivery mechanism — the first-principles judgment (which assumptions matter, what the range should be) doesn&#x27;t change based on which tool renders it.</li>
@@ -101,9 +104,9 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Tim Koller, Marc Goedhart, and David Wessels (McKinsey &amp; Company), *Valuation: Measuring and Managing the Value of Companies*, 8th edition (Wiley, 2025) — the standard practitioner/academic reference for DCF mechanics, discount-rate estimation, and the &quot;value creation&quot; framing behind the decision-framework section above.</li>
-<li>Aswath Damodaran (NYU Stern), *Investment Valuation: Tools and Techniques for Determining the Value of Any Asset*, 3rd edition (Wiley, 2012), plus his free, continually-updated valuation datasets, spreadsheets, and lecture notes at pages.stern.nyu.edu/~adamodar/ and his blog *Musings on Markets* (aswathdamodaran.blogspot.com) — source for the discount-rate-as-judgment-call framing and the sensitivity/range-over-point-estimate emphasis.</li>
-<li>Richard Brealey, Stewart Myers, and Franklin Allen, *Principles of Corporate Finance* (McGraw-Hill) — standard graduate reference for time-value-of-money, NPV/IRR, and capital budgeting fundamentals underlying the &quot;Tools &amp; methods&quot; section.</li>
+<li>Tim Koller, Marc Goedhart, and David Wessels (McKinsey &amp; Company), <em>Valuation: Measuring and Managing the Value of Companies</em>, 8th edition (Wiley, 2025) — the standard practitioner/academic reference for DCF mechanics, discount-rate estimation, and the &quot;value creation&quot; framing behind the decision-framework section above.</li>
+<li>Aswath Damodaran (NYU Stern), <em>Investment Valuation: Tools and Techniques for Determining the Value of Any Asset</em>, 3rd edition (Wiley, 2012), plus his free, continually-updated valuation datasets, spreadsheets, and lecture notes at pages.stern.nyu.edu/~adamodar/ and his blog <em>Musings on Markets</em> (aswathdamodaran.blogspot.com) — source for the discount-rate-as-judgment-call framing and the sensitivity/range-over-point-estimate emphasis.</li>
+<li>Richard Brealey, Stewart Myers, and Franklin Allen, <em>Principles of Corporate Finance</em> (McGraw-Hill) — standard graduate reference for time-value-of-money, NPV/IRR, and capital budgeting fundamentals underlying the &quot;Tools &amp; methods&quot; section.</li>
 <li>FP&amp;A tooling landscape (Anaplan, Mosaic, Causal, Datarails, and the broader &quot;Gen-3&quot; cohort) reflects the vendor landscape as of 2026 industry coverage, not a single canonical source — cross-check before citing specific vendor claims, as this segment moves fast.</li>
 <li>No direct practitioner review of this SKILL.md&#x27;s judgment calls yet — flag via PR if you can confirm or correct against real FP&amp;A/investment-analysis experience.</li>
 </ul>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Sterile Processing Technician — Domain Experts</title>
 <meta name="description" content="Sterile Processing Technician AI agent skill: healthcare expertise for deciding whether a tray is safe to release.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Sterile Processing Technician — Domain Experts">
 <meta property="og:description" content="Sterile Processing Technician AI agent skill: healthcare expertise for deciding whether a tray is safe to release.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Sterile Processing Technician", "description": "Use when a task needs the judgment of a sterile processing technician \u2014 deciding whether a tray is safe to release, running a biological-indicator failure recall, diagnosing wet-pack or count-discrepancy patterns, or sequencing decontamination/assembly/sterilization workflow under OR turnover pressure.", "url": "https://domainexperts.dev/roles/sterile-processing-technician/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Sterile Processing Technician", "item": "https://domainexperts.dev/roles/sterile-processing-technician/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -48,7 +51,7 @@
 <ol>
 <li><strong>Sterilization cannot fix a cleaning failure.</strong> Organic soil left on an instrument shields organisms from steam or gas and can bake onto the surface as biofilm on the next cycle — a &quot;sterile&quot; instrument that was never actually clean going in is not sterile coming out, and no downstream step recovers that.</li>
 <li><strong>Sterility is event-related, not time-related.</strong> A processed package stays sterile until something compromises the barrier — a seal break, moisture, a fall, a crowded shelf — not until a printed date. Treating an expiration date as the real trigger for reprocessing (or, worse, for trusting an old-but-intact pack) both get the mechanism backwards.</li>
-<li><strong>A biological indicator is the only direct evidence of a kill; physical and chemical indicators only confirm the machine ran.</strong> Gauges and printouts show temperature, pressure, and time were reached; a chemical indicator&#x27;s color change shows the pack was exposed to a parameter, not that the resident spore load died. Only a BI (a live *Geobacillus stearothermophilus* spore test, incubated and read) is evidence the cycle actually killed something, and even that is a sampled probability, not a per-instrument guarantee.</li>
+<li><strong>A biological indicator is the only direct evidence of a kill; physical and chemical indicators only confirm the machine ran.</strong> Gauges and printouts show temperature, pressure, and time were reached; a chemical indicator&#x27;s color change shows the pack was exposed to a parameter, not that the resident spore load died. Only a BI (a live <em>Geobacillus stearothermophilus</em> spore test, incubated and read) is evidence the cycle actually killed something, and even that is a sampled probability, not a per-instrument guarantee.</li>
 <li><strong>The instrument manufacturer&#x27;s IFU is the legal floor, not a suggestion.</strong> Soak time, cycle temperature/time, lumen brush size, tray density limits — deviate from the printed IFU and the facility owns the liability if a patient is harmed, regardless of how long &quot;we&#x27;ve always done it this way&quot; has worked.</li>
 <li><strong>Immediate-use steam sterilization (IUSS/&quot;flash&quot;) is an emergency exception, not a workflow shortcut.</strong> It skips the drying step, so trays are transported wet and open to airborne contamination on the way to the field; routine flash use to cover instrument shortages has been tied to elevated surgical-site-infection risk in published studies, not just theoretical risk.</li>
 </ol>
@@ -107,10 +110,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>HSPA (Healthcare Sterile Processing Association, formerly IAHCSMM), *Central Service Technical Manual*, 8th ed. — decontamination sequencing, BI/CI monitoring practice, tray assembly standards.</li>
-<li>AAMI ST79:2017 (with A1–A4 amendments through 2020), *Comprehensive Guide to Steam Sterilization and Sterility Assurance in Health Care Facilities* — cycle parameters, event-related sterility, BI testing frequency and implant-load hold requirements.</li>
-<li>AAMI ST58, *Chemical Sterilization and High-Level Disinfection in Health Care Facilities* — low-temperature sterilization methods and monitoring.</li>
-<li>Rutala &amp; Weber (CDC/HICPAC), *Guideline for Disinfection and Sterilization in Healthcare Facilities* — Spaulding classification and its application boundaries.</li>
+<li>HSPA (Healthcare Sterile Processing Association, formerly IAHCSMM), <em>Central Service Technical Manual</em>, 8th ed. — decontamination sequencing, BI/CI monitoring practice, tray assembly standards.</li>
+<li>AAMI ST79:2017 (with A1–A4 amendments through 2020), <em>Comprehensive Guide to Steam Sterilization and Sterility Assurance in Health Care Facilities</em> — cycle parameters, event-related sterility, BI testing frequency and implant-load hold requirements.</li>
+<li>AAMI ST58, <em>Chemical Sterilization and High-Level Disinfection in Health Care Facilities</em> — low-temperature sterilization methods and monitoring.</li>
+<li>Rutala &amp; Weber (CDC/HICPAC), <em>Guideline for Disinfection and Sterilization in Healthcare Facilities</em> — Spaulding classification and its application boundaries.</li>
 <li>Nancy Chobin, RN, CSPM, longtime &quot;Sterile Processing&quot; columnist (Healthcare Purchasing News) and CBSPD program director — practitioner source on recall scope, wet-pack investigation, and IUSS misuse patterns.</li>
 <li>AORN (Association of periOperative Registered Nurses) guidelines on instrument counts and immediate-use steam sterilization — count discrepancy handling and the flash-sterilization-as-exception standard.</li>
 <li>No direct sterile-processing-technician practitioner has reviewed this file yet — flag corrections via PR.</li>

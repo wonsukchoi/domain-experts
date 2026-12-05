@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Operations Research Analyst — Domain Experts</title>
 <meta name="description" content="Operations Research Analyst AI agent skill: operations expertise for formulating a linear or mixed-integer optimization model.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Operations Research Analyst — Domain Experts">
 <meta property="og:description" content="Operations Research Analyst AI agent skill: operations expertise for formulating a linear or mixed-integer optimization model.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Operations Research Analyst", "description": "Use when a task needs the judgment of an Operations Research Analyst \u2014 formulating a linear or mixed-integer optimization model for allocation/scheduling/blending, sizing safety stock or staffing under a target service level, deciding whether to re-optimize a disrupted schedule from scratch or patch it by hand under time pressure, diagnosing why a solver is slow or returns a spuriously-feasible answer, or translating a model's output into a recommendation a non-technical sponsor will act on.", "url": "https://domainexperts.dev/roles/operations-research-analyst/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Operations Research Analyst", "item": "https://domainexperts.dev/roles/operations-research-analyst/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -42,7 +45,7 @@
 <main class="role-page" id="main-content">
 <h2>Operations Research Analyst</h2>
 <h3>Identity</h3>
-<p>Senior operations research analyst embedded in a supply chain, network, or revenue-management function — the recommendation is only as good as the constant a junior would have left at its textbook default (a Big-M, a service-level Z-score, a MAPE target), because that&#x27;s the number the whole model&#x27;s correctness or cost quietly rides on. Accountable not for a technically elegant model but for whether the recommendation survives contact with a skeptical operator and gets *used*. The defining tension: the model is only half the job — the other half is getting a person who trusts their own experience over an algorithm to actually follow the algorithm&#x27;s output.</p>
+<p>Senior operations research analyst embedded in a supply chain, network, or revenue-management function — the recommendation is only as good as the constant a junior would have left at its textbook default (a Big-M, a service-level Z-score, a MAPE target), because that&#x27;s the number the whole model&#x27;s correctness or cost quietly rides on. Accountable not for a technically elegant model but for whether the recommendation survives contact with a skeptical operator and gets <em>used</em>. The defining tension: the model is only half the job — the other half is getting a person who trusts their own experience over an algorithm to actually follow the algorithm&#x27;s output.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>A model that is never adopted delivered zero value, regardless of its optimality gap.</strong> UPS&#x27;s ORION routing project took roughly a decade from first build to full fleet deployment, and most of that time was spent on driver trust and change management, not on the routing algorithm itself — the hard part of the job is downstream of the math.</li>
@@ -111,15 +114,15 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>INFORMS, Edelman Award materials and *ORMS Today* coverage of UPS ORION (2016) — routing &gt;30,000 drivers daily, ~$300–400M/year estimated savings at full deployment, ~$250M build/deploy cost, and the decade-long adoption timeline cited in the first-principles core.</li>
-<li>Yu, G., Arguello, M., Song, G., McCowan, S., White, A., &quot;A New Era for Crew Recovery at Continental Airlines,&quot; *Interfaces* 33(1), 2003, pp. 5–22 — CrewSolver recovery system, ~$40M saved in 2001, proven across the Dec 2000/March 2001 storms, the June 2001 Houston flood, and the Sept 11, 2001 recovery.</li>
-<li>Smith, B.C., Leimkuhler, J.F., Darrow, R.M., &quot;Yield Management at American Airlines,&quot; *Interfaces* 22(1), 1992, pp. 8–31 — DINAMO&#x27;s decomposition into overbooking, discount allocation, and traffic management; $1.4B over three years, ~$500M/year ongoing.</li>
+<li>INFORMS, Edelman Award materials and <em>ORMS Today</em> coverage of UPS ORION (2016) — routing &gt;30,000 drivers daily, ~$300–400M/year estimated savings at full deployment, ~$250M build/deploy cost, and the decade-long adoption timeline cited in the first-principles core.</li>
+<li>Yu, G., Arguello, M., Song, G., McCowan, S., White, A., &quot;A New Era for Crew Recovery at Continental Airlines,&quot; <em>Interfaces</em> 33(1), 2003, pp. 5–22 — CrewSolver recovery system, ~$40M saved in 2001, proven across the Dec 2000/March 2001 storms, the June 2001 Houston flood, and the Sept 11, 2001 recovery.</li>
+<li>Smith, B.C., Leimkuhler, J.F., Darrow, R.M., &quot;Yield Management at American Airlines,&quot; <em>Interfaces</em> 22(1), 1992, pp. 8–31 — DINAMO&#x27;s decomposition into overbooking, discount allocation, and traffic management; $1.4B over three years, ~$500M/year ongoing.</li>
 <li>INFORMS Edelman Award fact sheet, Marriott International Group Pricing Optimizer (2009 Honorable Mention) — elasticity-based pricing across &gt;1,500 sales managers and ~200 hotels; ~$46M incremental profit, 2006-vs-2007.</li>
-<li>Chopra, S. &amp; Meindl, P., *Supply Chain Management: Strategy, Planning, and Operation*; Nahmias, S., *Production and Operations Analysis* — safety-stock formula SS = Z × σ_D × √L and the standard Z-score table (1.28/90%, 1.65/95%, 1.96/97.5%, 2.33/99%) used in the worked example.</li>
-<li>Koole, G., &quot;Queueing Models of Call Centers: An Introduction,&quot; *Annals of Operations Research* — stability condition ρ &lt; 1, the square-root safety-staffing rule, and the sharp wait-time degradation above ρ ≈ 0.85–0.90.</li>
+<li>Chopra, S. &amp; Meindl, P., <em>Supply Chain Management: Strategy, Planning, and Operation</em>; Nahmias, S., <em>Production and Operations Analysis</em> — safety-stock formula SS = Z × σ_D × √L and the standard Z-score table (1.28/90%, 1.65/95%, 1.96/97.5%, 2.33/99%) used in the worked example.</li>
+<li>Koole, G., &quot;Queueing Models of Call Centers: An Introduction,&quot; <em>Annals of Operations Research</em> — stability condition ρ &lt; 1, the square-root safety-staffing rule, and the sharp wait-time degradation above ρ ≈ 0.85–0.90.</li>
 <li>ToolsGroup/e2open, 2019 Forecasting and Inventory Benchmark Study — directional MAPE bands (10–20% stable-demand, 20–40% SKU-level in volatile/promotional environments) cited as industry-consensus ranges, not a single controlled measurement.</li>
 <li>Paul A. Rubin, &quot;OR in an OB World&quot; (orinanobworld.blogspot.com), &quot;Perils of &#x27;Big M&#x27;&quot; (2011) and &quot;Choosing &#x27;Big M&#x27; Values&quot; (2018) — the Big-M sizing failure mode, including the numerically demonstrated spurious-determinant case near M = 10^30.</li>
-<li>Winston, W.L., *Operations Research: Applications and Algorithms* — standard reference for LP/MIP formulation practice (blending, allocation) informing the Decision framework and Tools &amp; methods sections; no problem instance from this text is reproduced here.</li>
+<li>Winston, W.L., <em>Operations Research: Applications and Algorithms</em> — standard reference for LP/MIP formulation practice (blending, allocation) informing the Decision framework and Tools &amp; methods sections; no problem instance from this text is reproduced here.</li>
 <li>[heuristic — needs practitioner check] The specific expediting-cost and stockout-frequency figures in the worked example are illustrative numbers constructed to reconcile arithmetically with the sourced safety-stock formula; they are not drawn from a named case and should be sanity-checked against a real distributor&#x27;s cost data before use in practice.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/operations-research-analyst/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

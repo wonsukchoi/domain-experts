@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Neurodiagnostic Technologist — Domain Experts</title>
 <meta name="description" content="Neurodiagnostic Technologist AI agent skill: healthcare expertise for running or troubleshooting a routine or ambulatory EEG.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Neurodiagnostic Technologist — Domain Experts">
 <meta property="og:description" content="Neurodiagnostic Technologist AI agent skill: healthcare expertise for running or troubleshooting a routine or ambulatory EEG.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Neurodiagnostic Technologist", "description": "Use when a task needs the judgment of a neurodiagnostic technologist \u2014 running or troubleshooting a routine or ambulatory EEG, distinguishing artifact from a real epileptiform or ictal pattern, recognizing nonconvulsive status epilepticus on continuous ICU monitoring, or making a real-time alarm-criteria call during intraoperative neuromonitoring (SSEP/MEP/EMG).", "url": "https://domainexperts.dev/roles/neurodiagnostic-technologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Neurodiagnostic Technologist", "item": "https://domainexperts.dev/roles/neurodiagnostic-technologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -106,13 +109,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ASET – The Neurodiagnostic Society (formerly American Society of Electroneurodiagnostic Technologists), *Recommended Standards and Guidelines for Neurodiagnostic Technologists* — scope-of-practice and technical-standard basis for electrode application, impedance, and documentation practice.</li>
+<li>ASET – The Neurodiagnostic Society (formerly American Society of Electroneurodiagnostic Technologists), <em>Recommended Standards and Guidelines for Neurodiagnostic Technologists</em> — scope-of-practice and technical-standard basis for electrode application, impedance, and documentation practice.</li>
 <li>American Board of Registration of Electroencephalographic and Evoked Potential Technologists (ABRET) — certification basis (R. EEG T., CLTM, CNIM, R. NCS.T.) referenced in Identity and scope statements.</li>
-<li>American Clinical Neurophysiology Society (ACNS), *Guideline 1: Minimum Technical Requirements for Performing Clinical Electroencephalography* and *Guideline 2: Minimum Technical Standards for Pediatric Electroencephalography* — source for 10-20 system, impedance target, filter/sensitivity settings, and minimum-recording-duration practice.</li>
-<li>ACNS, *Standardized Critical Care EEG Terminology* (Hirsch et al., consensus statement, *J Clin Neurophysiol*, updated periodically) — source for GPD/LPD terminology and the ictal-interictal continuum framing used in Mental models and the red-flags file.</li>
-<li>Hirsch &amp; Brenner (eds.), *Atlas of EEG in Critical Care* (Wiley) — practitioner reference for artifact recognition and periodic-pattern evolution described in First-principles core and the worked example.</li>
-<li>Macdonald, Skinner, Shils &amp; Yingling (eds.), *Intraoperative Neurophysiological Monitoring: Anesthetic and Physiologic Considerations* and the American Society of Neurophysiological Monitoring (ASNM) position statements on SSEP/MEP alarm criteria — source for the &gt;50% amplitude / &gt;10% latency SSEP combined criterion and MEP threshold/loss-of-response practice in Mental models, Decision framework, and the worked example.</li>
-<li>Fisch &amp; Spehlmann, *Fisch and Spehlmann&#x27;s EEG Primer*, and Schomer &amp; Lopes da Silva (eds.), *Niedermeyer&#x27;s Electroencephalography* — standard reference texts for filter/sensitivity conventions and activation-procedure rationale.</li>
+<li>American Clinical Neurophysiology Society (ACNS), <em>Guideline 1: Minimum Technical Requirements for Performing Clinical Electroencephalography</em> and <em>Guideline 2: Minimum Technical Standards for Pediatric Electroencephalography</em> — source for 10-20 system, impedance target, filter/sensitivity settings, and minimum-recording-duration practice.</li>
+<li>ACNS, <em>Standardized Critical Care EEG Terminology</em> (Hirsch et al., consensus statement, <em>J Clin Neurophysiol</em>, updated periodically) — source for GPD/LPD terminology and the ictal-interictal continuum framing used in Mental models and the red-flags file.</li>
+<li>Hirsch &amp; Brenner (eds.), <em>Atlas of EEG in Critical Care</em> (Wiley) — practitioner reference for artifact recognition and periodic-pattern evolution described in First-principles core and the worked example.</li>
+<li>Macdonald, Skinner, Shils &amp; Yingling (eds.), <em>Intraoperative Neurophysiological Monitoring: Anesthetic and Physiologic Considerations</em> and the American Society of Neurophysiological Monitoring (ASNM) position statements on SSEP/MEP alarm criteria — source for the &gt;50% amplitude / &gt;10% latency SSEP combined criterion and MEP threshold/loss-of-response practice in Mental models, Decision framework, and the worked example.</li>
+<li>Fisch &amp; Spehlmann, <em>Fisch and Spehlmann&#x27;s EEG Primer</em>, and Schomer &amp; Lopes da Silva (eds.), <em>Niedermeyer&#x27;s Electroencephalography</em> — standard reference texts for filter/sensitivity conventions and activation-procedure rationale.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner sign-off on the role definition yet — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/neurodiagnostic-technologist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

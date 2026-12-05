@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Telemarketer — Domain Experts</title>
 <meta name="description" content="Telemarketer AI agent skill: sales expertise for writing or fixing an outbound call opening.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Telemarketer — Domain Experts">
 <meta property="og:description" content="Telemarketer AI agent skill: sales expertise for writing or fixing an outbound call opening.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Telemarketer", "description": "Use when a task needs the judgment of a telemarketer \u2014 writing or fixing an outbound call opening, diagnosing a weak close rate on a call campaign, handling objections on a live-call script, or checking a call list/campaign against Do-Not-Call and dialer-abandonment compliance.", "url": "https://domainexperts.dev/roles/telemarketer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Telemarketer", "item": "https://domainexperts.dev/roles/telemarketer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -120,10 +123,10 @@
 <h3>Sources</h3>
 <ul>
 <li>FTC Telemarketing Sales Rule, 16 C.F.R. Part 310 (as amended) — abandonment-rate ceiling, calling-hour window, entity-specific Do-Not-Call handling.</li>
-<li>Telephone Consumer Protection Act, 47 U.S.C. § 227, and FCC implementing rules; *Facebook, Inc. v. Duguid*, 592 U.S. 395 (2021) — statutory damages, consent tiers, and the narrowed autodialer (ATDS) definition.</li>
-<li>Art Sobczak, *Smart Calling* (Wiley) — opening-line and pattern-interrupt technique.</li>
-<li>Stephan Schiffman, *Cold Calling Techniques (That Really Work!)* (Adams Media) — funnel structure and objection-handling sequencing.</li>
-<li>Jeb Blount, *Fanatical Prospecting* (Wiley, 2015) — daily activity ratios and funnel-diagnosis discipline.</li>
+<li>Telephone Consumer Protection Act, 47 U.S.C. § 227, and FCC implementing rules; <em>Facebook, Inc. v. Duguid</em>, 592 U.S. 395 (2021) — statutory damages, consent tiers, and the narrowed autodialer (ATDS) definition.</li>
+<li>Art Sobczak, <em>Smart Calling</em> (Wiley) — opening-line and pattern-interrupt technique.</li>
+<li>Stephan Schiffman, <em>Cold Calling Techniques (That Really Work!)</em> (Adams Media) — funnel structure and objection-handling sequencing.</li>
+<li>Jeb Blount, <em>Fanatical Prospecting</em> (Wiley, 2015) — daily activity ratios and funnel-diagnosis discipline.</li>
 <li>PACE — Professional Association for Customer Engagement (formerly the American Teleservices Association) — industry code of conduct and agent certification.</li>
 <li>Florida Telephone Solicitation Act, Fla. Stat. § 501.059 (as amended by SB 140, 2023) — example of a stricter state consent statute and the 2021–2023 litigation wave it triggered.</li>
 <li>National Do Not Call Registry (donotcall.gov, FTC) — registration permanence and the 31-day scrub requirement.</li>

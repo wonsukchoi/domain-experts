@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Cytogenetic Technologist — Domain Experts</title>
 <meta name="description" content="Cytogenetic Technologist AI agent skill: healthcare expertise for choosing a culture/harvest protocol and band resolution for a specimen.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Cytogenetic Technologist — Domain Experts">
 <meta property="og:description" content="Cytogenetic Technologist AI agent skill: healthcare expertise for choosing a culture/harvest protocol and band resolution for a specimen.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Cytogenetic Technologist", "description": "Use when a task needs the judgment of a Cytogenetic Technologist \u2014 choosing a culture/harvest protocol and band resolution for a specimen, applying ISCN clonality criteria to a metaphase count, deciding between karyotype, FISH, and chromosomal microarray for a clinical question, or writing and QCing an ISCN-formatted cytogenetics report.", "url": "https://domainexperts.dev/roles/cytogenetic-technologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Cytogenetic Technologist", "item": "https://domainexperts.dev/roles/cytogenetic-technologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -108,10 +111,10 @@
 <h3>Sources</h3>
 <ul>
 <li>ISCN 2020: An International System for Human Cytogenomic Nomenclature, McGowan-Jordan, Hastings &amp; Moore (eds.), Karger, 2020 — clonality criteria, nomenclature syntax, and band-resolution conventions used throughout.</li>
-<li>Arsham, Barch &amp; Lawce (eds.), *The AGT Cytogenetics Laboratory Manual*, 4th ed., Wiley, 2017 (Association of Genetic Technologists) — culture, harvest, banding, and FISH protocol detail, and the count/turnaround tradeoffs in the mental models section.</li>
+<li>Arsham, Barch &amp; Lawce (eds.), <em>The AGT Cytogenetics Laboratory Manual</em>, 4th ed., Wiley, 2017 (Association of Genetic Technologists) — culture, harvest, banding, and FISH protocol detail, and the count/turnaround tradeoffs in the mental models section.</li>
 <li>American College of Medical Genetics and Genomics (ACMG), Technical Standards for Clinical Genetics Laboratories — mosaicism-detection cell-count statistics (binomial confidence-interval basis for the 20-cell/14% and 30–50-cell/5% figures) and CMA vs. karyotype scope guidance.</li>
 <li>College of American Pathologists (CAP), Cytogenetics Checklist — band-resolution documentation, proficiency testing, and reporting compliance requirements referenced in Tools &amp; methods and Common failure modes.</li>
-<li>Gardner, Amor &amp; Shaffer (eds.), *Gardner and Sutherland&#x27;s Chromosome Abnormalities and Genetic Counseling*, 5th ed., Oxford, 2018 — clinical correlation of constitutional findings, including maternal-cell-contamination workup in prenatal specimens.</li>
+<li>Gardner, Amor &amp; Shaffer (eds.), <em>Gardner and Sutherland&#x27;s Chromosome Abnormalities and Genetic Counseling</em>, 5th ed., Oxford, 2018 — clinical correlation of constitutional findings, including maternal-cell-contamination workup in prenatal specimens.</li>
 <li>CLIA (Clinical Laboratory Improvement Amendments, 42 CFR 493) — director sign-off requirement underlying the disclaimer and Step 7 of the decision framework.</li>
 <li>Draft compiled 2026 from named standards and practitioner references above; no direct practitioner sign-off yet — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

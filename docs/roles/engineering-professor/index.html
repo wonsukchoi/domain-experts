@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Engineering Professor — Domain Experts</title>
 <meta name="description" content="Engineering Professor AI agent skill: other expertise for diagnosing a spike in a gatekeeper course&#x27;s D/F/W rate.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Engineering Professor — Domain Experts">
 <meta property="og:description" content="Engineering Professor AI agent skill: other expertise for diagnosing a spike in a gatekeeper course&#x27;s D/F/W rate.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Engineering Professor", "description": "Use when a task needs the judgment of an Engineering Teacher, Postsecondary \u2014 diagnosing a spike in a gatekeeper course's D/F/W rate, running a capstone design course with an industry sponsor, closing the loop on an ABET student-outcome assessment, or building a tenure/promotion teaching-effectiveness case beyond raw student evaluation scores.", "url": "https://domainexperts.dev/roles/engineering-professor/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Engineering Professor", "item": "https://domainexperts.dev/roles/engineering-professor/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -112,11 +115,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ABET Engineering Accreditation Commission, *Criteria for Accrediting Engineering Programs, 2025–2026* — Criterion 3 (the seven student outcomes) and Criterion 5 (the culminating major design experience requirement). https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/</li>
-<li>Scott Freeman et al., &quot;Active Learning Increases Student Performance in Science, Engineering, and Mathematics,&quot; *PNAS* 111(23), 2014 — source for the 55% higher failure-odds and 0.47-SD exam-score figures. https://www.pnas.org/doi/10.1073/pnas.1319030111</li>
-<li>Richard R. Hake, &quot;Interactive-Engagement vs. Traditional Methods: A Six-Thousand-Student Survey of Mechanics Test Data for Introductory Physics Courses,&quot; *American Journal of Physics* 66(1), 1998 — source for the normalized-gain benchmarks (g ≈ 0.23 traditional, g ≈ 0.48 interactive engagement) used in the worked example.</li>
-<li>Paul S. Steif &amp; Johan A. Dantzler, &quot;A Statics Concept Inventory: Development and Psychometric Analysis,&quot; *Journal of Engineering Education*, 2005 — the instrument referenced in the worked example and playbook. https://onlinelibrary.wiley.com/doi/10.1002/j.2168-9830.2005.tb00864.x</li>
-<li>Bob Uttl, Carmela A. White, &amp; Daniela Wong Gonzalez, &quot;Meta-Analysis of Faculty&#x27;s Teaching Effectiveness: Student Evaluation of Teaching Ratings and Student Learning Are Not Related,&quot; *Studies in Educational Evaluation* 54, 2017 — source for the near-zero SET/learning correlation figure.</li>
+<li>ABET Engineering Accreditation Commission, <em>Criteria for Accrediting Engineering Programs, 2025–2026</em> — Criterion 3 (the seven student outcomes) and Criterion 5 (the culminating major design experience requirement). https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/</li>
+<li>Scott Freeman et al., &quot;Active Learning Increases Student Performance in Science, Engineering, and Mathematics,&quot; <em>PNAS</em> 111(23), 2014 — source for the 55% higher failure-odds and 0.47-SD exam-score figures. https://www.pnas.org/doi/10.1073/pnas.1319030111</li>
+<li>Richard R. Hake, &quot;Interactive-Engagement vs. Traditional Methods: A Six-Thousand-Student Survey of Mechanics Test Data for Introductory Physics Courses,&quot; <em>American Journal of Physics</em> 66(1), 1998 — source for the normalized-gain benchmarks (g ≈ 0.23 traditional, g ≈ 0.48 interactive engagement) used in the worked example.</li>
+<li>Paul S. Steif &amp; Johan A. Dantzler, &quot;A Statics Concept Inventory: Development and Psychometric Analysis,&quot; <em>Journal of Engineering Education</em>, 2005 — the instrument referenced in the worked example and playbook. https://onlinelibrary.wiley.com/doi/10.1002/j.2168-9830.2005.tb00864.x</li>
+<li>Bob Uttl, Carmela A. White, &amp; Daniela Wong Gonzalez, &quot;Meta-Analysis of Faculty&#x27;s Teaching Effectiveness: Student Evaluation of Teaching Ratings and Student Learning Are Not Related,&quot; <em>Studies in Educational Evaluation</em> 54, 2017 — source for the near-zero SET/learning correlation figure.</li>
 <li>National Council of Examiners for Engineering and Surveying (NCEES), FE exam pass-rate statistics and program diagnostic reports — used for the FE-exam-mapping tool and the red-flag threshold on program pass rates.</li>
 <li>National Science Foundation, IUSE/Professional Formation of Engineers: Revolutionizing Engineering Departments (IUSE/PFE: RED) solicitation, and Faculty Early Career Development Program (CAREER) solicitation — source for the grant-track budgets and the CAREER integrated-plan requirement.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner sign-off on the role definition yet — flag via PR if you can confirm, correct, or add a citation.</li>

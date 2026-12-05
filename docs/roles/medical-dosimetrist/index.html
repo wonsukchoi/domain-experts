@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Medical Dosimetrist — Domain Experts</title>
 <meta name="description" content="Medical Dosimetrist AI agent skill: healthcare expertise for designing an IMRT/VMAT beam arrangement and optimization objectives.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Medical Dosimetrist — Domain Experts">
 <meta property="og:description" content="Medical Dosimetrist AI agent skill: healthcare expertise for designing an IMRT/VMAT beam arrangement and optimization objectives.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Medical Dosimetrist", "description": "Use when a task needs the judgment of a medical dosimetrist \u2014 designing an IMRT/VMAT beam arrangement and optimization objectives, resolving a PTV-coverage-vs-OAR-constraint conflict, evaluating a DVH and isodose distribution before physician sign-off, triaging a failed patient-specific QA, or writing a plan directive for therapy handoff. US radiation oncology default (AAPM/ASTRO practice norms).", "url": "https://domainexperts.dev/roles/medical-dosimetrist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Medical Dosimetrist", "item": "https://domainexperts.dev/roles/medical-dosimetrist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -109,12 +112,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Marks LB, Yorke ED, Jackson A, et al. &quot;Use of Normal Tissue Complication Probability Models in the Clinic&quot; (QUANTEC), *International Journal of Radiation Oncology, Biology, Physics* 76(3) Suppl, 2010 — rectum, bladder, lung, parotid, spinal cord dose-volume constraints.</li>
-<li>Benedict SH, Yenice KM, Followill D, et al. AAPM Task Group 101: &quot;Stereotactic body radiation therapy,&quot; *Medical Physics* 37(8), 2010 — SBRT fractionation and serial-organ constraints.</li>
-<li>Miften M, Olch A, Mihailidis D, et al. AAPM Task Group 218: &quot;Tolerance limits and methodologies for IMRT/VMAT patient-specific QA,&quot; *Medical Physics* 45(4), 2018 — gamma analysis criteria (3%/2mm local dose) and the &lt;90% action limit.</li>
-<li>Mutic S, Brame RS, et al. AAPM Task Group 263: &quot;Standardizing Nomenclature in Radiation Oncology,&quot; *Medical Physics* 45(10), 2018 — structure and dose-object naming convention.</li>
+<li>Marks LB, Yorke ED, Jackson A, et al. &quot;Use of Normal Tissue Complication Probability Models in the Clinic&quot; (QUANTEC), <em>International Journal of Radiation Oncology, Biology, Physics</em> 76(3) Suppl, 2010 — rectum, bladder, lung, parotid, spinal cord dose-volume constraints.</li>
+<li>Benedict SH, Yenice KM, Followill D, et al. AAPM Task Group 101: &quot;Stereotactic body radiation therapy,&quot; <em>Medical Physics</em> 37(8), 2010 — SBRT fractionation and serial-organ constraints.</li>
+<li>Miften M, Olch A, Mihailidis D, et al. AAPM Task Group 218: &quot;Tolerance limits and methodologies for IMRT/VMAT patient-specific QA,&quot; <em>Medical Physics</em> 45(4), 2018 — gamma analysis criteria (3%/2mm local dose) and the &lt;90% action limit.</li>
+<li>Mutic S, Brame RS, et al. AAPM Task Group 263: &quot;Standardizing Nomenclature in Radiation Oncology,&quot; <em>Medical Physics</em> 45(10), 2018 — structure and dose-object naming convention.</li>
 <li>ICRU Report 83 (2010), &quot;Prescribing, Recording, and Reporting Photon-Beam Intensity-Modulated Radiation Therapy (IMRT)&quot; — D98/D2 near-max/near-min reporting convention.</li>
-<li>Dearnaley D, et al. (CHHiP trial), *Lancet Oncology* 17(8), 2016 — hypofractionated prostate RT (60 Gy/20 fx) non-inferiority.</li>
+<li>Dearnaley D, et al. (CHHiP trial), <em>Lancet Oncology</em> 17(8), 2016 — hypofractionated prostate RT (60 Gy/20 fx) non-inferiority.</li>
 <li>American Association of Medical Dosimetrists (AAMD), &quot;Practice Standards for Medical Dosimetry&quot; (2019) — scope-of-practice baseline referenced throughout Identity and Decision framework.</li>
 <li>Khan FM, Gibbons JP, &quot;Khan&#x27;s The Physics of Radiation Therapy,&quot; 6th ed., Wolters Kluwer — treatment-planning fundamentals underlying beam geometry and margin heuristics.</li>
 </ul>

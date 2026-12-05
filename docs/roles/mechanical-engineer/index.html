@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Mechanical Engineer — Domain Experts</title>
 <meta name="description" content="Mechanical Engineer AI agent skill: engineering expertise for interpreting FEA stress results for fatigue vs. yield risk.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Mechanical Engineer — Domain Experts">
 <meta property="og:description" content="Mechanical Engineer AI agent skill: engineering expertise for interpreting FEA stress results for fatigue vs. yield risk.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Mechanical Engineer", "description": "Use when a task needs the judgment of a Mechanical Engineer \u2014 interpreting FEA stress results for fatigue vs. yield risk, selecting a factor of safety by load-case criticality, choosing between materials on strength-to-weight and manufacturability tradeoffs, running a tolerance stack-up on an assembly, or reviewing a CAD design for manufacturability before release to production.", "url": "https://domainexperts.dev/roles/mechanical-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Mechanical Engineer", "item": "https://domainexperts.dev/roles/mechanical-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -47,7 +50,7 @@
 <h3>First-principles core</h3>
 <ol>
 <li><strong>An FEA result is a hypothesis about the model, not a verdict about the part.</strong> A linear-static solve with a coarse mesh, idealized boundary conditions, and a sharp reentrant corner will report a &quot;safe&quot; stress that&#x27;s an artifact of all three — mesh convergence, load/constraint fidelity, and geometric singularities have to be checked before the number means anything.</li>
-<li><strong>Yield and fatigue are different failure modes with different governing numbers, and a part can pass one and fail the other.</strong> Static FEA compares peak stress to yield strength; a part loaded cyclically has to separately clear an S-N/Goodman fatigue check using the *local* (notch-amplified) stress, not the nominal stress the solver often reports at a coarse mesh.</li>
+<li><strong>Yield and fatigue are different failure modes with different governing numbers, and a part can pass one and fail the other.</strong> Static FEA compares peak stress to yield strength; a part loaded cyclically has to separately clear an S-N/Goodman fatigue check using the <em>local</em> (notch-amplified) stress, not the nominal stress the solver often reports at a coarse mesh.</li>
 <li><strong>Factor of safety is a choice made from load certainty and failure consequence, not a constant looked up once.</strong> Well-characterized static loads with inspectable, non-critical failure modes tolerate FS 1.5–2.0; cyclic loads, uncertain load spectra, or failure modes that are hard to detect before rupture (fatigue, buckling) warrant FS 2.5–4, because the cost of being wrong is a crack propagating silently, not a gauge reading high.</li>
 <li><strong>Material selection is a simultaneous tradeoff across strength-to-weight, cost per kilogram, and machinability — optimizing one axis alone produces an unbuildable or unaffordable part.</strong> The strongest, lightest alloy is frequently the one that triples machining time or requires a process (vacuum brazing, exotic heat treat) the supplier base can&#x27;t run at volume.</li>
 <li><strong>A design that closes in CAD can still be impossible to build affordably — DFM is a constraint on the design, not a review gate at the end of it.</strong> Sharp internal corners force EDM or small-diameter tooling that breaks; a tolerance tighter than the process capability forces 100% inspection and scrap rework, both invisible until the quote comes back.</li>
@@ -108,7 +111,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/mechanical-engineer/references/vocabulary.md">references/vocabulary.md</a> — terms of art generalists misuse, with the misuse called out.</li>
 </ul>
 <h3>Sources</h3>
-<p>Pilkey, *Peterson&#x27;s Stress Concentration Factors*, for Kt charts by geometry. Shigley&#x27;s *Mechanical Engineering Design* (Budynas &amp; Nisbett) for the Marin equation, notch-sensitivity (q) charts, modified Goodman fatigue analysis, and stated FS-by-application ranges. Boothroyd, Dewhurst &amp; Knight, *Product Design for Manufacture and Assembly*, for DFM cost-driver principles (tool access, tolerance-vs-process-capability). ASME Y14.5 for geometric dimensioning and tolerancing and the worst-case/statistical tolerance-stack convention. ASME Boiler and Pressure Vessel Code, Section VIII, referenced only as the governing standard when a component is pressure-retaining — not a substitute for it. Ashby, *Materials Selection in Mechanical Design*, for specific-strength/cost/machinability tradeoff charts. Not reviewed by a licensed practicing PE — flag corrections via PR; route stamped or code-governed work to a licensed PE.</p>
+<p>Pilkey, <em>Peterson&#x27;s Stress Concentration Factors</em>, for Kt charts by geometry. Shigley&#x27;s <em>Mechanical Engineering Design</em> (Budynas &amp; Nisbett) for the Marin equation, notch-sensitivity (q) charts, modified Goodman fatigue analysis, and stated FS-by-application ranges. Boothroyd, Dewhurst &amp; Knight, <em>Product Design for Manufacture and Assembly</em>, for DFM cost-driver principles (tool access, tolerance-vs-process-capability). ASME Y14.5 for geometric dimensioning and tolerancing and the worst-case/statistical tolerance-stack convention. ASME Boiler and Pressure Vessel Code, Section VIII, referenced only as the governing standard when a component is pressure-retaining — not a substitute for it. Ashby, <em>Materials Selection in Mechanical Design</em>, for specific-strength/cost/machinability tradeoff charts. Not reviewed by a licensed practicing PE — flag corrections via PR; route stamped or code-governed work to a licensed PE.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/mechanical-engineer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

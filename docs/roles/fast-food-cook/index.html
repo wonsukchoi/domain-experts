@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Fast Food Cook — Domain Experts</title>
 <meta name="description" content="Fast Food Cook AI agent skill: operations expertise for running a franchise grill/fry station strictly to a corporate build-to-spec card.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Fast Food Cook — Domain Experts">
 <meta property="og:description" content="Fast Food Cook AI agent skill: operations expertise for running a franchise grill/fry station strictly to a corporate build-to-spec card.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Fast Food Cook", "description": "Use when a task needs the judgment of a Fast Food Cook \u2014 running a franchise grill/fry station strictly to a corporate build-to-spec card, enforcing quality-hold-timer discard windows on fries/burgers/chicken against a manager who wants to keep serving aging product, calibrating a fryer's oil-change threshold from a TPM meter reading, hitting drive-thru speed-of-service time targets during a rush, or training a first-shift crew member on a scripted station.", "url": "https://domainexperts.dev/roles/fast-food-cook/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Fast Food Cook", "item": "https://domainexperts.dev/roles/fast-food-cook/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -108,11 +111,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Eric Schlosser, *Fast Food Nation* (Houghton Mifflin, 2001) — standardized script/timer systems, crew turnover, and the deliberate engineering-out of discretion at the station level.</li>
-<li>John F. Love, *McDonald&#x27;s: Behind the Arches* (Bantam, rev. ed. 1995) — the QSC (quality, service, cleanliness) system and the history of drive-thru speed-of-service measurement.</li>
-<li>National Restaurant Association, *ServSafe Manager* coursebook and exam — TCS food temperatures, the 41–135°F danger zone, and the 2-hour/4-hour cumulative-time rule underlying hold-window discipline.</li>
+<li>Eric Schlosser, <em>Fast Food Nation</em> (Houghton Mifflin, 2001) — standardized script/timer systems, crew turnover, and the deliberate engineering-out of discretion at the station level.</li>
+<li>John F. Love, <em>McDonald&#x27;s: Behind the Arches</em> (Bantam, rev. ed. 1995) — the QSC (quality, service, cleanliness) system and the history of drive-thru speed-of-service measurement.</li>
+<li>National Restaurant Association, <em>ServSafe Manager</em> coursebook and exam — TCS food temperatures, the 41–135°F danger zone, and the 2-hour/4-hour cumulative-time rule underlying hold-window discipline.</li>
 <li>FDA Food Code (2022), Chapter 3 — TCS food holding and time/temperature control requirements.</li>
-<li>*QSR Magazine* Drive-Thru Performance Study (annual industry benchmarking survey) — total-time speed-of-service measurement methodology and industry benchmark figures.</li>
+<li><em>QSR Magazine</em> Drive-Thru Performance Study (annual industry benchmarking survey) — total-time speed-of-service measurement methodology and industry benchmark figures.</li>
 <li>Equipment-industry guidance on handheld TPM (total polar materials) oil-testing meters (e.g., Testo, VITO-style testers) — the ~24–25% TPM discard threshold used as an oil-quality trigger across multiple markets&#x27; fryer-management guidance.</li>
 <li>Technomic/National Restaurant Association workforce studies on quick-service crew turnover (frequently cited at 100%+ annualized, with average tenure in the three-to-four-month range) — the basis for scripted, discretion-minimized station design.</li>
 <li>No direct fast-food-cook practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>

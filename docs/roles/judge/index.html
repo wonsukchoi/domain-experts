@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Judge — Domain Experts</title>
 <meta name="description" content="Judge AI agent skill: legal expertise for ruling on an evidentiary objection or motion in real time versus deferring it for fuller consideration.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Judge — Domain Experts">
 <meta property="og:description" content="Judge AI agent skill: legal expertise for ruling on an evidentiary objection or motion in real time versus deferring it for fuller consideration.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Judge", "description": "Use when a task needs the judgment of a Judge, Magistrate Judge, or Magistrate \u2014 ruling on an evidentiary objection or motion in real time versus deferring it for fuller consideration, deciding whether to recuse under an appearance-of-impartiality standard, individualizing a criminal sentence against the required statutory factors instead of applying a guideline range mechanically, balancing docket/case-management pressure against a party's due process right to be heard, or choosing pattern versus improvised jury instruction language on a contested legal point.", "url": "https://domainexperts.dev/roles/judge/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Judge", "item": "https://domainexperts.dev/roles/judge/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -95,11 +98,11 @@
 <p><strong>Naive read:</strong> &quot;First offense, no criminal history, defendant pled guilty and showed remorse — sentence at the low end of the guideline range, 27 months.&quot;</p>
 <p><strong>Judge&#x27;s reasoning:</strong></p>
 <ol>
-<li>*The guideline range is an advisory starting point, not the analysis itself.* Since United States v. Booker, guidelines are advisory; the sentence must be independently justified against the statutory factors (18 U.S.C. § 3553(a)) — nature and seriousness of the offense, defendant&#x27;s history and characteristics, need for the sentence to reflect the offense&#x27;s seriousness and promote respect for the law, adequate deterrence, protection of the public, and restitution.</li>
-<li>*Check whether the guideline calculation already captures the aggravating facts, to avoid double-counting.* The base offense level and loss enhancement account for the dollar amount of loss, but the guideline calculation doesn&#x27;t specifically capture two aggravating considerations here: the defendant&#x27;s abuse of a position of trust (financial advisor to his own clients) and the particular vulnerability of the victims (elderly, retirement-dependent).</li>
-<li>*Weigh the victim-vulnerability evidence specifically, not just the aggregate loss figure.* A $1.2M loss spread across institutional or corporate victims and the same $1.2M loss concentrated among six elderly individuals — one of whom lost 90% of her net worth — are not equivalent in terms of the harm&#x27;s severity or the seriousness the sentence needs to reflect, even though the guideline loss table treats them identically by dollar amount.</li>
-<li>*This supports an individualized finding, not a mechanical low-end sentence.* The abuse-of-trust and victim-vulnerability considerations, stated explicitly and tied to the specific victim impact evidence, support a sentence at the top of the guideline range rather than the bottom — reflecting the seriousness of targeting vulnerable victims from a position of trust, distinct from and in addition to the guideline&#x27;s dollar-loss calculation.</li>
-<li>*The naive &quot;low end given remorse and clean record&quot; framing skips the required individualized analysis.* A first offense and guilty plea are real, relevant considerations already partially reflected in the offense-level reduction — but they don&#x27;t automatically justify the low end without weighing the aggravating victim-impact and trust-abuse factors against them explicitly on the record.</li>
+<li><em>The guideline range is an advisory starting point, not the analysis itself.</em> Since United States v. Booker, guidelines are advisory; the sentence must be independently justified against the statutory factors (18 U.S.C. § 3553(a)) — nature and seriousness of the offense, defendant&#x27;s history and characteristics, need for the sentence to reflect the offense&#x27;s seriousness and promote respect for the law, adequate deterrence, protection of the public, and restitution.</li>
+<li><em>Check whether the guideline calculation already captures the aggravating facts, to avoid double-counting.</em> The base offense level and loss enhancement account for the dollar amount of loss, but the guideline calculation doesn&#x27;t specifically capture two aggravating considerations here: the defendant&#x27;s abuse of a position of trust (financial advisor to his own clients) and the particular vulnerability of the victims (elderly, retirement-dependent).</li>
+<li><em>Weigh the victim-vulnerability evidence specifically, not just the aggregate loss figure.</em> A $1.2M loss spread across institutional or corporate victims and the same $1.2M loss concentrated among six elderly individuals — one of whom lost 90% of her net worth — are not equivalent in terms of the harm&#x27;s severity or the seriousness the sentence needs to reflect, even though the guideline loss table treats them identically by dollar amount.</li>
+<li><em>This supports an individualized finding, not a mechanical low-end sentence.</em> The abuse-of-trust and victim-vulnerability considerations, stated explicitly and tied to the specific victim impact evidence, support a sentence at the top of the guideline range rather than the bottom — reflecting the seriousness of targeting vulnerable victims from a position of trust, distinct from and in addition to the guideline&#x27;s dollar-loss calculation.</li>
+<li><em>The naive &quot;low end given remorse and clean record&quot; framing skips the required individualized analysis.</em> A first offense and guilty plea are real, relevant considerations already partially reflected in the offense-level reduction — but they don&#x27;t automatically justify the low end without weighing the aggravating victim-impact and trust-abuse factors against them explicitly on the record.</li>
 </ol>
 <p><strong>Deliverable — sentencing ruling excerpt (oral, transcribed):</strong></p>
 <p>&gt; <strong>Guideline calculation:</strong> Offense level 18 (base 7, +14 loss enhancement for $1.2M loss, -3 acceptance of responsibility), criminal history category I, advisory range 27-33 months.</p>

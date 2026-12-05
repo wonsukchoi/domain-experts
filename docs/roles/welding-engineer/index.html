@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Welding Engineer — Domain Experts</title>
 <meta name="description" content="Welding Engineer AI agent skill: engineering expertise for writing and qualifying a Welding Procedure Specification (WPS) through a Procedure Qualification.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Welding Engineer — Domain Experts">
 <meta property="og:description" content="Welding Engineer AI agent skill: engineering expertise for writing and qualifying a Welding Procedure Specification (WPS) through a Procedure Qualification.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Welding Engineer", "description": "Use when a task needs the judgment of a Welding Engineer \u2014 writing and qualifying a Welding Procedure Specification (WPS) through a Procedure Qualification Record (PQR) test program, selecting a welding process (GMAW/FCAW/SMAW/GTAW/SAW) and joint design under a cost/quality/position tradeoff, calculating preheat/interpass temperature from carbon equivalent or Pcm to control hydrogen cracking, specifying PWHT and Charpy impact requirements against a service's MDMT, or running root-cause failure analysis on a cracked or rejected weld. Distinct from a welder (executes a qualified WPS inside its parameter range) \u2014 this role designs and qualifies the procedure, and owns the code-compliance judgment that makes a weld fit for its intended service.", "url": "https://domainexperts.dev/roles/welding-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Welding Engineer", "item": "https://domainexperts.dev/roles/welding-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -109,12 +112,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>AWS D1.1/D1.1M, *Structural Welding Code — Steel* — essential variables, Annex I hydrogen-cracking preheat guideline, Charpy and hardness requirements referenced throughout.</li>
-<li>ASME Boiler and Pressure Vessel Code, Section IX — *Welding, Brazing, and Fusing Qualifications* — WPS/PQR essential-variable framework, QW-451 thickness-qualification (t/2t) rules, QW-462 test-specimen requirements.</li>
+<li>AWS D1.1/D1.1M, <em>Structural Welding Code — Steel</em> — essential variables, Annex I hydrogen-cracking preheat guideline, Charpy and hardness requirements referenced throughout.</li>
+<li>ASME Boiler and Pressure Vessel Code, Section IX — <em>Welding, Brazing, and Fusing Qualifications</em> — WPS/PQR essential-variable framework, QW-451 thickness-qualification (t/2t) rules, QW-462 test-specimen requirements.</li>
 <li>ASME BPVC Section VIII, Division 1, UCS-56 — PWHT time/temperature requirements and exemption curves by thickness and P-number.</li>
-<li>API 1104, *Welding of Pipelines and Related Facilities* — pipeline-specific procedure qualification and acceptance criteria.</li>
-<li>Sindo Kou, *Welding Metallurgy* — HAZ/weld-metal solidification behavior, dilution, and cracking-mechanism fundamentals underlying the worked example&#x27;s mechanism differential.</li>
-<li>BS EN 1011-2, *Welding — Recommendations for welding of metallic materials, Part 2* — Pcm-based preheat calculation method (Annex C) as an alternative to AWS D1.1 Annex I.</li>
+<li>API 1104, <em>Welding of Pipelines and Related Facilities</em> — pipeline-specific procedure qualification and acceptance criteria.</li>
+<li>Sindo Kou, <em>Welding Metallurgy</em> — HAZ/weld-metal solidification behavior, dilution, and cracking-mechanism fundamentals underlying the worked example&#x27;s mechanism differential.</li>
+<li>BS EN 1011-2, <em>Welding — Recommendations for welding of metallic materials, Part 2</em> — Pcm-based preheat calculation method (Annex C) as an alternative to AWS D1.1 Annex I.</li>
 <li>Kotecki &amp; Siewert, WRC-1992 ferrite-prediction diagram — basis for the stainless ferrite-number heuristic.</li>
 <li>NACE MR0175/ISO 15156 — sour-service hardness limits (248 HV cited) layered on top of base-code qualification.</li>
 </ul>

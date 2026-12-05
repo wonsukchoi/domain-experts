@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Database Administrator — Domain Experts</title>
 <meta name="description" content="Database Administrator AI agent skill: engineering expertise for diagnosing replication lag or a stalled query.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Database Administrator — Domain Experts">
 <meta property="og:description" content="Database Administrator AI agent skill: engineering expertise for diagnosing replication lag or a stalled query.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Database Administrator", "description": "Use when a task needs senior database-administrator judgment \u2014 diagnosing replication lag or a stalled query, sizing a connection pool or index, planning a schema migration on a live table, running backup/restore and failover drills, or triaging a production incident traced to the database.", "url": "https://domainexperts.dev/roles/database-administrator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Database Administrator", "item": "https://domainexperts.dev/roles/database-administrator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -107,11 +110,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Martin Kleppmann, *Designing Data-Intensive Applications* (O&#x27;Reilly, 2017) — replication lag and its consistency implications (ch. 5), transactions and isolation levels (ch. 7), consensus and failover (ch. 9).</li>
+<li>Martin Kleppmann, <em>Designing Data-Intensive Applications</em> (O&#x27;Reilly, 2017) — replication lag and its consistency implications (ch. 5), transactions and isolation levels (ch. 7), consensus and failover (ch. 9).</li>
 <li>PostgreSQL 16 documentation — streaming replication and <code>hot_standby_feedback</code> (ch. 27), routine vacuuming and autovacuum tuning including <code>autovacuum_vacuum_scale_factor</code> and <code>autovacuum_freeze_max_age</code> defaults (ch. 25), planner cost constants <code>random_page_cost</code>/<code>seq_page_cost</code> (ch. 20). https://www.postgresql.org/docs/current/</li>
 <li>MySQL 8.0 Reference Manual — replication (GTID-based and semisynchronous), InnoDB buffer pool sizing guidance. https://dev.mysql.com/doc/refman/8.0/en/</li>
-<li>Google, *Site Reliability Engineering* (O&#x27;Reilly, 2016) — ch. 4 on defining SLOs and error budgets, applied here to RPO/RTO and replication-lag alerting thresholds.</li>
-<li>Baron Schwartz, Peter Zaitsev, Vadim Tkachenko, *High Performance MySQL*, 4th ed. (O&#x27;Reilly) — indexing cost/benefit, connection handling, query optimization.</li>
+<li>Google, <em>Site Reliability Engineering</em> (O&#x27;Reilly, 2016) — ch. 4 on defining SLOs and error budgets, applied here to RPO/RTO and replication-lag alerting thresholds.</li>
+<li>Baron Schwartz, Peter Zaitsev, Vadim Tkachenko, <em>High Performance MySQL</em>, 4th ed. (O&#x27;Reilly) — indexing cost/benefit, connection handling, query optimization.</li>
 <li>HikariCP wiki, &quot;About Pool Sizing&quot; — the <code>((core_count * 2) + effective_spindle_count)</code> connection-pool starting formula, cited widely across Postgres/MySQL pooling guides (PgBouncer, ProxySQL docs reference the same reasoning).</li>
 <li>AWS RDS/Aurora documentation on Multi-AZ failover timing and backup/restore mechanics — current reference point (2026) for the RTO figures used in the playbook.</li>
 <li>Enrichment pass complete as of 2026; no direct practitioner sign-off yet on the role definition as a whole — flag via PR if you can confirm, correct, or add a citation.</li>

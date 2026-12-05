@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Mobile Engineer — Domain Experts</title>
 <meta name="description" content="Mobile Engineer AI agent skill: engineering expertise for designing an offline-sync conflict resolution strategy that doesn&#x27;t silently lose edits.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Mobile Engineer — Domain Experts">
 <meta property="og:description" content="Mobile Engineer AI agent skill: engineering expertise for designing an offline-sync conflict resolution strategy that doesn&#x27;t silently lose edits.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Mobile Engineer", "description": "Use when a task needs the judgment of a Mobile Engineer (iOS/Android) \u2014 designing an offline-sync conflict resolution strategy that doesn't silently lose edits, planning a release around app store review turnaround and rejection risk, handling background work within platform-enforced execution limits, managing app lifecycle events (backgrounding, configuration change) without data loss, or testing across a representative device/OS fragmentation matrix.", "url": "https://domainexperts.dev/roles/mobile-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Mobile Engineer", "item": "https://domainexperts.dev/roles/mobile-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -87,9 +90,9 @@
 <p><strong>Scenario:</strong> A user edits a task&#x27;s title on the web client at <strong>2:00 PM</strong> (&quot;Draft proposal&quot; → &quot;Draft proposal v2&quot;). Separately, the same user edits the same task&#x27;s due date on their phone (offline) at <strong>1:55 PM</strong> (March 20 → March 25). The phone reconnects and syncs at <strong>2:10 PM</strong>.</p>
 <p><strong>Naive sync design (whole-record last-write-wins):</strong> Whichever device&#x27;s edit reaches the server last overwrites the entire record. Since the phone syncs after the web edit (2:10 PM vs. 2:00 PM), the phone&#x27;s version — which still has the old title, since the phone never touched that field — overwrites the server&#x27;s record entirely.</p>
 <p><strong>Result: The web edit&#x27;s title change is silently lost.</strong> The final synced record shows title = &quot;Draft proposal&quot; (the v2 edit is gone) and due_date = March 25. No error occurs, no crash happens — the app simply forgets the title change, a failure mode invisible to casual testing since nothing appears broken.</p>
-<p><strong>Correct fix — field-level merge:</strong> Track per-field modification timestamps instead of a single whole-record timestamp. Since the web edit modified only the *title* field (last modified 2:00 PM for that field) and the phone edit modified only the *due_date* field (last modified 1:55 PM for that field), each field&#x27;s own most recent write is preserved rather than one client&#x27;s snapshot overwriting the other&#x27;s.</p>
+<p><strong>Correct fix — field-level merge:</strong> Track per-field modification timestamps instead of a single whole-record timestamp. Since the web edit modified only the <em>title</em> field (last modified 2:00 PM for that field) and the phone edit modified only the <em>due_date</em> field (last modified 1:55 PM for that field), each field&#x27;s own most recent write is preserved rather than one client&#x27;s snapshot overwriting the other&#x27;s.</p>
 <p><strong>Result with field-level merge:</strong> The final record correctly shows <strong>title = &quot;Draft proposal v2&quot;</strong> AND <strong>due_date = March 25</strong> — both edits preserved, because they touched different fields and can be merged rather than treated as a conflict.</p>
-<p><strong>Distinguishing a true conflict:</strong> If both edits had touched the *same* field (e.g., both changed the due date to different values), a genuine conflict would exist, requiring either a defined per-field last-write-wins rule or an explicit conflict-resolution prompt to the user — the key distinction is between independently-edited-different-fields (safe to merge automatically) and same-field-edited-twice (requires real conflict resolution), not treating every sync event as a single all-or-nothing overwrite.</p>
+<p><strong>Distinguishing a true conflict:</strong> If both edits had touched the <em>same</em> field (e.g., both changed the due date to different values), a genuine conflict would exist, requiring either a defined per-field last-write-wins rule or an explicit conflict-resolution prompt to the user — the key distinction is between independently-edited-different-fields (safe to merge automatically) and same-field-edited-twice (requires real conflict resolution), not treating every sync event as a single all-or-nothing overwrite.</p>
 <p>Sync design findings memo:</p>
 <p>&gt; <strong>Sync Conflict Resolution Review — Task Management App</strong></p>
 <p>&gt; Issue: Whole-record last-write-wins sync silently discarded a web-client title edit when a later-syncing offline phone edit (to an unrelated field, due_date) overwrote the entire record.</p>

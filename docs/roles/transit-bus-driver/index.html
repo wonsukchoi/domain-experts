@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Transit Bus Driver — Domain Experts</title>
 <meta name="description" content="Transit Bus Driver AI agent skill: operations expertise for running a pre-trip lift/ramp check.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Transit Bus Driver — Domain Experts">
 <meta property="og:description" content="Transit Bus Driver AI agent skill: operations expertise for running a pre-trip lift/ramp check.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Transit Bus Driver", "description": "Use when a task needs the judgment of a transit or intercity bus driver \u2014 running a pre-trip lift/ramp check, securing a wheelchair passenger, deciding whether to hold following distance and speed against on-time-performance pressure, de-escalating a passenger disturbance, or logging an ADA equipment failure and delay code.", "url": "https://domainexperts.dev/roles/transit-bus-driver/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Transit Bus Driver", "item": "https://domainexperts.dev/roles/transit-bus-driver/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -95,9 +98,9 @@
 <p><strong>Situation.</strong> Route 42, scheduled 12-minute headway, terminal recovery (layover) time built into the schedule at 15 minutes. At Stop 14 (scheduled arrival 2:38 p.m.), the driver is already 6 minutes behind (actual arrival 2:44 p.m.) after a signal delay upstream. Snow has started; the road surface is going from wet to icy. A rider using a manual wheelchair is waiting to board.</p>
 <p><strong>Naive read.</strong> The driver is worried about compounding the 6-minute deficit before it hits the terminal, and a junior operator&#x27;s instinct is to do a fast, partial securement (straps only, skip the shoulder belt &quot;since it&#x27;s a short ride to the next stop&quot;) and hold normal following distance and speed to try to claw back time.</p>
 <p><strong>Expert reasoning.</strong></p>
-<p>*Securement time, reconciled:* ramp deploy 20 sec + position wheelchair 15 sec + four-point tie-down 40 sec + lap/shoulder belt 15 sec + ramp stow 10 sec = 100 seconds (1:40). Added to the existing 6:00 deficit, the bus is now 7:40 behind at Stop 14&#x27;s departure. Against the 15:00 terminal recovery buffer, that leaves 15:00 − 7:40 = <strong>7:20 of recovery time still intact</strong> — the full, correctly-secured stop costs nothing that recovery time doesn&#x27;t already absorb. There is no OTP case for rushing the belt.</p>
-<p>*Following distance, reconciled:* at the posted 20 mph (≈29 ft/sec) on dry pavement, a standard following/stopping allowance for a 40-foot coach is roughly 50 feet. Icy conditions carry a roughly 3–4x stopping-distance penalty, meaning the same 50-foot allowance now requires either ~150–200 feet of following distance at 20 mph, or a lower target speed. The driver drops to 12 mph between Stop 14 and Stop 15, which brings the effective stopping allowance back down near the original ~50-foot dry-pavement figure — the correct fix is the speed change, not just opening a bigger gap at the same speed.</p>
-<p>*Net effect:* full securement (100 sec) + reduced speed segment (adds roughly 45 sec over that block at 12 mph vs. 20 mph) brings the deficit to about 8:25 by Stop 15 — still 6:35 inside the 15-minute recovery buffer.</p>
+<p><em>Securement time, reconciled:</em> ramp deploy 20 sec + position wheelchair 15 sec + four-point tie-down 40 sec + lap/shoulder belt 15 sec + ramp stow 10 sec = 100 seconds (1:40). Added to the existing 6:00 deficit, the bus is now 7:40 behind at Stop 14&#x27;s departure. Against the 15:00 terminal recovery buffer, that leaves 15:00 − 7:40 = <strong>7:20 of recovery time still intact</strong> — the full, correctly-secured stop costs nothing that recovery time doesn&#x27;t already absorb. There is no OTP case for rushing the belt.</p>
+<p><em>Following distance, reconciled:</em> at the posted 20 mph (≈29 ft/sec) on dry pavement, a standard following/stopping allowance for a 40-foot coach is roughly 50 feet. Icy conditions carry a roughly 3–4x stopping-distance penalty, meaning the same 50-foot allowance now requires either ~150–200 feet of following distance at 20 mph, or a lower target speed. The driver drops to 12 mph between Stop 14 and Stop 15, which brings the effective stopping allowance back down near the original ~50-foot dry-pavement figure — the correct fix is the speed change, not just opening a bigger gap at the same speed.</p>
+<p><em>Net effect:</em> full securement (100 sec) + reduced speed segment (adds roughly 45 sec over that block at 12 mph vs. 20 mph) brings the deficit to about 8:25 by Stop 15 — still 6:35 inside the 15-minute recovery buffer.</p>
 <p><strong>Deliverable — radio call to dispatch, as transmitted:</strong></p>
 <p>&gt; &quot;Dispatch, Route 42 Run 8. Currently 8 minutes down at Stop 15, account of full wheelchair securement at Stop 14 and reduced speed for road conditions between 14 and 15. Terminal recovery intact, no additional resource needed. Will advise if that changes.&quot;</p>
 <p>The point for a coaching conversation afterward: the driver didn&#x27;t lose the schedule to the wheelchair stop or the weather — the 15-minute recovery buffer exists precisely to absorb exactly this kind of stack of ordinary delays, and the radio call turns the decision into a documented, defensible record instead of a guess a supervisor has to reconstruct later.</p>

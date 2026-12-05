@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Game Designer — Domain Experts</title>
 <meta name="description" content="Game Designer AI agent skill: design expertise for tuning a level&#x27;s difficulty against retention and monetization data.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Game Designer — Domain Experts">
 <meta property="og:description" content="Game Designer AI agent skill: design expertise for tuning a level&#x27;s difficulty against retention and monetization data.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Game Designer", "description": "Use when a task needs senior game-designer judgment for 2D mobile puzzle games \u2014 tuning a level's difficulty against retention and monetization data, designing or auditing a live-ops level pipeline and cadence, architecting a monetization mechanic against the core loop, diagnosing why a specific level is churning or under-converting players, or scoping a new feature/platform port before it ships.", "url": "https://domainexperts.dev/roles/game-designer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Game Designer", "item": "https://domainexperts.dev/roles/game-designer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -119,11 +122,11 @@
 <li>King, reported via mobilegamer.biz GDC talk coverage — &quot;puzzliness,&quot; time-to-abandon vs. time-to-pass, the Level 65 conversion/churn case.</li>
 <li>GameAnalytics, &quot;The Metrics That Make for a Great Match 3 Game&quot; and 2026 Mobile &amp; PC Gaming Benchmarks report — D1/D7/D30 and IAP conversion figures.</li>
 <li>Room8Studio / Game Developer, &quot;Smart &amp; Casual: The State of Tile Puzzle Games Level Design, Part 1&quot; — the four-step level pipeline, batch cadence, and the pass-rate-to-attempts-median shift.</li>
-<li>Steve Swink, *Game Feel: A Game Designer&#x27;s Guide to Virtual Sensation* (Morgan Kaufmann, 2008) — the control/space/polish framework and input-latency thresholds; general to game design, applied here to swipe/tap responsiveness.</li>
+<li>Steve Swink, <em>Game Feel: A Game Designer&#x27;s Guide to Virtual Sensation</em> (Morgan Kaufmann, 2008) — the control/space/polish framework and input-latency thresholds; general to game design, applied here to swipe/tap responsiveness.</li>
 <li>Ethan Levy, GDC talks &quot;New Approaches for F2P Game Design&quot; and &quot;The Tower of Want&quot; — the want-chain/pressure-tag framework, cited by name; no public numeric thresholds found for this source.</li>
 <li>Apple, App Store Review Guidelines §3.1.1 — randomized virtual-item odds disclosure requirement.</li>
 <li>Deconstructor of Fun (deconstructoroffun.com) — the &quot;buy more moves&quot; mechanism and the near-fail design pattern; no sourced conversion-lift figure for the pattern itself.</li>
-<li>Jesse Schell, *The Art of Game Design: A Book of Lenses* (Morgan Kaufmann/CRC Press) — the numbered-lens diagnostic-question pattern, cited by name and structure rather than by specific lens text.</li>
+<li>Jesse Schell, <em>The Art of Game Design: A Book of Lenses</em> (Morgan Kaufmann/CRC Press) — the numbered-lens diagnostic-question pattern, cited by name and structure rather than by specific lens text.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/game-designer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>

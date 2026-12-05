@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Demographer — Domain Experts</title>
 <meta name="description" content="Demographer AI agent skill: other expertise for building a cohort-component population projection.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Demographer — Domain Experts">
 <meta property="og:description" content="Demographer AI agent skill: other expertise for building a cohort-component population projection.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Demographer", "description": "Use when a task needs the judgment of a demographer \u2014 building a cohort-component population projection, reconciling fertility/mortality rate estimates against ACS or vital-statistics counts, judging whether a population trend is real or sampling/measurement noise, sizing a census undercount adjustment, or advising a public agency on age-structure-driven facility or service demand.", "url": "https://domainexperts.dev/roles/demographer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Demographer", "item": "https://domainexperts.dev/roles/demographer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -131,11 +134,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Siegel, Jacob S. &amp; Swanson, David A. (eds.), *The Methods and Materials of Demography*, 2nd ed. (Elsevier Academic Press, 2004) — the standard reference for cohort-component projection, life-table construction, and rate standardization used throughout this file.</li>
-<li>US Census Bureau, *Methodology for the Population Estimates and Projections* (Population Estimates Program documentation) — source for the vintage-postcensal-estimate practice and national/state/county cohort-component methodology.</li>
-<li>National Center for Health Statistics, *United States Life Tables* (annual release) — source of period life-table survival ratios.</li>
-<li>US Census Bureau, American Community Survey, *A Compass for Understanding and Using ACS Data* (margin-of-error guidance) — source for the small-area MOE caution.</li>
-<li>Preston, Samuel H., Heuveline, Patrick &amp; Guillot, Michel, *Demography: Measuring and Modeling Population Processes* (Blackwell, 2001) — standard reference for TFR, NRR, and population-momentum concepts.</li>
+<li>Siegel, Jacob S. &amp; Swanson, David A. (eds.), <em>The Methods and Materials of Demography</em>, 2nd ed. (Elsevier Academic Press, 2004) — the standard reference for cohort-component projection, life-table construction, and rate standardization used throughout this file.</li>
+<li>US Census Bureau, <em>Methodology for the Population Estimates and Projections</em> (Population Estimates Program documentation) — source for the vintage-postcensal-estimate practice and national/state/county cohort-component methodology.</li>
+<li>National Center for Health Statistics, <em>United States Life Tables</em> (annual release) — source of period life-table survival ratios.</li>
+<li>US Census Bureau, American Community Survey, <em>A Compass for Understanding and Using ACS Data</em> (margin-of-error guidance) — source for the small-area MOE caution.</li>
+<li>Preston, Samuel H., Heuveline, Patrick &amp; Guillot, Michel, <em>Demography: Measuring and Modeling Population Processes</em> (Blackwell, 2001) — standard reference for TFR, NRR, and population-momentum concepts.</li>
 <li>US Census Bureau, Census Coverage Measurement / demographic analysis program documentation — source for dual-system undercount-estimation practice.</li>
 <li>Sourced from research on the occupation&#x27;s real practice as of 2026, not a direct practitioner review — flag via PR if you can confirm, correct, or add a citation.</li>
 </ul>

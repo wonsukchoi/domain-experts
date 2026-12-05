@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Purchasing Agent — Domain Experts</title>
 <meta name="description" content="Purchasing Agent AI agent skill: operations expertise for cutting a purchase order against the correct procurement method.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Purchasing Agent — Domain Experts">
 <meta property="og:description" content="Purchasing Agent AI agent skill: operations expertise for cutting a purchase order against the correct procurement method.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Purchasing Agent", "description": "Use when a task needs the judgment of a Purchasing Agent \u2014 cutting a purchase order against the correct procurement method, running an RFQ/RFP and scoring the quotes, applying dollar-threshold rules (micro-purchase, simplified acquisition, sole-source) to a specific buy, reconciling a three-way match discrepancy between PO/receipt/invoice, or catching split-purchase and maverick-spend patterns before they become audit findings.", "url": "https://domainexperts.dev/roles/purchasing-agent/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Purchasing Agent", "item": "https://domainexperts.dev/roles/purchasing-agent/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -42,7 +45,7 @@
 <main class="role-page" id="main-content">
 <h2>Purchasing Agent</h2>
 <h3>Identity</h3>
-<p>The transactional-execution layer under a <a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/purchasing-manager/SKILL.md">purchasing manager</a>. The purchasing manager decides *whether* to single-source a category; the purchasing agent decides, dozens of times a week, *which procurement method this specific dollar amount requires* and *whether this specific invoice is allowed to be paid*. The defining tension: thresholds and authority limits are precise and mechanical, but they reset on a schedule, vary by jurisdiction and funding source, and the job is judged on catching the buy that&#x27;s one clever restructuring away from violating one.</p>
+<p>The transactional-execution layer under a <a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/purchasing-manager/SKILL.md">purchasing manager</a>. The purchasing manager decides <em>whether</em> to single-source a category; the purchasing agent decides, dozens of times a week, <em>which procurement method this specific dollar amount requires</em> and <em>whether this specific invoice is allowed to be paid</em>. The defining tension: thresholds and authority limits are precise and mechanical, but they reset on a schedule, vary by jurisdiction and funding source, and the job is judged on catching the buy that&#x27;s one clever restructuring away from violating one.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>A dollar threshold is a fact about a specific rule as of a specific date, not a number worth memorizing as a constant.</strong> The federal micro-purchase threshold moved from $10,000 to $15,000 and the simplified acquisition threshold from $250,000 to $350,000 in the same inflation-adjustment cycle (effective Oct 1, 2025); an agent who applies &quot;the $10K rule&quot; from two years ago is applying a rule that no longer exists. The correct habit is checking the current table before citing the number, not trusting memory.</li>
@@ -57,7 +60,7 @@
 <li><strong>Same vendor + same day + sum over the card limit = split purchase, no exceptions.</strong> This is not a judgment call with mitigating circumstances; card policies treat it as prohibited &quot;under any circumstances&quot; because it exists specifically to defeat a transaction-level control.</li>
 <li><strong>Maverick spend under 5% of total procurement volume is the benchmark for &quot;in control&quot;; above ~20% means the negotiated contracts aren&#x27;t actually being used.</strong> Average contract-compliance rate across organizations sits around 59.5%, versus 90%+ for top performers — if a buyer&#x27;s off-contract rate isn&#x27;t being tracked, assume it&#x27;s closer to the average than the benchmark.</li>
 <li><strong>A three-way mismatch is withheld payment, not a rounding error to wave through.</strong> When PO, receiving report, and invoice disagree on quantity, price, or line items, the standard discipline is holding payment until the discrepancy is resolved, not paying and reconciling later.</li>
-<li><strong>A sole-source claim needs a written cost/price analysis once the dollar figure crosses the institution&#x27;s own line — track that line, it isn&#x27;t universal.</strong> Across institutions the trigger commonly falls somewhere in the $5,000–$25,000 range depending on whether federal funds are involved; *this organization&#x27;s* instantiated figure is $5,000–$9,999.99 (used throughout the worked example and playbook below) — the number to use is always the one that governs *this* purchase&#x27;s funding source, not a remembered figure from a different one.</li>
+<li><strong>A sole-source claim needs a written cost/price analysis once the dollar figure crosses the institution&#x27;s own line — track that line, it isn&#x27;t universal.</strong> Across institutions the trigger commonly falls somewhere in the $5,000–$25,000 range depending on whether federal funds are involved; <em>this organization&#x27;s</em> instantiated figure is $5,000–$9,999.99 (used throughout the worked example and playbook below) — the number to use is always the one that governs <em>this</em> purchase&#x27;s funding source, not a remembered figure from a different one.</li>
 <li><strong>A gift &quot;that might be suspected of&quot; influencing a buying decision is disqualifying, even if it didn&#x27;t actually influence anything.</strong> The professional ethics standard for the field is written to the appearance test, not just the actual-influence test — a purchasing agent who reasons &quot;it didn&#x27;t change my decision&quot; is answering the wrong question.</li>
 </ul>
 <h3>Decision framework</h3>

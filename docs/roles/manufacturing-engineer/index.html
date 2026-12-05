@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Manufacturing Engineer — Domain Experts</title>
 <meta name="description" content="Manufacturing Engineer AI agent skill: engineering expertise for designing or diagnosing a workholding/fixture against a print&#x27;s GD&amp;T datum scheme.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Manufacturing Engineer — Domain Experts">
 <meta property="og:description" content="Manufacturing Engineer AI agent skill: engineering expertise for designing or diagnosing a workholding/fixture against a print&#x27;s GD&amp;T datum scheme.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Manufacturing Engineer", "description": "Use when a task needs the judgment of a Manufacturing Engineer \u2014 designing or diagnosing a workholding/fixture against a print's GD\u0026T datum scheme, running or reading a process capability study (Cpk/Ppk) and deciding whether a process is fit to release, computing a tolerance stack-up to decide worst-case versus statistical (RSS) tolerancing, building or reviewing a PFMEA and control plan for a new process, or computing OEE to separate a real capacity shortfall from a performance or quality loss. Distinct from an industrial-engineer (owns labor/line balancing against takt time, facility layout, time standards) and a quality-control-systems-manager (owns the QMS, non-conformance disposition, and batch-release decision) \u2014 this role owns the process and tooling engineering that makes a print's tolerances physically achievable and repeatable.", "url": "https://domainexperts.dev/roles/manufacturing-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Manufacturing Engineer", "item": "https://domainexperts.dev/roles/manufacturing-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -122,11 +125,11 @@
 <h3>Sources</h3>
 <ul>
 <li>ASME Y14.5-2018 — Dimensioning and Tolerancing, including MMC/LMC material condition modifiers and virtual condition.</li>
-<li>AIAG (Automotive Industry Action Group), *Statistical Process Control (SPC) Reference Manual*, 2nd ed. — control chart construction, subgroup sizing, Cpk/Ppk formulas.</li>
-<li>AIAG, *Measurement Systems Analysis (MSA) Reference Manual*, 4th ed. — GR&amp;R study design and %contribution acceptance guidance.</li>
-<li>AIAG-VDA, *FMEA Handbook*, 1st ed. (2019) — harmonized PFMEA severity/occurrence/detection scoring and action priority method.</li>
-<li>AIAG, *Production Part Approval Process (PPAP)*, 4th ed. — initial process study and submission-level requirements.</li>
-<li>Nakajima, Seiichi, *Introduction to TPM* — OEE&#x27;s availability × performance × quality decomposition and its standard loss categories.</li>
+<li>AIAG (Automotive Industry Action Group), <em>Statistical Process Control (SPC) Reference Manual</em>, 2nd ed. — control chart construction, subgroup sizing, Cpk/Ppk formulas.</li>
+<li>AIAG, <em>Measurement Systems Analysis (MSA) Reference Manual</em>, 4th ed. — GR&amp;R study design and %contribution acceptance guidance.</li>
+<li>AIAG-VDA, <em>FMEA Handbook</em>, 1st ed. (2019) — harmonized PFMEA severity/occurrence/detection scoring and action priority method.</li>
+<li>AIAG, <em>Production Part Approval Process (PPAP)</em>, 4th ed. — initial process study and submission-level requirements.</li>
+<li>Nakajima, Seiichi, <em>Introduction to TPM</em> — OEE&#x27;s availability × performance × quality decomposition and its standard loss categories.</li>
 <li>ASQ (American Society for Quality) Body of Knowledge, tolerance stack-up methods — worst-case vs. root-sum-square (RSS) statistical tolerancing.</li>
 <li>Numeric thresholds (Cpk 1.33 ongoing / 1.67 initial-study, GR&amp;R 30% guideline, OEE loss-factor framing) are commonly applied industry conventions — verify against the specific customer&#x27;s PPAP requirements or the site&#x27;s own control-plan standard before citing as a hard gate.</li>
 </ul>

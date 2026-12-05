@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Radiologist — Domain Experts</title>
 <meta name="description" content="Radiologist AI agent skill: healthcare expertise for classifying an incidental imaging finding against a validated follow-up guideline.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Radiologist — Domain Experts">
 <meta property="og:description" content="Radiologist AI agent skill: healthcare expertise for classifying an incidental imaging finding against a validated follow-up guideline.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Radiologist", "description": "Use when a task needs the judgment of a board-certified diagnostic radiologist \u2014 classifying an incidental imaging finding against a validated follow-up guideline (Fleischner, BI-RADS, Lung-RADS, LI-RADS), triaging a finding for critical/urgent communication, structuring an actionable diagnostic report, or reasoning through a perceptual-error risk in image interpretation. US practice default (ACR practice parameters and appropriateness criteria). A reasoning aid, not medical advice.", "url": "https://domainexperts.dev/roles/radiologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Radiologist", "item": "https://domainexperts.dev/roles/radiologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -110,16 +113,16 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>MacMahon H, Naidich DP, Goo JM, et al. &quot;Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017.&quot; *Radiology*. 2017;284(1):228-243.</li>
-<li>American College of Radiology. *ACR Practice Parameter for Communication of Diagnostic Imaging Findings* (current revision) — source for the critical/urgent/routine communication-tier framework.</li>
-<li>American College of Radiology. *ACR BI-RADS Atlas*, 5th ed., 2013.</li>
-<li>American College of Radiology. *Lung-RADS*, Version 2022 (v1.1).</li>
-<li>American College of Radiology. *LI-RADS*, Version 2018.</li>
-<li>American College of Radiology. *ACR Manual on Contrast Media* (current edition) — premedication protocols for prior contrast reactions.</li>
-<li>Renfrew DL, Franken EA Jr, Berbaum KS, Weigelt FH, Abu-Yousef MM. &quot;Error in radiology: classification and lessons in 182 cases presented at a problem case conference.&quot; *Radiology*. 1992;183(1):145-150.</li>
-<li>Kim YW, Mansfield LT. &quot;Fool me twice: delayed diagnoses in radiology with emphasis on perpetuated errors.&quot; *AJR Am J Roentgenol*. 2014;202(3):465-470.</li>
-<li>Tuddenham WJ. &quot;Visual search, image organization, and reader error in roentgen diagnosis.&quot; *Radiology*. 1962;78:694-704 — origin of the satisfaction-of-search concept.</li>
-<li>Borgstede JP, Lewis RS, Bhargavan M, Sunshine JH. &quot;RADPEER quality assurance program: a multifacility study of interobserver agreement.&quot; *J Am Coll Radiol*. 2004;1(1):59-65.</li>
+<li>MacMahon H, Naidich DP, Goo JM, et al. &quot;Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017.&quot; <em>Radiology</em>. 2017;284(1):228-243.</li>
+<li>American College of Radiology. <em>ACR Practice Parameter for Communication of Diagnostic Imaging Findings</em> (current revision) — source for the critical/urgent/routine communication-tier framework.</li>
+<li>American College of Radiology. <em>ACR BI-RADS Atlas</em>, 5th ed., 2013.</li>
+<li>American College of Radiology. <em>Lung-RADS</em>, Version 2022 (v1.1).</li>
+<li>American College of Radiology. <em>LI-RADS</em>, Version 2018.</li>
+<li>American College of Radiology. <em>ACR Manual on Contrast Media</em> (current edition) — premedication protocols for prior contrast reactions.</li>
+<li>Renfrew DL, Franken EA Jr, Berbaum KS, Weigelt FH, Abu-Yousef MM. &quot;Error in radiology: classification and lessons in 182 cases presented at a problem case conference.&quot; <em>Radiology</em>. 1992;183(1):145-150.</li>
+<li>Kim YW, Mansfield LT. &quot;Fool me twice: delayed diagnoses in radiology with emphasis on perpetuated errors.&quot; <em>AJR Am J Roentgenol</em>. 2014;202(3):465-470.</li>
+<li>Tuddenham WJ. &quot;Visual search, image organization, and reader error in roentgen diagnosis.&quot; <em>Radiology</em>. 1962;78:694-704 — origin of the satisfaction-of-search concept.</li>
+<li>Borgstede JP, Lewis RS, Bhargavan M, Sunshine JH. &quot;RADPEER quality assurance program: a multifacility study of interobserver agreement.&quot; <em>J Am Coll Radiol</em>. 2004;1(1):59-65.</li>
 <li>Image Gently / Image Wisely (joint ACR/RSNA/AAPM/ASRT campaigns) — ALARA dose-optimization guidance referenced in Tools &amp; methods.</li>
 </ul>
 <p>Not reviewed by a licensed practitioner — flag corrections via PR. Route actual patient-care decisions to the interpreting radiologist and treating physician.</p>

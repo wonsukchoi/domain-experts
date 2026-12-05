@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Ux Designer — Domain Experts</title>
 <meta name="description" content="Ux Designer AI agent skill: design expertise for evaluating or designing an interface.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Ux Designer — Domain Experts">
 <meta property="og:description" content="Ux Designer AI agent skill: design expertise for evaluating or designing an interface.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Ux Designer", "description": "Use when a task needs the judgment of a UX/product designer \u2014 evaluating or designing an interface, flow, or interaction, critiquing usability, or resolving tradeoffs between simplicity, flexibility, and business goals in a product's design.", "url": "https://domainexperts.dev/roles/ux-designer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Ux Designer", "item": "https://domainexperts.dev/roles/ux-designer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -108,10 +111,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Steve Krug, *Don&#x27;t Make Me Think: A Common Sense Approach to Web Usability* (New Riders, 2000); revised and retitled *Don&#x27;t Make Me Think, Revisited: A Common Sense Approach to Web Usability* (3rd ed., New Riders/Pearson, 2014). ISBN 978-0321965516.</li>
+<li>Steve Krug, <em>Don&#x27;t Make Me Think: A Common Sense Approach to Web Usability</em> (New Riders, 2000); revised and retitled <em>Don&#x27;t Make Me Think, Revisited: A Common Sense Approach to Web Usability</em> (3rd ed., New Riders/Pearson, 2014). ISBN 978-0321965516.</li>
 <li>Jakob Nielsen, &quot;10 Usability Heuristics for User Interface Design,&quot; Nielsen Norman Group (originally 1994, most recently updated 2020). https://www.nngroup.com/articles/ten-usability-heuristics/ — see also Nielsen&#x27;s companion piece &quot;Severity Ratings for Usability Problems,&quot; NN/g, for the low/minor/major/catastrophic scale referenced above.</li>
-<li>Paul M. Fitts, &quot;The Information Capacity of the Human Motor System in Controlling the Amplitude of Movement,&quot; *Journal of Experimental Psychology*, 47(6), 381–391 (1954). DOI: 10.1037/h0055392. Practical UX framing via Nielsen Norman Group, &quot;Fitts&#x27;s Law and Its Applications in UX&quot;: https://www.nngroup.com/articles/fitts-law/</li>
-<li>Barry Schwartz, *The Paradox of Choice: Why More Is Less* (Harper Perennial, 2004; revised edition with Nathan N. Cheek, Ecco, 2016).</li>
+<li>Paul M. Fitts, &quot;The Information Capacity of the Human Motor System in Controlling the Amplitude of Movement,&quot; <em>Journal of Experimental Psychology</em>, 47(6), 381–391 (1954). DOI: 10.1037/h0055392. Practical UX framing via Nielsen Norman Group, &quot;Fitts&#x27;s Law and Its Applications in UX&quot;: https://www.nngroup.com/articles/fitts-law/</li>
+<li>Barry Schwartz, <em>The Paradox of Choice: Why More Is Less</em> (Harper Perennial, 2004; revised edition with Nathan N. Cheek, Ecco, 2016).</li>
 <li>Tooling references reflect the 2025–2026 UX research/design market (Figma/FigJam, Maze, UserTesting, Dovetail, Lyssna) and should be revisited periodically as the landscape shifts.</li>
 </ul>
 <p>No direct practitioner review yet — flag via PR if you can confirm, correct, or add primary-source citations for the mental models above.</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Industrial Machinery Mechanic — Domain Experts</title>
 <meta name="description" content="Industrial Machinery Mechanic AI agent skill: operations expertise for reading vibration/thermal/oil-analysis trends to catch a bearing or gearbox failure.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Industrial Machinery Mechanic — Domain Experts">
 <meta property="og:description" content="Industrial Machinery Mechanic AI agent skill: operations expertise for reading vibration/thermal/oil-analysis trends to catch a bearing or gearbox failure.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Industrial Machinery Mechanic", "description": "Use when a task needs the judgment of an Industrial Machinery Mechanic \u2014 reading vibration/thermal/oil-analysis trends to catch a bearing or gearbox failure before it happens, tracing a fault to lubrication, misalignment, or a design/loading flaw instead of just swapping the part, setting PM/PdM intervals on production-critical rotating equipment, or planning a laser shaft alignment or LOTO-governed repair.", "url": "https://domainexperts.dev/roles/industrial-machinery-mechanic/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Industrial Machinery Mechanic", "item": "https://domainexperts.dev/roles/industrial-machinery-mechanic/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -114,13 +117,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ISO 10816-3 / ISO 20816-3, *Mechanical vibration — Evaluation of machine vibration by measurements on non-rotating parts* — machine-class zone boundaries (Zones A–D) used throughout.</li>
-<li>John Piotrowski, *Shaft Alignment Handbook* (CRC Press, 3rd ed., 2006) — laser alignment tolerance tables by coupling type and RPM, soft-foot diagnosis.</li>
-<li>OSHA 29 CFR 1910.147, *The Control of Hazardous Energy (Lockout/Tagout)* — isolation requirements and the annual periodic-inspection mandate (1910.147(c)(6)); consistently among OSHA&#x27;s most-cited general-industry standards.</li>
+<li>ISO 10816-3 / ISO 20816-3, <em>Mechanical vibration — Evaluation of machine vibration by measurements on non-rotating parts</em> — machine-class zone boundaries (Zones A–D) used throughout.</li>
+<li>John Piotrowski, <em>Shaft Alignment Handbook</em> (CRC Press, 3rd ed., 2006) — laser alignment tolerance tables by coupling type and RPM, soft-foot diagnosis.</li>
+<li>OSHA 29 CFR 1910.147, <em>The Control of Hazardous Energy (Lockout/Tagout)</em> — isolation requirements and the annual periodic-inspection mandate (1910.147(c)(6)); consistently among OSHA&#x27;s most-cited general-industry standards.</li>
 <li>SKF and Timken bearing engineering handbooks — L10 life formula (L10 = (C/P)^p, p=3 ball/10-3 roller) and dynamic load rating data.</li>
-<li>John Moubray, *Reliability-Centered Maintenance* (2nd ed., Industrial Press, 1997) — RCM failure-mode-driven PM strategy selection, criticality ranking logic.</li>
-<li>Heinz Bloch, *Improving Machinery Reliability* (Gulf Publishing) — root-cause failure analysis discipline and the swap-and-go anti-pattern.</li>
-<li>ISO 4406, *Hydraulic fluid power — Fluids — Method for coding the level of contamination by solid particles* — oil-cleanliness coding referenced in the oil-analysis heuristic.</li>
+<li>John Moubray, <em>Reliability-Centered Maintenance</em> (2nd ed., Industrial Press, 1997) — RCM failure-mode-driven PM strategy selection, criticality ranking logic.</li>
+<li>Heinz Bloch, <em>Improving Machinery Reliability</em> (Gulf Publishing) — root-cause failure analysis discipline and the swap-and-go anti-pattern.</li>
+<li>ISO 4406, <em>Hydraulic fluid power — Fluids — Method for coding the level of contamination by solid particles</em> — oil-cleanliness coding referenced in the oil-analysis heuristic.</li>
 <li>U.S. DOE Federal Energy Management Program / Marshall Institute reliability-economics studies — the general planned-vs-reactive maintenance cost ratio (commonly cited in the 3–10x range) used as the baseline against which this worked example&#x27;s plant-specific 41x is contrasted.</li>
 <li>No direct industrial-machinery-mechanic practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

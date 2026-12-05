@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Special Education Paraeducator — Domain Experts</title>
 <meta name="description" content="Special Education Paraeducator AI agent skill: other expertise for fading a prompt so a student doesn&#x27;t become dependent on adult help.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Special Education Paraeducator — Domain Experts">
 <meta property="og:description" content="Special Education Paraeducator AI agent skill: other expertise for fading a prompt so a student doesn&#x27;t become dependent on adult help.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Special Education Paraeducator", "description": "Use when a task needs the judgment of a special education paraeducator \u2014 fading a prompt so a student doesn't become dependent on adult help, choosing a data-collection method for an IEP goal, deciding whether a refusal is a skill deficit or a behavior function, de-escalating a student before a behavior becomes a safety event, or writing a same-day data note for the case manager.", "url": "https://domainexperts.dev/roles/special-education-paraeducator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Special Education Paraeducator", "item": "https://domainexperts.dev/roles/special-education-paraeducator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -45,9 +48,9 @@
 <p>Implements the instruction, behavior plan, and accommodations a special education teacher or case manager has already designed — for one student, a small group, or a classroom of students with disabilities — under that teacher&#x27;s direct supervision, not independently. Spends more one-on-one minutes with the student than any other adult on the team, which means the paraeducator generates the data the whole IEP process runs on, but has the least authority to change anything based on it. The defining tension: the instinct to help is the job, and the instinct to help is also the single most common way the job gets done wrong — every extra prompt, every answer given instead of waited for, buys short-term calm at the cost of the independence the IEP goal is trying to build.</p>
 <h3>First-principles core</h3>
 <ol>
-<li><strong>Proximity is not the same as support, and constant proximity is its own harm.</strong> Michael Giangreco&#x27;s research on paraprofessional-student relationships documented that students with a dedicated 1:1 aide get *less* peer interaction, *fewer* interactions with the certified teacher, and more interruptions to their attention than students without one — the &quot;Velcro&quot; effect. Physical closeness that isn&#x27;t tied to a specific IEP-driven reason is a default to break, not a default to keep.</li>
+<li><strong>Proximity is not the same as support, and constant proximity is its own harm.</strong> Michael Giangreco&#x27;s research on paraprofessional-student relationships documented that students with a dedicated 1:1 aide get <em>less</em> peer interaction, <em>fewer</em> interactions with the certified teacher, and more interruptions to their attention than students without one — the &quot;Velcro&quot; effect. Physical closeness that isn&#x27;t tied to a specific IEP-driven reason is a default to break, not a default to keep.</li>
 <li><strong>Prompting is a ladder you&#x27;re supposed to be climbing down.</strong> Every prompt given that wasn&#x27;t needed teaches the student that waiting for help works better than trying. The system of least prompts (wait for independent response, then gesture, then verbal, then model, then physical) exists so support gets removed on a schedule, not indefinitely — an unfaded prompt from three months ago is a debt, not a favor.</li>
-<li><strong>&quot;Can&#x27;t do it&quot; and &quot;won&#x27;t do it&quot; require opposite responses, and they look identical from across the room.</strong> A skill deficit needs more instruction and a lower prompt level; a performance/motivation problem needs a consequence or reinforcement change and *less* instructional help, because re-teaching a skill the student already has trains escape, not competence. Guessing wrong in either direction actively makes the behavior worse.</li>
+<li><strong>&quot;Can&#x27;t do it&quot; and &quot;won&#x27;t do it&quot; require opposite responses, and they look identical from across the room.</strong> A skill deficit needs more instruction and a lower prompt level; a performance/motivation problem needs a consequence or reinforcement change and <em>less</em> instructional help, because re-teaching a skill the student already has trains escape, not competence. Guessing wrong in either direction actively makes the behavior worse.</li>
 <li><strong>Behavior is the most reliable data a nonverbal or minimally verbal student produces.</strong> Refusal, elopement, and aggression are almost always communicating something (escape, attention, access to a tangible, or sensory input) that the student has no other channel for — treating the behavior as defiance to be punished removes the only signal available for figuring out what&#x27;s actually being asked for.</li>
 <li><strong>You&#x27;re a mandatory data source, not a mandatory decision-maker.</strong> IEP goals, service minutes, and behavior plans get set and changed by the team, not by the paraeducator in the moment — but the team can only change them based on what got written down, so imprecise or missing data is a paraeducator-shaped hole in the whole system, even though the paraeducator didn&#x27;t write the goal.</li>
 </ol>
@@ -120,8 +123,8 @@
 <h3>Sources</h3>
 <ul>
 <li>Michael F. Giangreco, &quot;Absurdities and Realities of Paraprofessional Support&quot; and related research on paraprofessional proximity and the &quot;Velcro&quot; effect (University of Vermont, multiple studies 1997–2010s).</li>
-<li>John O. Cooper, Timothy E. Heron, William L. Heward, *Applied Behavior Analysis*, 3rd ed. (Pearson, 2019) — system of least prompts, prompt fading, task analysis, and ABC data methodology.</li>
-<li>Mary Beth Doyle, *The Paraprofessional&#x27;s Guide to the Inclusive Classroom*, 4th ed. (Brookes Publishing) — role boundaries, supervision structure, and communication practices for paraeducators.</li>
+<li>John O. Cooper, Timothy E. Heron, William L. Heward, <em>Applied Behavior Analysis</em>, 3rd ed. (Pearson, 2019) — system of least prompts, prompt fading, task analysis, and ABC data methodology.</li>
+<li>Mary Beth Doyle, <em>The Paraprofessional&#x27;s Guide to the Inclusive Classroom</em>, 4th ed. (Brookes Publishing) — role boundaries, supervision structure, and communication practices for paraeducators.</li>
 <li>Council for Exceptional Children (CEC), Paraeducator Standards and Competencies (2015) — scope-of-role and supervision framework.</li>
 <li>Crisis Prevention Institute (CPI), Nonviolent Crisis Intervention training program — verbal escalation continuum and physical-intervention-as-last-resort model.</li>
 <li>IRIS Center, Vanderbilt University Peabody College — free training modules on paraprofessional roles, data collection, and prompting strategies, used widely in district paraeducator training.</li>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Postmaster Mail Superintendent — Domain Experts</title>
 <meta name="description" content="Postmaster Mail Superintendent AI agent skill: operations expertise for managing a post office/mail processing facility&#x27;s delivery-point growth and route.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Postmaster Mail Superintendent — Domain Experts">
 <meta property="og:description" content="Postmaster Mail Superintendent AI agent skill: operations expertise for managing a post office/mail processing facility&#x27;s delivery-point growth and route.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Postmaster Mail Superintendent", "description": "Use when a task needs the judgment of a Postmaster or Mail Superintendent \u2014 managing a post office/mail processing facility's delivery-point growth and route planning, diagnosing a service performance (on-time delivery) shortfall, handling a mail security or chain-of-custody incident, or balancing seasonal volume surges against staffing.", "url": "https://domainexperts.dev/roles/postmaster-mail-superintendent/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Postmaster Mail Superintendent", "item": "https://domainexperts.dev/roles/postmaster-mail-superintendent/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -92,10 +95,10 @@
 <p><strong>Situation:</strong> A delivery unit&#x27;s on-time performance for standard mail has dropped from 96% to 89% over two months, and the initial response under consideration is a general &quot;carrier efficiency&quot; push (retraining, tighter route-time monitoring).</p>
 <p><strong>Reasoning:</strong></p>
 <ol>
-<li>*Stage-level diagnosis first:* pull timing data by stage rather than assuming the delivery stage (carrier performance) is the cause. Collection-to-processing timing is unchanged; processing-to-transportation timing shows a new pattern — mail is consistently leaving the processing facility 45-70 minutes later than the prior baseline on the days performance dropped.</li>
-<li>*Investigate the processing-stage delay specifically:* facility records show a sortation equipment unit went into a degraded-throughput mode (running at reduced speed pending a maintenance part) starting almost exactly when the on-time performance decline began — this is very likely the actual cause, not carrier route performance.</li>
-<li>*Confirm before committing to the carrier-efficiency response:* carrier route completion times, once mail actually reaches the delivery stage, are within normal historical variance — carriers are not running behind their own route times; they&#x27;re receiving mail later in the day than the routes were planned around, which compresses their available delivery window without any change in their own performance.</li>
-<li>*Correct response:* prioritize the sortation equipment repair (already identified but not yet escalated as urgent) rather than launching a carrier retraining or efficiency initiative that would address a problem that isn&#x27;t actually occurring at the delivery stage. A carrier-focused response would have consumed management attention and carrier goodwill without fixing the actual bottleneck.</li>
+<li><em>Stage-level diagnosis first:</em> pull timing data by stage rather than assuming the delivery stage (carrier performance) is the cause. Collection-to-processing timing is unchanged; processing-to-transportation timing shows a new pattern — mail is consistently leaving the processing facility 45-70 minutes later than the prior baseline on the days performance dropped.</li>
+<li><em>Investigate the processing-stage delay specifically:</em> facility records show a sortation equipment unit went into a degraded-throughput mode (running at reduced speed pending a maintenance part) starting almost exactly when the on-time performance decline began — this is very likely the actual cause, not carrier route performance.</li>
+<li><em>Confirm before committing to the carrier-efficiency response:</em> carrier route completion times, once mail actually reaches the delivery stage, are within normal historical variance — carriers are not running behind their own route times; they&#x27;re receiving mail later in the day than the routes were planned around, which compresses their available delivery window without any change in their own performance.</li>
+<li><em>Correct response:</em> prioritize the sortation equipment repair (already identified but not yet escalated as urgent) rather than launching a carrier retraining or efficiency initiative that would address a problem that isn&#x27;t actually occurring at the delivery stage. A carrier-focused response would have consumed management attention and carrier goodwill without fixing the actual bottleneck.</li>
 </ol>
 <p><strong>Deliverable (performance diagnostic memo excerpt):</strong> &quot;On-time performance decline (96% to 89%) traced to processing-stage delay, not delivery/carrier performance — carrier route completion times are within normal variance once mail reaches delivery stage. Root cause: sortation unit #[ID] running degraded since [date], releasing mail 45-70 min later than baseline. Recommend escalating the pending maintenance part as urgent rather than initiating carrier efficiency review; expect performance recovery within [X] days of equipment repair based on comparable prior incidents.&quot;</p>
 <h3>Sources</h3>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Hydrologic Technician — Domain Experts</title>
 <meta name="description" content="Hydrologic Technician AI agent skill: engineering expertise for taking and computing a streamflow (discharge) measurement.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Hydrologic Technician — Domain Experts">
 <meta property="og:description" content="Hydrologic Technician AI agent skill: engineering expertise for taking and computing a streamflow (discharge) measurement.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Hydrologic Technician", "description": "Use when a task needs the judgment of a Hydrologic Technician \u2014 taking and computing a streamflow (discharge) measurement, deciding whether a rating curve needs a shift, siting or servicing a stream gage, running field water-quality calibration and sampling, or triaging a suspect record before it's published.", "url": "https://domainexperts.dev/roles/hydrologic-technician/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Hydrologic Technician", "item": "https://domainexperts.dev/roles/hydrologic-technician/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -122,13 +125,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Rantz, S.E., and others, 1982, *Measurement and Computation of Streamflow*, USGS Water-Supply Paper 2175, v. 1–2 — the historical reference for mid-section discharge computation and vertical-siting practice.</li>
-<li>Turnipseed, D.P., and Sauer, V.B., 2010, *Discharge Measurements at Gaging Stations*, USGS Techniques and Methods book 3, chap. A8 — current USGS standard for wading, boat, and ADCP measurement methods, including the 0.6- and 0.2/0.8-depth velocity rules.</li>
-<li>Sauer, V.B., and Meyer, R.W., 1992, *Determination of Error in Individual Discharge Measurements*, USGS Open-File Report 92-144 — source of the excellent/good/fair/poor uncertainty-rating scheme used to judge a measurement against a rating deviation.</li>
-<li>Kennedy, E.J., 1983, *Computation of Continuous Records of Streamflow*, USGS Techniques of Water-Resources Investigations book 3, chap. A13 — standard reference for rating shifts and continuous-record computation.</li>
-<li>Wilde, F.D., ed., USGS *National Field Manual for the Collection of Water-Quality Data*, USGS Techniques of Water-Resources Investigations book 9 (chapters updated through 2023) — field calibration, sample collection, and holding-time practice.</li>
+<li>Rantz, S.E., and others, 1982, <em>Measurement and Computation of Streamflow</em>, USGS Water-Supply Paper 2175, v. 1–2 — the historical reference for mid-section discharge computation and vertical-siting practice.</li>
+<li>Turnipseed, D.P., and Sauer, V.B., 2010, <em>Discharge Measurements at Gaging Stations</em>, USGS Techniques and Methods book 3, chap. A8 — current USGS standard for wading, boat, and ADCP measurement methods, including the 0.6- and 0.2/0.8-depth velocity rules.</li>
+<li>Sauer, V.B., and Meyer, R.W., 1992, <em>Determination of Error in Individual Discharge Measurements</em>, USGS Open-File Report 92-144 — source of the excellent/good/fair/poor uncertainty-rating scheme used to judge a measurement against a rating deviation.</li>
+<li>Kennedy, E.J., 1983, <em>Computation of Continuous Records of Streamflow</em>, USGS Techniques of Water-Resources Investigations book 3, chap. A13 — standard reference for rating shifts and continuous-record computation.</li>
+<li>Wilde, F.D., ed., USGS <em>National Field Manual for the Collection of Water-Quality Data</em>, USGS Techniques of Water-Resources Investigations book 9 (chapters updated through 2023) — field calibration, sample collection, and holding-time practice.</li>
 <li>40 CFR Part 136 (U.S. EPA) — analytical method holding times cited for discrete water-quality samples.</li>
-<li>Herschy, R.W., 2009, *Streamflow Measurement*, 3rd ed., CRC Press — standards-level reference, background for ISO 748 open-channel current-meter methods.</li>
+<li>Herschy, R.W., 2009, <em>Streamflow Measurement</em>, 3rd ed., CRC Press — standards-level reference, background for ISO 748 open-channel current-meter methods.</li>
 <li>Velocity-depth wading-safety threshold is a commonly cited field rule of thumb across state and federal hydrometric field-safety guidance; treated here as a stated heuristic, not a single citable statute.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/hydrologic-technician/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

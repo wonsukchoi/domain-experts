@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Logistician — Domain Experts</title>
 <meta name="description" content="Logistician AI agent skill: operations expertise for sizing safety stock and reorder points for a SKU-location.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Logistician — Domain Experts">
 <meta property="og:description" content="Logistician AI agent skill: operations expertise for sizing safety stock and reorder points for a SKU-location.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Logistician", "description": "Use when a task needs the judgment of a Logistician \u2014 sizing safety stock and reorder points for a SKU-location, choosing a transportation mode or shipment frequency on a specific lane, evaluating a distribution-network or DC-count change, reconciling a demand forecast into an inventory plan, or diagnosing why a service-level or freight-cost number moved.", "url": "https://domainexperts.dev/roles/logistician/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Logistician", "item": "https://domainexperts.dev/roles/logistician/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -99,7 +102,7 @@
 <p>| (a) Weekly LTL | 1.429 | 112.6 | 221 | 170 | 391 | $1,204 | 52 | $158,080 | $159,284 |</p>
 <p>| (b) Biweekly TL | 2.286 | 130.8 | 256 | 340 | 596 | $1,836 | 26 | $65,520 | $67,356 |</p>
 <p>| (c) 4-week TL | 4.286 | 177.6 | 348 | 680 | 1,028 | $3,166 | 13 | $32,760 | $35,926 |</p>
-<p>(b) saves $91,928/year over (a) — confirming the manager&#x27;s instinct directionally. But the same total-cost model applied one step further, to a 4-week interval, saves an *additional* $31,430/year over (b), for $123,358/year total, at a cost of only 432 more average units on hand than (b) ($1,330/year more carrying cost) — because the shipment is still one truckload (32,000 lb order at 4 weeks, under the ~44,000 lb legal GVW limit). A classic EOQ check (D=17,680 units/yr, S=$150/order, H=$3.08/unit) gives Q*≈1,312 units ≈ 3.9 weeks of demand — consistent with the discrete result, though EOQ&#x27;s fixed-order-cost assumption doesn&#x27;t actually hold here (freight is a truckload-flat-rate step function), so the discrete comparison is the number to trust, not the formula. An 8-week interval would need ~64,000 lb — over one truckload — so freight cost per unit reverts upward there; the true minimum sits between 4 and roughly 6 weeks and needs one more discrete check before finalizing, not an extrapolation past the truckload capacity constraint.</p>
+<p>(b) saves $91,928/year over (a) — confirming the manager&#x27;s instinct directionally. But the same total-cost model applied one step further, to a 4-week interval, saves an <em>additional</em> $31,430/year over (b), for $123,358/year total, at a cost of only 432 more average units on hand than (b) ($1,330/year more carrying cost) — because the shipment is still one truckload (32,000 lb order at 4 weeks, under the ~44,000 lb legal GVW limit). A classic EOQ check (D=17,680 units/yr, S=$150/order, H=$3.08/unit) gives Q*≈1,312 units ≈ 3.9 weeks of demand — consistent with the discrete result, though EOQ&#x27;s fixed-order-cost assumption doesn&#x27;t actually hold here (freight is a truckload-flat-rate step function), so the discrete comparison is the number to trust, not the formula. An 8-week interval would need ~64,000 lb — over one truckload — so freight cost per unit reverts upward there; the true minimum sits between 4 and roughly 6 weeks and needs one more discrete check before finalizing, not an extrapolation past the truckload capacity constraint.</p>
 <p><strong>Deliverable (memo excerpt):</strong> &quot;Recommend moving Southeast DC replenishment from weekly LTL to a 4-week truckload cycle, saving $123,358/year in freight net of added carrying cost, vs. $91,928/year for the biweekly option already under discussion. Average inventory rises from 391 to 1,028 units (+$1,962/yr carrying cost) but stays within one truckload (32,000 of 44,000 lb capacity). Before implementing: confirm a 5- and 6-week interval don&#x27;t beat 4 weeks on the same model, and confirm Southeast DC has rack space for the larger average lot — the freight savings curve reverses once a cycle exceeds one truckload.&quot;</p>
 <h3>Going deeper</h3>
 <ul>
@@ -109,11 +112,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Edward A. Silver, David F. Pyke &amp; Douglas J. Thomas, *Inventory and Production Management in Supply Chains* (4th ed., CRC Press) — source for the safety-stock/reorder-point formulas (continuous and periodic review, combined demand and lead-time variance) used above.</li>
-<li>Sunil Chopra &amp; Peter Meindl, *Supply Chain Management: Strategy, Planning, and Operation* — source for EOQ, total-landed-cost framing for mode selection, and network-design/center-of-gravity treatment.</li>
-<li>Hau L. Lee, V. Padmanabhan &amp; Seungjin Whang, &quot;Information Distortion in a Supply Chain: The Bullwhip Effect,&quot; *Management Science*, 43(4), 1997 — source for the echelon-signal principle above.</li>
+<li>Edward A. Silver, David F. Pyke &amp; Douglas J. Thomas, <em>Inventory and Production Management in Supply Chains</em> (4th ed., CRC Press) — source for the safety-stock/reorder-point formulas (continuous and periodic review, combined demand and lead-time variance) used above.</li>
+<li>Sunil Chopra &amp; Peter Meindl, <em>Supply Chain Management: Strategy, Planning, and Operation</em> — source for EOQ, total-landed-cost framing for mode selection, and network-design/center-of-gravity treatment.</li>
+<li>Hau L. Lee, V. Padmanabhan &amp; Seungjin Whang, &quot;Information Distortion in a Supply Chain: The Bullwhip Effect,&quot; <em>Management Science</em>, 43(4), 1997 — source for the echelon-signal principle above.</li>
 <li>National Motor Freight Classification (NMFC) system, published by the National Motor Freight Traffic Association — source for density/class-based LTL pricing.</li>
-<li>CSCMP *State of Logistics Report* (annual) — source for freight-mode cost structure and general benchmark context; distributor inventory-turns ranges are a stated heuristic pending practitioner confirmation.</li>
+<li>CSCMP <em>State of Logistics Report</em> (annual) — source for freight-mode cost structure and general benchmark context; distributor inventory-turns ranges are a stated heuristic pending practitioner confirmation.</li>
 <li>No direct practitioner review yet — flag via PR if you can confirm or correct any number above.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/logistician/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

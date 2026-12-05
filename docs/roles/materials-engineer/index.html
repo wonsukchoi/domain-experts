@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Materials Engineer — Domain Experts</title>
 <meta name="description" content="Materials Engineer AI agent skill: engineering expertise for selecting an alloy or process for a design under a strength/weight/cost constraint.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Materials Engineer — Domain Experts">
 <meta property="og:description" content="Materials Engineer AI agent skill: engineering expertise for selecting an alloy or process for a design under a strength/weight/cost constraint.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Materials Engineer", "description": "Use when a task needs the judgment of a Materials Engineer \u2014 selecting an alloy or process for a design under a strength/weight/cost constraint, running a fatigue-life or mean-stress (Goodman/Gerber) calculation on a loaded component, doing root-cause fractography and fitness-for-service on a field failure, specifying a heat-treatment or hardenability callout for a given section size, or setting an inspection interval from a fracture-mechanics critical flaw size. Distinct from a materials-scientist (develops new materials and characterizes fundamental structure-property relationships in the lab) and a mechanical-engineer (takes material properties as a given input to size a structure) \u2014 this role owns the applied engineering questions of which material, which process, and why a specific part actually broke.", "url": "https://domainexperts.dev/roles/materials-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Materials Engineer", "item": "https://domainexperts.dev/roles/materials-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -118,13 +121,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Shigley/Budynas &amp; Nisbett, *Shigley&#x27;s Mechanical Engineering Design* — Marin equation surface/size/reliability factors, modified Goodman fatigue criterion, Peterson notch-sensitivity charts (source for the worked example&#x27;s Kt, q, and Marin factor values and forms).</li>
-<li>ASM International, *ASM Handbook Volume 1: Properties and Selection — Irons, Steels, and High-Performance Alloys* — AISI 4340 mechanical property data by heat-treat condition (source for the worked example&#x27;s Sut/Sy).</li>
+<li>Shigley/Budynas &amp; Nisbett, <em>Shigley&#x27;s Mechanical Engineering Design</em> — Marin equation surface/size/reliability factors, modified Goodman fatigue criterion, Peterson notch-sensitivity charts (source for the worked example&#x27;s Kt, q, and Marin factor values and forms).</li>
+<li>ASM International, <em>ASM Handbook Volume 1: Properties and Selection — Irons, Steels, and High-Performance Alloys</em> — AISI 4340 mechanical property data by heat-treat condition (source for the worked example&#x27;s Sut/Sy).</li>
 <li>ASTM E399-90 (and successors E1820) — plane-strain fracture toughness (KIC) and J-integral test methods.</li>
 <li>ASTM A255 / SAE J406 — standard end-quench (Jominy) hardenability test method.</li>
-<li>API 579-1/ASME FFS-1, *Fitness-For-Service* — assessment procedures for crack-like flaws in in-service equipment.</li>
-<li>M.F. Ashby, *Materials Selection in Mechanical Design* — performance-index method for material ranking under a stated load case and objective.</li>
-<li>Barsom &amp; Rolfe, *Fracture and Fatigue Control in Structures* — Paris-law crack-growth constants and fatigue crack propagation methodology.</li>
+<li>API 579-1/ASME FFS-1, <em>Fitness-For-Service</em> — assessment procedures for crack-like flaws in in-service equipment.</li>
+<li>M.F. Ashby, <em>Materials Selection in Mechanical Design</em> — performance-index method for material ranking under a stated load case and objective.</li>
+<li>Barsom &amp; Rolfe, <em>Fracture and Fatigue Control in Structures</em> — Paris-law crack-growth constants and fatigue crack propagation methodology.</li>
 <li>Numeric constants and thresholds (Marin factor forms, notch-sensitivity values, Paris-law constants) are the commonly published values for the cited standard/handbook — verify against the current edition and the specific alloy/temper before citing in a stamped calculation.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/materials-engineer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Power Distributor Dispatcher — Domain Experts</title>
 <meta name="description" content="Power Distributor Dispatcher AI agent skill: operations expertise for diagnosing a frequency or Area Control Error (ACE) deviation after a generation trip.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Power Distributor Dispatcher — Domain Experts">
 <meta property="og:description" content="Power Distributor Dispatcher AI agent skill: operations expertise for diagnosing a frequency or Area Control Error (ACE) deviation after a generation trip.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Power Distributor Dispatcher", "description": "Use when a task needs the judgment of a Power Distributor and Dispatcher \u2014 diagnosing a frequency or Area Control Error (ACE) deviation after a generation trip, deciding the escalation order from economic redispatch through emergency load shed, verifying N-1 contingency reserve is restored after an event, or distinguishing a real-power (frequency) problem from a reactive-power (voltage) problem.", "url": "https://domainexperts.dev/roles/power-distributor-dispatcher/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Power Distributor Dispatcher", "item": "https://domainexperts.dev/roles/power-distributor-dispatcher/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -64,7 +67,7 @@
 <ol>
 <li>Confirm any frequency or ACE deviation against a second telemetry source (state estimator, an adjacent balancing authority&#x27;s reading) before acting — a single bad PMU or metering point produces a false alarm indistinguishable from a real event at a glance.</li>
 <li>Classify the deviation: system-wide (frequency, wide-area ACE trend) versus local (a single bus voltage, a single line thermal limit, a single tie-line discrepancy) — the response playbook differs completely between the two.</li>
-<li>If the cause is a contingency (a generator or line trip), identify whether it was the balancing authority&#x27;s Most Severe Single Contingency — if so, contingency reserve is now fully engaged and the system is exposed to the *next* credible contingency until reserve is restored.</li>
+<li>If the cause is a contingency (a generator or line trip), identify whether it was the balancing authority&#x27;s Most Severe Single Contingency — if so, contingency reserve is now fully engaged and the system is exposed to the <em>next</em> credible contingency until reserve is restored.</li>
 <li>Apply the correction matched to the problem type: real-power/AGC and reserve dispatch for frequency and ACE; reactive-power/VAR support for voltage — never substitute one for the other.</li>
 <li>Escalate in order only as each prior step proves insufficient: AGC/regulation response → spinning reserve deployment → fast-start non-spin capacity → emergency energy purchase or import → voluntary load curtailment → automatic UFLS as the final, last-resort stage.</li>
 <li>Once ACE and frequency are restored to normal, separately verify contingency reserve has been rebuilt to the N-1 requirement before resuming unconstrained economic dispatch — do not treat ACE recovery as the end of the event.</li>
@@ -97,7 +100,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/power-distributor-dispatcher/references/vocabulary.md">references/vocabulary.md</a> — terms of art generalists misuse (ACE, frequency bias, N-1, and others).</li>
 </ul>
 <h3>Sources</h3>
-<p>NERC Reliability Standards: BAL-001 (Real Power Balancing Control Performance), BAL-002 (Disturbance Control Standard), PRC-006 (Automatic Underfrequency Load Shedding); NERC Glossary of Terms Used in NERC Reliability Standards (ACE, Most Severe Single Contingency, Reportable Balancing Contingency Event definitions); Wood, Wollenberg &amp; Sheblé, *Power Generation, Operation, and Control*; general knowledge of standard balancing-authority control-room practice.</p>
+<p>NERC Reliability Standards: BAL-001 (Real Power Balancing Control Performance), BAL-002 (Disturbance Control Standard), PRC-006 (Automatic Underfrequency Load Shedding); NERC Glossary of Terms Used in NERC Reliability Standards (ACE, Most Severe Single Contingency, Reportable Balancing Contingency Event definitions); Wood, Wollenberg &amp; Sheblé, <em>Power Generation, Operation, and Control</em>; general knowledge of standard balancing-authority control-room practice.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/power-distributor-dispatcher/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

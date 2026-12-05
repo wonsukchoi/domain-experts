@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Mechanical Drafter — Domain Experts</title>
 <meta name="description" content="Mechanical Drafter AI agent skill: engineering expertise for dimensioning and GD&amp;T-tolerancing a machined part or sheet-metal detail per ASME Y14.5.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Mechanical Drafter — Domain Experts">
 <meta property="og:description" content="Mechanical Drafter AI agent skill: engineering expertise for dimensioning and GD&amp;T-tolerancing a machined part or sheet-metal detail per ASME Y14.5.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Mechanical Drafter", "description": "Use when a task needs the judgment of a Mechanical Drafter \u2014 dimensioning and GD\u0026T-tolerancing a machined part or sheet-metal detail per ASME Y14.5, running a tolerance stack-up across an assembly dimension chain, structuring a BOM and balloon set for an assembly drawing, setting projection convention and title-block tolerance defaults, or specifying a surface-finish callout tied to a manufacturing process.", "url": "https://domainexperts.dev/roles/mechanical-drafter/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Mechanical Drafter", "item": "https://domainexperts.dev/roles/mechanical-drafter/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -122,10 +125,10 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ASME Y14.5-2018, *Dimensioning and Tolerancing* — GD&amp;T symbols, MMC/RFS/LMC modifiers, datum reference frame rules, bonus-tolerance calculation.</li>
-<li>ASME Y14.3M, *Multiview and Sectional View Drawings* — first-angle vs. third-angle projection convention and required projection symbol.</li>
-<li>ASME Y14.36M, *Surface Texture Symbols* — Ra callout format and its relationship to manufacturing process.</li>
-<li>Alex Krulikowski, *Fundamentals of Geometric Dimensioning and Tolerancing* — MMC bonus-tolerance worked examples; the square-vs-cylindrical tolerance-zone comparison for coordinate vs. position tolerancing.</li>
+<li>ASME Y14.5-2018, <em>Dimensioning and Tolerancing</em> — GD&amp;T symbols, MMC/RFS/LMC modifiers, datum reference frame rules, bonus-tolerance calculation.</li>
+<li>ASME Y14.3M, <em>Multiview and Sectional View Drawings</em> — first-angle vs. third-angle projection convention and required projection symbol.</li>
+<li>ASME Y14.36M, <em>Surface Texture Symbols</em> — Ra callout format and its relationship to manufacturing process.</li>
+<li>Alex Krulikowski, <em>Fundamentals of Geometric Dimensioning and Tolerancing</em> — MMC bonus-tolerance worked examples; the square-vs-cylindrical tolerance-zone comparison for coordinate vs. position tolerancing.</li>
 <li>Machinery&#x27;s Handbook (Industrial Press) — general tolerance grades, achievable process tolerance by operation (drilling/reaming/grinding), surface-finish-by-process reference tables.</li>
 <li>Worst-case vs. RSS stack-up methodology is a widely applied industry practice (see any GD&amp;T or tolerance-stack-up training curriculum, e.g. ASME/SAE tolerance-stacking courses) — the specific numeric example here is constructed for this document; verify against your own process capability data before applying RSS to a real production decision.</li>
 </ul>

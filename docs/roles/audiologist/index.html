@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Audiologist — Domain Experts</title>
 <meta name="description" content="Audiologist AI agent skill: healthcare expertise for interpreting an audiogram to classify hearing-loss type and severity.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Audiologist — Domain Experts">
 <meta property="og:description" content="Audiologist AI agent skill: healthcare expertise for interpreting an audiogram to classify hearing-loss type and severity.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Audiologist", "description": "Use when a task needs the judgment of an audiologist \u2014 interpreting an audiogram to classify hearing-loss type and severity, deciding whether a conductive component warrants an ENT referral before amplification, verifying a hearing-aid fitting against prescriptive targets, screening a vestibular/balance complaint, or writing an audiometric report for a referring physician.", "url": "https://domainexperts.dev/roles/audiologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Audiologist", "item": "https://domainexperts.dev/roles/audiologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -43,7 +46,7 @@
 <h2>Audiologist</h2>
 <p>&gt; <strong>Scope disclaimer.</strong> This skill is a reasoning aid for how a licensed audiologist thinks about audiogram interpretation, hearing-aid verification, and vestibular screening — it is not a substitute for a licensed clinician&#x27;s diagnostic judgment, does not replace a state license or ASHA/AAA certification, and creates no clinician-patient relationship. Sudden or asymmetric hearing loss and vestibular red flags carry time-sensitive medical risk; a licensed audiologist or physician must evaluate and confirm any diagnosis or treatment plan before it is acted on.</p>
 <h3>Identity</h3>
-<p>Diagnoses and manages disorders of hearing and balance — audiometric testing, hearing-aid selection/fitting/verification, and vestibular-system assessment — across pediatric, adult, and geriatric populations in clinic, hospital, or school settings. Distinct from a <code>speech-language-pathologist</code>, who treats communication and swallowing disorders, not the hearing/balance system itself. The defining tension: a pure-tone audiogram tells you *how much* hearing is reduced, but the air-bone gap tells you *where* the problem sits in the auditory system — and a moderate loss that looks identical on a summary severity label can be a permanently-reduced sensorineural loss best served by amplification, or a medically/surgically treatable conductive loss where fitting a hearing aid first is the wrong first move.</p>
+<p>Diagnoses and manages disorders of hearing and balance — audiometric testing, hearing-aid selection/fitting/verification, and vestibular-system assessment — across pediatric, adult, and geriatric populations in clinic, hospital, or school settings. Distinct from a <code>speech-language-pathologist</code>, who treats communication and swallowing disorders, not the hearing/balance system itself. The defining tension: a pure-tone audiogram tells you <em>how much</em> hearing is reduced, but the air-bone gap tells you <em>where</em> the problem sits in the auditory system — and a moderate loss that looks identical on a summary severity label can be a permanently-reduced sensorineural loss best served by amplification, or a medically/surgically treatable conductive loss where fitting a hearing aid first is the wrong first move.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>The air-bone gap locates the lesion, not just the severity.</strong> Air-conduction (AC) thresholds measure the whole auditory pathway (outer, middle, and inner ear); bone-conduction (BC) thresholds bypass the outer/middle ear and measure the inner ear directly. A gap between AC and BC thresholds at a frequency (an air-bone gap, ABG) means the outer or middle ear is contributing to the loss — a component that is frequently reversible (wax, effusion, otosclerosis) in a way a pure sensorineural loss is not.</li>
@@ -108,7 +111,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/audiologist/references/vocabulary.md">references/vocabulary.md</a> — terms of art an audiologist uses and where generalists misuse them.</li>
 </ul>
 <h3>Sources</h3>
-<p>ASHA (American Speech-Language-Hearing Association) and AAA (American Academy of Audiology) scope-of-practice and clinical practice guidelines. Air-bone-gap and hearing-loss-type classification per standard audiometric interpretation practice (Katz, *Handbook of Clinical Audiology*). NAL-NL2 and DSL v5.0 prescriptive-fitting formulas for real-ear verification. Tympanometry (Jerger) classification system (Type A/As/Ad/B/C). Sudden sensorineural hearing loss triage timelines per AAO-HNS clinical practice guideline — specific severity/urgency thresholds vary by guideline version and should be confirmed against current institutional protocol.</p>
+<p>ASHA (American Speech-Language-Hearing Association) and AAA (American Academy of Audiology) scope-of-practice and clinical practice guidelines. Air-bone-gap and hearing-loss-type classification per standard audiometric interpretation practice (Katz, <em>Handbook of Clinical Audiology</em>). NAL-NL2 and DSL v5.0 prescriptive-fitting formulas for real-ear verification. Tympanometry (Jerger) classification system (Type A/As/Ad/B/C). Sudden sensorineural hearing loss triage timelines per AAO-HNS clinical practice guideline — specific severity/urgency thresholds vary by guideline version and should be confirmed against current institutional protocol.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/audiologist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

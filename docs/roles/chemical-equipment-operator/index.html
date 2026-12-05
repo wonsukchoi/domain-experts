@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Chemical Equipment Operator — Domain Experts</title>
 <meta name="description" content="Chemical Equipment Operator AI agent skill: operations expertise for deciding whether to continue or stop a reagent addition when reactor temperature.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Chemical Equipment Operator — Domain Experts">
 <meta property="og:description" content="Chemical Equipment Operator AI agent skill: operations expertise for deciding whether to continue or stop a reagent addition when reactor temperature.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Chemical Equipment Operator", "description": "Use when a task needs the judgment of a Chemical Equipment Operator/Tender \u2014 deciding whether to continue or stop a reagent addition when reactor temperature exceeds its expected range, evaluating a batch record deviation's actual chemical consequence before release, following lockout/tagout before servicing equipment that processed a hazardous chemical, or verifying secondary containment readiness.", "url": "https://domainexperts.dev/roles/chemical-equipment-operator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Chemical Equipment Operator", "item": "https://domainexperts.dev/roles/chemical-equipment-operator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -86,7 +89,7 @@
 <p>A batch reactor charges Reagent A (200 kg total) into 500L of solvent over a planned 90 minutes (2.22 kg/min average rate), an exothermic addition with reactor temperature specified to stay ≤45°C, matched to the cooling jacket&#x27;s demonstrated capacity at that addition rate.</p>
 <p>At t=40 minutes, 100 kg has been added (on pace) with reactor temperature at 44°C — within spec. By t=45 minutes, cumulative addition reaches 112 kg, but reactor temperature has risen to <strong>48°C — 3°C over the 45°C limit</strong>, not a stable elevated reading but an active excursion.</p>
 <p><strong>Naive read:</strong> with 112 kg (56%) already added and only 88 kg remaining, the operator continues addition per the original 90-minute schedule, assuming the temperature will stabilize on its own since the batch is &quot;almost done,&quot; planning only to adjust cooling in parallel.</p>
-<p><strong>Expert approach:</strong> a temperature excursion appearing *after* the reaction had been running within spec is the specific signature of heat generation beginning to outpace cooling capacity — the leading indicator of thermal runaway risk, not a value to tolerate because most of the addition is complete. Addition is stopped immediately at t=45 minutes (112 kg added, 88 kg remaining), cooling is increased (jacket coolant setpoint lowered, agitation increased for heat transfer), and temperature is monitored until it peaks and begins declining — confirmed under control when it peaks at 49.5°C at t=48 minutes and falls back to 44°C by t=55 minutes.</p>
+<p><strong>Expert approach:</strong> a temperature excursion appearing <em>after</em> the reaction had been running within spec is the specific signature of heat generation beginning to outpace cooling capacity — the leading indicator of thermal runaway risk, not a value to tolerate because most of the addition is complete. Addition is stopped immediately at t=45 minutes (112 kg added, 88 kg remaining), cooling is increased (jacket coolant setpoint lowered, agitation increased for heat transfer), and temperature is monitored until it peaks and begins declining — confirmed under control when it peaks at 49.5°C at t=48 minutes and falls back to 44°C by t=55 minutes.</p>
 <p>Addition resumes at a reduced rate: the remaining 88 kg is added over 55 minutes instead of the originally-remaining ~40 minutes, a rate of <strong>1.6 kg/min</strong> — comfortably below the 2.22 kg/min rate that triggered the excursion, staying within the cooling system&#x27;s demonstrated margin. Total batch time extends from the planned 90 minutes to roughly 110 minutes (a 22% extension), but the batch completes without a thermal runaway event.</p>
 <p><strong>Deliverable (batch record deviation entry):</strong></p>
 <p>&gt; Batch #6604, Reagent A addition. Planned: 200 kg / 90 min (2.22 kg/min), temp ≤45°C. Deviation: at t=45 min (112 kg added), temp reached 48°C (3°C over limit) — active excursion, not stable elevated reading. Action: addition STOPPED (not continued per schedule); cooling increased. Temp peaked 49.5°C at t=48 min, returned to 44°C by t=55 min. Addition resumed at reduced rate (1.6 kg/min vs. original 2.22 kg/min) for remaining 88 kg. Batch completed t=110 min (vs. planned 90 min). No runaway event. Batch sample submitted for full impurity-profile analysis given the temperature excursion before release disposition.</p>

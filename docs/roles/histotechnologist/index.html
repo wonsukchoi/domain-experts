@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Histotechnologist — Domain Experts</title>
 <meta name="description" content="Histotechnologist AI agent skill: healthcare expertise for deciding a fixation.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Histotechnologist — Domain Experts">
 <meta property="og:description" content="Histotechnologist AI agent skill: healthcare expertise for deciding a fixation.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Histotechnologist", "description": "Use when a task needs the judgment of a Histotechnologist \u2014 deciding a fixation, processing, or decalcification protocol for a specimen, troubleshooting a microtomy or staining artifact, triaging turnaround-time pressure against tissue-conservation for future testing, or reconciling a block/slide identity or floater problem before sign-out.", "url": "https://domainexperts.dev/roles/histotechnologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Histotechnologist", "item": "https://domainexperts.dev/roles/histotechnologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -107,11 +110,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Freida L. Carson &amp; Christa Hladik, *Histotechnology: A Self-Instructional Text*, 4th ed. (ASCP Press, 2015) — the NSH/ASCP standard training text for processing, embedding, microtomy, and staining protocols cited throughout.</li>
-<li>John D. Bancroft &amp; Christopher Layton (eds.), *Bancroft&#x27;s Theory and Practice of Histological Techniques*, 8th ed. (Elsevier, 2019) — reference for fixation chemistry, decalcification methods, and artifact causes.</li>
-<li>Wolff AC, et al., &quot;Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: ASCO/CAP Clinical Practice Guideline Focused Update,&quot; *Journal of Clinical Oncology*, 2018 — source of the 6-72 hour fixation-window requirement used in the worked example.</li>
-<li>Allison KH, et al., &quot;Estrogen and Progesterone Receptor Testing in Breast Cancer: ASCO/CAP Guideline Update,&quot; *Archives of Pathology &amp; Laboratory Medicine*, 2020 — companion guideline for ER/PR fixation-time documentation.</li>
-<li>Gephardt GN, Zarbo RJ, &quot;Extraneous Tissue in Surgical Pathology: A College of American Pathologists Q-Probes Study of 275 Laboratories,&quot; *Archives of Pathology &amp; Laboratory Medicine*, 1996 — source for floater/contamination rate framing.</li>
+<li>Freida L. Carson &amp; Christa Hladik, <em>Histotechnology: A Self-Instructional Text</em>, 4th ed. (ASCP Press, 2015) — the NSH/ASCP standard training text for processing, embedding, microtomy, and staining protocols cited throughout.</li>
+<li>John D. Bancroft &amp; Christopher Layton (eds.), <em>Bancroft&#x27;s Theory and Practice of Histological Techniques</em>, 8th ed. (Elsevier, 2019) — reference for fixation chemistry, decalcification methods, and artifact causes.</li>
+<li>Wolff AC, et al., &quot;Human Epidermal Growth Factor Receptor 2 Testing in Breast Cancer: ASCO/CAP Clinical Practice Guideline Focused Update,&quot; <em>Journal of Clinical Oncology</em>, 2018 — source of the 6-72 hour fixation-window requirement used in the worked example.</li>
+<li>Allison KH, et al., &quot;Estrogen and Progesterone Receptor Testing in Breast Cancer: ASCO/CAP Guideline Update,&quot; <em>Archives of Pathology &amp; Laboratory Medicine</em>, 2020 — companion guideline for ER/PR fixation-time documentation.</li>
+<li>Gephardt GN, Zarbo RJ, &quot;Extraneous Tissue in Surgical Pathology: A College of American Pathologists Q-Probes Study of 275 Laboratories,&quot; <em>Archives of Pathology &amp; Laboratory Medicine</em>, 1996 — source for floater/contamination rate framing.</li>
 <li>College of American Pathologists (CAP), Laboratory Accreditation Program, Anatomic Pathology Checklist (current edition) — turnaround-time, block/slide reconciliation, and QC documentation requirements.</li>
 <li>CLIA regulations, 42 CFR §493.1451 — personnel competency assessment requirements referenced in the QC framing.</li>
 <li>National Society for Histotechnology (NSH) — HistoQIP proficiency testing program and competency-assessment guidance.</li>

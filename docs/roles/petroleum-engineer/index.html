@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Petroleum Engineer — Domain Experts</title>
 <meta name="description" content="Petroleum Engineer AI agent skill: engineering expertise for fitting and correcting a decline curve to estimate EUR and book reserves.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Petroleum Engineer — Domain Experts">
 <meta property="og:description" content="Petroleum Engineer AI agent skill: engineering expertise for fitting and correcting a decline curve to estimate EUR and book reserves.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Petroleum Engineer", "description": "Use when a task needs the judgment of a Petroleum Engineer \u2014 fitting and correcting a decline curve to estimate EUR and book reserves, running a material balance check against a volumetric OOIP/OGIP estimate, sizing a well's producing rate with nodal analysis (IPR x VLP intersection), checking a casing or tubing string's burst/collapse design factor against a load case, evaluating a waterflood's voidage replacement ratio, or classifying reserves under SPE-PRMS/SEC categories for a reserves report.", "url": "https://domainexperts.dev/roles/petroleum-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Petroleum Engineer", "item": "https://domainexperts.dev/roles/petroleum-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -115,14 +118,14 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Arps, J.J., &quot;Analysis of Decline Curves,&quot; *Transactions of the AIME*, 1945 — the original hyperbolic/exponential/harmonic decline equations.</li>
+<li>Arps, J.J., &quot;Analysis of Decline Curves,&quot; <em>Transactions of the AIME</em>, 1945 — the original hyperbolic/exponential/harmonic decline equations.</li>
 <li>Lee, W.J. and Sidle, R., &quot;Gas-Reserves Estimation in Resource Plays,&quot; SPE 130102, 2010 — the terminal (minimum) decline rate correction for hyperbolic decline in unconventional reservoirs.</li>
-<li>Vogel, J.V., &quot;Inflow Performance Relationships for Solution-Gas Drive Wells,&quot; *JPT*, 1968 — the Vogel IPR equation and its below-bubble-point applicability.</li>
-<li>Society of Petroleum Engineers, *Petroleum Resources Management System (SPE-PRMS)*, 2018 revision — reserves/resources category definitions and probability thresholds.</li>
+<li>Vogel, J.V., &quot;Inflow Performance Relationships for Solution-Gas Drive Wells,&quot; <em>JPT</em>, 1968 — the Vogel IPR equation and its below-bubble-point applicability.</li>
+<li>Society of Petroleum Engineers, <em>Petroleum Resources Management System (SPE-PRMS)</em>, 2018 revision — reserves/resources category definitions and probability thresholds.</li>
 <li>U.S. SEC, Regulation S-K Item 1200 (Subpart 1200) — reserves definitions, reasonable-certainty standard, and the trailing 12-month first-day-of-month pricing rule for filed reserves.</li>
 <li>API Technical Report 5C3 / ISO 10400 — casing and tubing performance property calculations (burst, collapse, joint strength) and the triaxial (von Mises) combined-loading method.</li>
-<li>Craft, B.C. and Hawkins, M.F. (rev. Terry, R.E.), *Applied Petroleum Reservoir Engineering* — material balance equations (P/Z method, generalized MBE with aquifer influx).</li>
-<li>Lake, L.W. (ed.), *Petroleum Engineering Handbook*, SPE — nodal analysis, artificial lift selection, and waterflood voidage replacement methodology.</li>
+<li>Craft, B.C. and Hawkins, M.F. (rev. Terry, R.E.), <em>Applied Petroleum Reservoir Engineering</em> — material balance equations (P/Z method, generalized MBE with aquifer influx).</li>
+<li>Lake, L.W. (ed.), <em>Petroleum Engineering Handbook</em>, SPE — nodal analysis, artificial lift selection, and waterflood voidage replacement methodology.</li>
 <li>Numeric thresholds not tied to a named source above (terminal decline Dmin range, casing design factor conventions) are commonly applied industry heuristics — verify against the specific operator&#x27;s or basin&#x27;s documented standard before citing.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/petroleum-engineer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

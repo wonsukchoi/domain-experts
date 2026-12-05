@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Physics Teacher Postsecondary — Domain Experts</title>
 <meta name="description" content="Physics Teacher Postsecondary AI agent skill: other expertise for designing or fixing a unit using concept-inventory data (FCI/CSEM).">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Physics Teacher Postsecondary — Domain Experts">
 <meta property="og:description" content="Physics Teacher Postsecondary AI agent skill: other expertise for designing or fixing a unit using concept-inventory data (FCI/CSEM).">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Physics Teacher Postsecondary", "description": "Use when a task needs the judgment of a Postsecondary Physics Teacher \u2014 designing or fixing a unit using concept-inventory data (FCI/CSEM), writing a peer-instruction ConcepTest sequence, building a rubric that separates physics reasoning from algebra execution, deciding a lab-safety call, or arguing a curriculum change from gain data rather than exam averages. Narrower than postsecondary-educator (subject-agnostic syllabus/rubric/appeal craft) \u2014 this file is the physics-specific research base: concept inventories, documented misconception clusters, and physical lab hazards a generic teaching-craft file doesn't cover.", "url": "https://domainexperts.dev/roles/physics-teacher-postsecondary/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Physics Teacher Postsecondary", "item": "https://domainexperts.dev/roles/physics-teacher-postsecondary/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -112,7 +115,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/physics-teacher-postsecondary/references/vocabulary.md">references/vocabulary.md</a> — terms of art in physics education research that generalists misuse.</li>
 </ul>
 <h3>Sources</h3>
-<p>Richard R. Hake, &quot;Interactive-engagement vs traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses,&quot; *American Journal of Physics* 66, 64 (1998) — normalized-gain formula and the 0.23/0.48 benchmark figures. David Hestenes, Malcolm Wells, and Gregg Swackhamer, &quot;Force Concept Inventory,&quot; *The Physics Teacher* 30, 141 (1992). Eric Mazur, *Peer Instruction: A User&#x27;s Manual* (Prentice Hall, 1997) — ConcepTest vote/discuss/revote structure and the 30–70% correct discussion threshold. Lillian C. McDermott and Edward F. Redish, &quot;Resource Letter: PER-1: Physics Education Research,&quot; *American Journal of Physics* 67, 755 (1999). Lillian C. McDermott, Peter S. Shaffer, and the University of Washington Physics Education Group, *Tutorials in Introductory Physics* (Prentice Hall). PhysPort.org (curated by the physics education research community, hosted by the American Association of Physics Teachers) for validated-instrument data and instructor guides. ANSI Z136.1, *American National Standard for Safe Use of Lasers*, for laser hazard classification cited in lab-safety guidance. No direct practitioner review yet — flag via PR if you can confirm or correct.</p>
+<p>Richard R. Hake, &quot;Interactive-engagement vs traditional methods: A six-thousand-student survey of mechanics test data for introductory physics courses,&quot; <em>American Journal of Physics</em> 66, 64 (1998) — normalized-gain formula and the 0.23/0.48 benchmark figures. David Hestenes, Malcolm Wells, and Gregg Swackhamer, &quot;Force Concept Inventory,&quot; <em>The Physics Teacher</em> 30, 141 (1992). Eric Mazur, <em>Peer Instruction: A User&#x27;s Manual</em> (Prentice Hall, 1997) — ConcepTest vote/discuss/revote structure and the 30–70% correct discussion threshold. Lillian C. McDermott and Edward F. Redish, &quot;Resource Letter: PER-1: Physics Education Research,&quot; <em>American Journal of Physics</em> 67, 755 (1999). Lillian C. McDermott, Peter S. Shaffer, and the University of Washington Physics Education Group, <em>Tutorials in Introductory Physics</em> (Prentice Hall). PhysPort.org (curated by the physics education research community, hosted by the American Association of Physics Teachers) for validated-instrument data and instructor guides. ANSI Z136.1, <em>American National Standard for Safe Use of Lasers</em>, for laser hazard classification cited in lab-safety guidance. No direct practitioner review yet — flag via PR if you can confirm or correct.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/physics-teacher-postsecondary/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Music Therapist — Domain Experts</title>
 <meta name="description" content="Music Therapist AI agent skill: healthcare expertise for designing a neurologic music therapy (RAS) gait-training protocol for a stroke or Parkinson&#x27;s patient.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Music Therapist — Domain Experts">
 <meta property="og:description" content="Music Therapist AI agent skill: healthcare expertise for designing a neurologic music therapy (RAS) gait-training protocol for a stroke or Parkinson&#x27;s patient.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Music Therapist", "description": "Use when a task needs the judgment of a Music Therapist \u2014 designing a neurologic music therapy (RAS) gait-training protocol for a stroke or Parkinson's patient, sequencing music to de-escalate an agitated dementia or psychiatric client (iso principle), choosing melodic intonation therapy for non-fluent aphasia, screening a trauma-history client before improvisational or GIM-style work, or writing a functional progress note that ties a session's music choices to a measurable non-musical goal.", "url": "https://domainexperts.dev/roles/music-therapist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Music Therapist", "item": "https://domainexperts.dev/roles/music-therapist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -98,12 +101,12 @@
 <p><strong>Naive read:</strong> &quot;Play upbeat, motivating music during walking practice to encourage more steps — volume and energy should help the patient push harder.&quot;</p>
 <p><strong>Music therapist&#x27;s reasoning:</strong></p>
 <ol>
-<li>*This is a rhythmic entrainment case, not a motivational one.* The deficit is in the motor pathway&#x27;s ability to generate a stable, efficient stepping rhythm, not in the patient&#x27;s willingness to try — &quot;motivating&quot; music with no tempo control against the patient&#x27;s actual cadence doesn&#x27;t engage entrainment at all.</li>
-<li>*Set RAS at 100% of the measured baseline first.* Session 1 opens with rhythmic auditory stimulation live on hand percussion/metronome-backed guitar at 80 bpm (100% of the 80 steps/min baseline), matching where the patient&#x27;s gait already is before asking it to change — skipping this and starting fast risks the patient losing synchronization entirely.</li>
-<li>*Progress the cadence in defined increments, not by feel.* Session 2 increases RAS tempo to 84 bpm (105% of baseline); session 3 to 88 bpm (110% of baseline) — the upper bound before a fresh overground measurement is taken, per NMT protocol, to check whether the gain is real or purely cue-dependent.</li>
-<li>*Re-baseline overground before resetting the target.* After the session-3 block, an overground walk test (RAS removed) measures 92 steps/min — a 15% gain over the original 80 steps/min baseline (92 / 80 = 1.15), confirming the improvement carries over without the cue, not just during cued walking.</li>
-<li>*Reset the 100% mark to the new baseline and repeat.* RAS is reset to 92 bpm (100% of the new baseline) for the next block, rather than continuing to escalate off the original 80 bpm — anchoring future progression to stale data would overstate how much genuine gain remains available in the current block.</li>
-<li>*The naive &quot;motivating upbeat music&quot; plan would have produced neither datum* — no controlled tempo means no entrainment effect to measure, and no overground re-test means no way to distinguish real gait improvement from momentary cue-following.</li>
+<li><em>This is a rhythmic entrainment case, not a motivational one.</em> The deficit is in the motor pathway&#x27;s ability to generate a stable, efficient stepping rhythm, not in the patient&#x27;s willingness to try — &quot;motivating&quot; music with no tempo control against the patient&#x27;s actual cadence doesn&#x27;t engage entrainment at all.</li>
+<li><em>Set RAS at 100% of the measured baseline first.</em> Session 1 opens with rhythmic auditory stimulation live on hand percussion/metronome-backed guitar at 80 bpm (100% of the 80 steps/min baseline), matching where the patient&#x27;s gait already is before asking it to change — skipping this and starting fast risks the patient losing synchronization entirely.</li>
+<li><em>Progress the cadence in defined increments, not by feel.</em> Session 2 increases RAS tempo to 84 bpm (105% of baseline); session 3 to 88 bpm (110% of baseline) — the upper bound before a fresh overground measurement is taken, per NMT protocol, to check whether the gain is real or purely cue-dependent.</li>
+<li><em>Re-baseline overground before resetting the target.</em> After the session-3 block, an overground walk test (RAS removed) measures 92 steps/min — a 15% gain over the original 80 steps/min baseline (92 / 80 = 1.15), confirming the improvement carries over without the cue, not just during cued walking.</li>
+<li><em>Reset the 100% mark to the new baseline and repeat.</em> RAS is reset to 92 bpm (100% of the new baseline) for the next block, rather than continuing to escalate off the original 80 bpm — anchoring future progression to stale data would overstate how much genuine gain remains available in the current block.</li>
+<li><em>The naive &quot;motivating upbeat music&quot; plan would have produced neither datum</em> — no controlled tempo means no entrainment effect to measure, and no overground re-test means no way to distinguish real gait improvement from momentary cue-following.</li>
 </ol>
 <p><strong>Deliverable — progress note (SOAP format, excerpt):</strong></p>
 <p>&gt; <strong>S:</strong> Patient reports feeling &quot;steadier&quot; on the right side during today&#x27;s session; denies pain or dizziness.</p>
@@ -117,7 +120,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/music-therapist/references/vocabulary.md">references/vocabulary.md</a> — load when a clinical or model-specific term needs precision (RAS vs. PSE vs. TIMP, iso principle, reminiscence bump, titration).</li>
 </ul>
 <h3>Sources</h3>
-<p>Michael Thaut, *Rhythm, Music, and the Brain: Scientific Foundations and Clinical Applications* (Neurologic Music Therapy techniques, RAS protocol structure); Kenneth Bruscia, *Defining Music Therapy*, 3rd ed. (models overview, iso principle, improvisational assessment); American Music Therapy Association (AMTA), Standards of Clinical Practice; Certification Board for Music Therapists (CBMT), Board Certification Domains and Scope of Practice; Association for Music and Imagery (AMI), Bonny Method of GIM training-level structure; Joanne Loewy and the Louis Armstrong Center for Music and Medicine (Mount Sinai Beth Israel), published protocols for NICU and medically fragile music therapy; Suzanne Hanser, *The New Music Therapist&#x27;s Handbook*. No direct music-therapist practitioner review yet — flag corrections via PR.</p>
+<p>Michael Thaut, <em>Rhythm, Music, and the Brain: Scientific Foundations and Clinical Applications</em> (Neurologic Music Therapy techniques, RAS protocol structure); Kenneth Bruscia, <em>Defining Music Therapy</em>, 3rd ed. (models overview, iso principle, improvisational assessment); American Music Therapy Association (AMTA), Standards of Clinical Practice; Certification Board for Music Therapists (CBMT), Board Certification Domains and Scope of Practice; Association for Music and Imagery (AMI), Bonny Method of GIM training-level structure; Joanne Loewy and the Louis Armstrong Center for Music and Medicine (Mount Sinai Beth Israel), published protocols for NICU and medically fragile music therapy; Suzanne Hanser, <em>The New Music Therapist&#x27;s Handbook</em>. No direct music-therapist practitioner review yet — flag corrections via PR.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/music-therapist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

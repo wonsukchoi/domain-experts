@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Shampoo Technician — Domain Experts</title>
 <meta name="description" content="Shampoo Technician AI agent skill: other expertise for choosing a shampoo/cycle before a color.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Shampoo Technician — Domain Experts">
 <meta property="og:description" content="Shampoo Technician AI agent skill: other expertise for choosing a shampoo/cycle before a color.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Shampoo Technician", "description": "Use when a task needs the judgment of a salon shampoo technician \u2014 choosing a shampoo/cycle before a color, perm, or lightening service, setting water temperature and rinse sequence for a sensitive or processed scalp, reading a scalp condition at the bowl and deciding whether to flag it to the stylist, or diagnosing why a downstream chemical service came out uneven.", "url": "https://domainexperts.dev/roles/shampoo-technician/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Shampoo Technician", "item": "https://domainexperts.dev/roles/shampoo-technician/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -98,7 +101,7 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>*Milady Standard Cosmetology* (Milady/Cengage) — the standard licensing-school textbook; chapters on shampooing, rinsing and conditioning, draping, and trichology/scalp fundamentals cover the pH, cuticle, and buildup mechanics used throughout this file.</li>
+<li><em>Milady Standard Cosmetology</em> (Milady/Cengage) — the standard licensing-school textbook; chapters on shampooing, rinsing and conditioning, draping, and trichology/scalp fundamentals cover the pH, cuticle, and buildup mechanics used throughout this file.</li>
 <li>OSHA general ergonomics program guidance (neutral joint position, using larger muscle groups over repeated small ones) — basis for the wrist-vs-shoulder/hip massage-technique heuristic in repetitive personal-care work.</li>
 <li>Professional Beauty Association (PBA) — industry data on support-staff compensation structures (hourly-plus-tip norms for shampoo/assistant roles) referenced in the identity section.</li>
 <li>Malibu C and comparable chelating-treatment product lines — widely used in professional salons specifically to remove chlorine and hard-water mineral buildup before color services; named as the class of product the chelating heuristic refers to.</li>

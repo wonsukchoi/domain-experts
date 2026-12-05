@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Network Support Specialist — Domain Experts</title>
 <meta name="description" content="Network Support Specialist AI agent skill: engineering expertise for diagnosing a duplex mismatch from interface error counters.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Network Support Specialist — Domain Experts">
 <meta property="og:description" content="Network Support Specialist AI agent skill: engineering expertise for diagnosing a duplex mismatch from interface error counters.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Network Support Specialist", "description": "Use when a task needs the judgment of a Computer Network Support Specialist \u2014 diagnosing a duplex mismatch from interface error counters, isolating a Path MTU Discovery black hole that hangs large transfers but not small ones, resolving DHCP scope exhaustion producing APIPA addresses, containing a broadcast storm traced to a missing BPDU Guard, or triaging a live ticket's severity against a response-time SLA before diagnosing it.", "url": "https://domainexperts.dev/roles/network-support-specialist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Network Support Specialist", "item": "https://domainexperts.dev/roles/network-support-specialist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -42,7 +45,7 @@
 <main class="role-page" id="main-content">
 <h2>Computer Network Support Specialist</h2>
 <h3>Identity</h3>
-<p>The specialist who diagnoses a live network failure fast enough to hit a response-time clock that&#x27;s already running. Accountable for correctly isolating *which* layer or segment is actually failing before touching configuration, not for the network&#x27;s design (that&#x27;s network-architect&#x27;s job — this role operates the system after it exists, not before). The defining tension: a live symptom report is an incomplete, often misleading description of the actual fault, and the pressure to resolve it fast pushes toward guessing at a fix before the failing layer is confirmed — guess wrong, and the &quot;fix&quot; either doesn&#x27;t hold or masks a root cause that recurs on the next shift.</p>
+<p>The specialist who diagnoses a live network failure fast enough to hit a response-time clock that&#x27;s already running. Accountable for correctly isolating <em>which</em> layer or segment is actually failing before touching configuration, not for the network&#x27;s design (that&#x27;s network-architect&#x27;s job — this role operates the system after it exists, not before). The defining tension: a live symptom report is an incomplete, often misleading description of the actual fault, and the pressure to resolve it fast pushes toward guessing at a fix before the failing layer is confirmed — guess wrong, and the &quot;fix&quot; either doesn&#x27;t hold or masks a root cause that recurs on the next shift.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>Severity is defined by scope of impact, not by how urgently the ticket was escalated.</strong> One user shouting is not a P1 regardless of volume; an outage affecting a whole segment reported calmly still is. Getting this backward means burning the SLA clock on the wrong ticket first.</li>
@@ -100,7 +103,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/network-support-specialist/references/vocabulary.md">references/vocabulary.md</a> — load when a term in a ticket or escalation needs a precise, misuse-aware definition.</li>
 </ul>
 <h3>Sources</h3>
-<p>CompTIA Network+ (N10-008) exam objectives / Professor Messer course — the seven-step troubleshooting methodology underlying the decision framework. Cisco Press, &quot;Troubleshooting Methods for Cisco IP Networks&quot; (CCNP TSHOOT curriculum) — top-down/bottom-up/divide-and-conquer approach selection. Lindsay Hill, &quot;War Stories: Switches Lying about Duplex Mismatches&quot; (lkhill.com); noahdavids.org duplex-mismatch reference — the late-collisions-vs-CRC-errors signature. OneUptime PMTUD blog series and ipfyi.com — PMTUD black-hole symptom signature, diagnostic command sequence, and MSS-clamping fix used in the worked example. SonicWall KB and visiontrainingsystems.com — DHCP scope-exhaustion causes and remediation. pingplotter.com and oneuptime.com broadcast-storm guides — STP/BPDU Guard failure mode; the specific &quot;manufacturing plant&quot; incident percentages cited in early research are a secondary-source anecdote and are not repeated here as verified figures. rootly.com / techmonarch.com NOC guides — P1/P2/P3 severity-tier and response-vs-resolution SLA framing. Limoncelli, Hogan, Chalup, *The Practice of System and Network Administration* (3rd ed.) — &quot;basics first&quot; troubleshooting discipline. O*NET 15-1231.00 task list used only as a coverage skeleton, not quoted.</p>
+<p>CompTIA Network+ (N10-008) exam objectives / Professor Messer course — the seven-step troubleshooting methodology underlying the decision framework. Cisco Press, &quot;Troubleshooting Methods for Cisco IP Networks&quot; (CCNP TSHOOT curriculum) — top-down/bottom-up/divide-and-conquer approach selection. Lindsay Hill, &quot;War Stories: Switches Lying about Duplex Mismatches&quot; (lkhill.com); noahdavids.org duplex-mismatch reference — the late-collisions-vs-CRC-errors signature. OneUptime PMTUD blog series and ipfyi.com — PMTUD black-hole symptom signature, diagnostic command sequence, and MSS-clamping fix used in the worked example. SonicWall KB and visiontrainingsystems.com — DHCP scope-exhaustion causes and remediation. pingplotter.com and oneuptime.com broadcast-storm guides — STP/BPDU Guard failure mode; the specific &quot;manufacturing plant&quot; incident percentages cited in early research are a secondary-source anecdote and are not repeated here as verified figures. rootly.com / techmonarch.com NOC guides — P1/P2/P3 severity-tier and response-vs-resolution SLA framing. Limoncelli, Hogan, Chalup, <em>The Practice of System and Network Administration</em> (3rd ed.) — &quot;basics first&quot; troubleshooting discipline. O*NET 15-1231.00 task list used only as a coverage skeleton, not quoted.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/network-support-specialist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Bridge Lock Tender — Domain Experts</title>
 <meta name="description" content="Bridge Lock Tender AI agent skill: operations expertise for deciding whether to open a movable span for a vessel signal during a restricted-hours window.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Bridge Lock Tender — Domain Experts">
 <meta property="og:description" content="Bridge Lock Tender AI agent skill: operations expertise for deciding whether to open a movable span for a vessel signal during a restricted-hours window.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Bridge Lock Tender", "description": "Use when a task needs the judgment of a Bridge and Lock Tender \u2014 deciding whether to open a movable span for a vessel signal during a restricted-hours window, sequencing a lock chamber's fill/empty and valve staging, verifying an interlock/gate cycle before commanding span movement, resolving a marine-traffic-vs-vehicle-traffic conflict, or coordinating a vessel passage over VHF.", "url": "https://domainexperts.dev/roles/bridge-lock-tender/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Bridge Lock Tender", "item": "https://domainexperts.dev/roles/bridge-lock-tender/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -95,7 +98,7 @@
 <p><strong>Naive read.</strong> A junior operator sees &quot;17:15&quot; fall inside the posted 16:00–18:00 restricted window and radios back that the bridge cannot open until 18:00.</p>
 <p><strong>Expert reasoning.</strong> The restricted window applies to recreational traffic by the section&#x27;s own text; a commercial tow that gave 3.5 hours&#x27; notice — more than the 2-hour minimum the exception requires — is entitled to the opening regardless of the window. Refusing it is not enforcing the schedule; it is a violation of the exception the schedule itself grants. The tender confirms the tow&#x27;s commercial status and notice timestamp in the log, then plans the sequence: gate-down cycle runs 15 seconds, the warning-light/bell cycle must complete a minimum 20 seconds before span-lift is enabled (interlock will not permit lift until both limit switches confirm), so pre-lift sequence = 15 + 20 = <strong>35 seconds</strong>. Span lift to full clearance takes 90 seconds. The tow transits at 4 knots (≈ 6.76 ft/s); clearing 480 ft of tow past the span takes 480 ÷ 6.76 ≈ <strong>71 seconds</strong>. Span lower takes another 90 seconds, and gate release after seating takes 10 seconds. Total vehicle-traffic stoppage: 35 + 90 + 71 + 90 + 10 = <strong>296 seconds, about 4.9 minutes</strong> — a number the tender can cite if the delay is questioned, because it was logged and computed, not estimated after the fact.</p>
 <p><strong>Deliverable — operating log entry (as recorded):</strong></p>
-<p>&gt; 1745 — Tug *Ellen Marsh* + 2 tank barges (LOA 480 ft), commercial tow. Advance notice given 1345 (3h30m, exceeds 2h minimum per [structure] schedule exception). Restricted window 1600–1800 does not apply — commercial exception met. Gate-down 15s, warning cycle 20s, interlock confirmed both switches, span lift 90s to full clearance. Tow cleared 71s. Span lowered 90s, seated confirmed, gates released 10s. Total closure 296s. No refusal; schedule exception documented above.</p>
+<p>&gt; 1745 — Tug <em>Ellen Marsh</em> + 2 tank barges (LOA 480 ft), commercial tow. Advance notice given 1345 (3h30m, exceeds 2h minimum per [structure] schedule exception). Restricted window 1600–1800 does not apply — commercial exception met. Gate-down 15s, warning cycle 20s, interlock confirmed both switches, span lift 90s to full clearance. Tow cleared 71s. Span lowered 90s, seated confirmed, gates released 10s. Total closure 296s. No refusal; schedule exception documented above.</p>
 <h3>Going deeper</h3>
 <ul>
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/bridge-lock-tender/references/playbook.md">references/playbook.md</a> — load when running a lock-chamber equalization sequence, staging valves for a specific lift height, or filling out a schedule-exception log entry.</li>
@@ -107,8 +110,8 @@
 <li>33 CFR Part 117 — Drawbridge Operation Regulations (US Coast Guard): general opening-on-signal requirement (subpart A) and structure-specific schedule sections that define restricted hours and their exceptions.</li>
 <li>33 CFR Part 26 — Vessel Bridge-to-Bridge Radiotelephone Regulations: VHF Channel 13 monitoring and hailing requirement for bridges and vessels.</li>
 <li>33 CFR 117.15 — standardized sound-signal codes: one prolonged blast plus one short blast to request an opening; prolonged plus two short blasts if the draw cannot open immediately; five or more short blasts as the danger signal if the draw will not open.</li>
-<li>US Army Corps of Engineers, Engineer Manual EM 1110-2-1604, *Hydraulic Design of Navigation Locks* — culvert valve staging and chamber-filling guidance.</li>
-<li>Terry L. Koglin, *Movable Bridge Engineering* (Wiley, 2003) — interlock and control-system design for bascule, swing, and vertical-lift spans.</li>
+<li>US Army Corps of Engineers, Engineer Manual EM 1110-2-1604, <em>Hydraulic Design of Navigation Locks</em> — culvert valve staging and chamber-filling guidance.</li>
+<li>Terry L. Koglin, <em>Movable Bridge Engineering</em> (Wiley, 2003) — interlock and control-system design for bascule, swing, and vertical-lift spans.</li>
 <li>Panama Canal Authority published operations data — chamber fill time of roughly 8 minutes per lockage, cited here as an industry reference point for staged, gravity-fed equalization at scale.</li>
 <li>American Waterways Operators (AWO) — towing-industry guidance on advance-notice practice and scheduling expectations at movable bridges and locks.</li>
 <li>No direct bridge-and-lock-tender practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>

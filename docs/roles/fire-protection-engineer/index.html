@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Fire Protection Engineer — Domain Experts</title>
 <meta name="description" content="Fire Protection Engineer AI agent skill: engineering expertise for sizing a sprinkler system&#x27;s hydraulic demand against NFPA 13&#x27;s density/area method.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Fire Protection Engineer — Domain Experts">
 <meta property="og:description" content="Fire Protection Engineer AI agent skill: engineering expertise for sizing a sprinkler system&#x27;s hydraulic demand against NFPA 13&#x27;s density/area method.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Fire Protection Engineer", "description": "Use when a task needs the judgment of a Fire Protection Engineer \u2014 sizing a sprinkler system's hydraulic demand against NFPA 13's density/area method (Hazen-Williams pipe network calc, K-factor discharge), analyzing a hydrant flow test to decide whether a fire pump is required, calculating occupant load and required egress width under IBC/NFPA 101, laying out fire alarm detection and notification per NFPA 72, or reviewing a life-safety/means-of-egress plan for code compliance.", "url": "https://domainexperts.dev/roles/fire-protection-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Fire Protection Engineer", "item": "https://domainexperts.dev/roles/fire-protection-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -119,12 +122,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>NFPA 13, *Standard for the Installation of Sprinkler Systems* — density/area design method, hazard classification, Hazen-Williams friction loss formula (Pf = 4.52Q^1.85/(C^1.85 d^4.87)), K-factor discharge equation (Q=K√P), 7 psi minimum operating pressure, hose stream allowance table.</li>
-<li>NFPA 72, *National Fire Alarm and Signaling Code* — detection/notification spacing, candela ratings, positive alarm sequence timing.</li>
-<li>NFPA 101, *Life Safety Code*, and IBC Chapter 10 — occupant load factors, means-of-egress capacity factors (sprinklered vs. non-sprinklered), common path of travel and dead-end corridor limits.</li>
+<li>NFPA 13, <em>Standard for the Installation of Sprinkler Systems</em> — density/area design method, hazard classification, Hazen-Williams friction loss formula (Pf = 4.52Q^1.85/(C^1.85 d^4.87)), K-factor discharge equation (Q=K√P), 7 psi minimum operating pressure, hose stream allowance table.</li>
+<li>NFPA 72, <em>National Fire Alarm and Signaling Code</em> — detection/notification spacing, candela ratings, positive alarm sequence timing.</li>
+<li>NFPA 101, <em>Life Safety Code</em>, and IBC Chapter 10 — occupant load factors, means-of-egress capacity factors (sprinklered vs. non-sprinklered), common path of travel and dead-end corridor limits.</li>
 <li>AWWA M31 / standard hydrant flow-test extrapolation method — available-pressure-at-flow formula used in water supply analysis.</li>
-<li>NFPA 20, *Standard for the Installation of Stationary Pumps for Fire Protection* — fire pump rated/churn/150% flow curve requirements.</li>
-<li>SFPE, *Handbook of Fire Protection Engineering* — smoke control, stack effect, and performance-based design methodology.</li>
+<li>NFPA 20, <em>Standard for the Installation of Stationary Pumps for Fire Protection</em> — fire pump rated/churn/150% flow curve requirements.</li>
+<li>SFPE, <em>Handbook of Fire Protection Engineering</em> — smoke control, stack effect, and performance-based design methodology.</li>
 <li>Pipe schedule dimensions (Sch 40 steel nominal internal diameters) and Hazen-Williams C-factors — standard piping reference tables cited in NFPA 13 Annex; verify against the specific pipe/fitting material and the locally adopted code edition before certifying.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/fire-protection-engineer/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

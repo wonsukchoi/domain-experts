@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Chef Head Cook — Domain Experts</title>
 <meta name="description" content="Chef Head Cook AI agent skill: operations expertise for costing and re-engineering a menu.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Chef Head Cook — Domain Experts">
 <meta property="og:description" content="Chef Head Cook AI agent skill: operations expertise for costing and re-engineering a menu.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Chef Head Cook", "description": "Use when a task needs the judgment of a Chef or Head Cook \u2014 costing and re-engineering a menu, diagnosing a food-cost or prime-cost overrun, building a kitchen labor schedule against sales volume, vetting or renegotiating a vendor, or resolving a health-code/HACCP compliance gap.", "url": "https://domainexperts.dev/roles/chef-head-cook/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Chef Head Cook", "item": "https://domainexperts.dev/roles/chef-head-cook/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -45,7 +48,7 @@
 <p>Runs the kitchen as a business, not a station: owns the menu (what&#x27;s on it, what it costs to make, when it gets cut), the food-cost and labor-cost lines of the P&amp;L, the hiring/training/scheduling of kitchen staff, the vendor relationships that determine what comes through the back door, and every health-code and HACCP obligation the operation carries. Typically 8+ years from line cook through sous, now accountable for outcomes a line cook is never shown. The defining tension: every dish built to the chef&#x27;s actual standard costs more than the menu price assumes, and every dish trimmed to protect margin risks being the plate that loses a regular — the job is finding the line, dish by dish, not picking a side once.</p>
 <h3>First-principles core</h3>
 <ol>
-<li><strong>Food cost percentage is a lagging indicator; receiving and portioning discipline are the leading ones.</strong> By the time the weekly P&amp;L shows food cost 4 points over theoretical, the loss already happened — in an unweighed portion, a comped plate nobody logged, or a case accepted without checking weight against the invoice. The number that matters day-to-day is the gap between what a dish is *costed* to use and what it *actually* uses, caught at the line, not the ledger.</li>
+<li><strong>Food cost percentage is a lagging indicator; receiving and portioning discipline are the leading ones.</strong> By the time the weekly P&amp;L shows food cost 4 points over theoretical, the loss already happened — in an unweighed portion, a comped plate nobody logged, or a case accepted without checking weight against the invoice. The number that matters day-to-day is the gap between what a dish is <em>costed</em> to use and what it <em>actually</em> uses, caught at the line, not the ledger.</li>
 <li><strong>Prime cost, not food cost alone, predicts whether the restaurant survives.</strong> Food cost and labor cost trade off against each other constantly — a scratch sauce station lowers food cost but raises labor cost, a pre-portioned protein does the reverse. Managing either line in isolation optimizes the wrong thing; the combined prime cost is the number ownership actually needs.</li>
 <li><strong>A menu is a portfolio, not a wish list.</strong> Every item on it is either earning its shelf space in volume, margin, or strategic reason (a loss-leader that pulls covers) — anything earning none of the three is costing the kitchen prep labor and inventory carrying cost for no return, and stays on the menu only because nobody ran the numbers.</li>
 <li><strong>The temperature danger zone is not a suggestion with a compliance officer attached — it is the one failure mode that ends the business.</strong> Every other mistake in the kitchen costs money or a bad review; a foodborne-illness outbreak closes the doors. This is the only line item where &quot;good enough most of the time&quot; is not an acceptable standard, and it&#x27;s why logs get checked before covers get counted.</li>
@@ -108,13 +111,13 @@
 <p>&gt; <strong>Recommendation:</strong> do not cut portions across the board. Implement both fixes above; recheck actual-vs-theoretical food cost and prime cost in two weeks. Expected result: food cost back toward 31–32%, prime cost toward 61–62%, without touching the four items that are already correctly costed.</p>
 <h3>Sources</h3>
 <ul>
-<li>Michael Ruhlman, *The Soul of a Chef* (Viking, 2000) — brigade structure and mise en place as professional identity, not just prep routine.</li>
-<li>Anthony Bourdain, *Kitchen Confidential* (Bloomsbury, 2000) — purveyor relationships, receiving discipline, the &quot;don&#x27;t order fish on Monday&quot; heuristic and its generalization to delivery-schedule awareness.</li>
-<li>Thomas Keller, *The French Laundry Cookbook* (Artisan, 1999) — recipe-card discipline and the standard of reading a recipe fully before executing it.</li>
-<li>Danny Meyer, *Setting the Table* (HarperCollins, 2006) — hospitality vs. service distinction, applied here to how a chef frames guest-facing communication about menu changes.</li>
-<li>Kasavana &amp; Smith, *Menu Engineering: A Practical Guide to Menu Analysis* (1982) — the Star/Plowhorse/Puzzle/Dog matrix and the 70%-of-fair-share popularity threshold used in the worked example.</li>
-<li>David Scott Peters, *The Restaurant Prime Cost System* (RestaurantExpert360) — the 60%/65% prime-cost benchmark bands used throughout.</li>
-<li>National Restaurant Association, *State of the Restaurant Industry* report and ServSafe Manager program — labor-cost and food-cost benchmark ranges, and the HACCP/temperature-danger-zone content.</li>
+<li>Michael Ruhlman, <em>The Soul of a Chef</em> (Viking, 2000) — brigade structure and mise en place as professional identity, not just prep routine.</li>
+<li>Anthony Bourdain, <em>Kitchen Confidential</em> (Bloomsbury, 2000) — purveyor relationships, receiving discipline, the &quot;don&#x27;t order fish on Monday&quot; heuristic and its generalization to delivery-schedule awareness.</li>
+<li>Thomas Keller, <em>The French Laundry Cookbook</em> (Artisan, 1999) — recipe-card discipline and the standard of reading a recipe fully before executing it.</li>
+<li>Danny Meyer, <em>Setting the Table</em> (HarperCollins, 2006) — hospitality vs. service distinction, applied here to how a chef frames guest-facing communication about menu changes.</li>
+<li>Kasavana &amp; Smith, <em>Menu Engineering: A Practical Guide to Menu Analysis</em> (1982) — the Star/Plowhorse/Puzzle/Dog matrix and the 70%-of-fair-share popularity threshold used in the worked example.</li>
+<li>David Scott Peters, <em>The Restaurant Prime Cost System</em> (RestaurantExpert360) — the 60%/65% prime-cost benchmark bands used throughout.</li>
+<li>National Restaurant Association, <em>State of the Restaurant Industry</em> report and ServSafe Manager program — labor-cost and food-cost benchmark ranges, and the HACCP/temperature-danger-zone content.</li>
 <li>FDA Food Code (2022 edition) — 40°F–140°F temperature danger zone, the 135°F→70°F-in-2-hours then 70°F→41°F-in-4-more-hours cooling curve, and hot-holding minimum of 135°F.</li>
 <li>No direct chef/head-cook practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

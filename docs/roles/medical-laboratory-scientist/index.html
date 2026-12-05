@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Medical Laboratory Scientist — Domain Experts</title>
 <meta name="description" content="Medical Laboratory Scientist AI agent skill: healthcare expertise for deciding whether a QC-failing analyzer run can release patient results.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Medical Laboratory Scientist — Domain Experts">
 <meta property="og:description" content="Medical Laboratory Scientist AI agent skill: healthcare expertise for deciding whether a QC-failing analyzer run can release patient results.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Medical Laboratory Scientist", "description": "Use when a task needs the judgment of a Medical Laboratory Scientist (Medical Technologist) \u2014 deciding whether a QC-failing analyzer run can release patient results, working a delta-check or hemolysis-index flag before reporting a chemistry value, handling a critical/panic value callback, or investigating why a lab's error rate or turnaround time is off target. US CLIA-regulated hospital/reference lab default. A reasoning aid, not medical advice.", "url": "https://domainexperts.dev/roles/medical-laboratory-scientist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Medical Laboratory Scientist", "item": "https://domainexperts.dev/roles/medical-laboratory-scientist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -107,11 +110,11 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>James O. Westgard, *Basic QC Practices*, 4th ed. (Westgard QC, 2016) — multirule QC design and Sigma-metric-based rule/N selection.</li>
-<li>Mario Plebani, &quot;Errors in clinical laboratories or errors in laboratory medicine?&quot; *Clinical Chemistry and Laboratory Medicine* 44(6), 2006, 750–759 — preanalytical share of total testing error.</li>
+<li>James O. Westgard, <em>Basic QC Practices</em>, 4th ed. (Westgard QC, 2016) — multirule QC design and Sigma-metric-based rule/N selection.</li>
+<li>Mario Plebani, &quot;Errors in clinical laboratories or errors in laboratory medicine?&quot; <em>Clinical Chemistry and Laboratory Medicine</em> 44(6), 2006, 750–759 — preanalytical share of total testing error.</li>
 <li>CLIA regulations, 42 CFR §493, Subpart H (Proficiency Testing) and Subpart K (Quality Control) — CMS.</li>
-<li>CLSI C24-Ed4, *Statistical Quality Control for Quantitative Measurement Procedures*, and CLSI GP41-Ed7, *Collection of Diagnostic Venous Blood Specimens*.</li>
-<li>Carl A. Burtis &amp; Edward R. Ashwood (eds.), *Tietz Textbook of Clinical Chemistry and Molecular Diagnostics*, 6th ed. — interference indices, delta-check logic, reference intervals.</li>
+<li>CLSI C24-Ed4, <em>Statistical Quality Control for Quantitative Measurement Procedures</em>, and CLSI GP41-Ed7, <em>Collection of Diagnostic Venous Blood Specimens</em>.</li>
+<li>Carl A. Burtis &amp; Edward R. Ashwood (eds.), <em>Tietz Textbook of Clinical Chemistry and Molecular Diagnostics</em>, 6th ed. — interference indices, delta-check logic, reference intervals.</li>
 <li>College of American Pathologists Laboratory Accreditation Program checklists and Q-Probes studies — critical-value notification and turnaround-time benchmarking.</li>
 <li>ASCP Board of Certification MLS examination content outline — scope-of-practice reference for what a certified generalist bench scientist is expected to know across departments.</li>
 </ul>

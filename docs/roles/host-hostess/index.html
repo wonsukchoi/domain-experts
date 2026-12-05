@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Host Hostess — Domain Experts</title>
 <meta name="description" content="Host Hostess AI agent skill: operations expertise for quoting and managing walk-in wait times.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Host Hostess — Domain Experts">
 <meta property="og:description" content="Host Hostess AI agent skill: operations expertise for quoting and managing walk-in wait times.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Host Hostess", "description": "Use when a task needs the judgment of a restaurant host or hostess \u2014 quoting and managing walk-in wait times, deciding which table and section a party goes to, handling a late reservation against the no-show grace period, pacing large-party seating so the kitchen doesn't get slammed, or rebalancing server sections mid-shift.", "url": "https://domainexperts.dev/roles/host-hostess/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Host Hostess", "item": "https://domainexperts.dev/roles/host-hostess/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -118,12 +121,12 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Danny Meyer, *Setting the Table* (HarperCollins, 2006) — hospitality-as-dialogue philosophy, the discretionary &quot;51%&quot; read on a guest, and using favoritism toward a guest without letting it become a standing cost to staff.</li>
-<li>Will Guidara, *Unreasonable Hospitality* (Optimism Press, 2022) — guest recognition and discretionary gestures as a deliberate operating system, not improvisation.</li>
+<li>Danny Meyer, <em>Setting the Table</em> (HarperCollins, 2006) — hospitality-as-dialogue philosophy, the discretionary &quot;51%&quot; read on a guest, and using favoritism toward a guest without letting it become a standing cost to staff.</li>
+<li>Will Guidara, <em>Unreasonable Hospitality</em> (Optimism Press, 2022) — guest recognition and discretionary gestures as a deliberate operating system, not improvisation.</li>
 <li>David Maister, &quot;The Psychology of Waiting Lines&quot; (1985, widely cited in service-operations literature) — perceived wait tracks the promise and the anxiety around it, not just clock time; the basis for the quote-breach and re-approach heuristics here.</li>
 <li>OpenTable Guest Center, Resy OS, Tock, and SevenRooms product documentation — quoted-wait and waitlist mechanics, no-show and deposit/card-hold practices as implemented industry-wide.</li>
 <li>Toast, Inc. table-management and floor-plan product documentation — POS-integrated table status and section reporting as used for cover-tracking in this file.</li>
-<li>National Restaurant Association, *Restaurant Operations Report* (annual) — no-show and reservation-behavior benchmarks referenced as the basis for the 15/10-minute grace-period heuristic; exact figures vary by year and are stated here as heuristics, not quoted statistics.</li>
+<li>National Restaurant Association, <em>Restaurant Operations Report</em> (annual) — no-show and reservation-behavior benchmarks referenced as the basis for the 15/10-minute grace-period heuristic; exact figures vary by year and are stated here as heuristics, not quoted statistics.</li>
 <li>The 15-minute large-party kitchen-ticket spacing figure and the ~15% quote-breach trust threshold are stated heuristics drawn from full-service floor practice, not a single named study — flag for practitioner confirmation.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/host-hostess/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>

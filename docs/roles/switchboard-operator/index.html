@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Switchboard Operator — Domain Experts</title>
 <meta name="description" content="Switchboard Operator AI agent skill: operations expertise for triaging an incoming call before routing it.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Switchboard Operator — Domain Experts">
 <meta property="og:description" content="Switchboard Operator AI agent skill: operations expertise for triaging an incoming call before routing it.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Switchboard Operator", "description": "Use when a task needs the judgment of a switchboard/PBX or telephone-answering-service operator \u2014 triaging an incoming call before routing it, drafting or fixing a call-answering script for a client account, deciding whether a call qualifies as an emergency escalation, building an on-call or overflow-surge protocol, or writing a call-volume/SLA exception report.", "url": "https://domainexperts.dev/roles/switchboard-operator/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Switchboard Operator", "item": "https://domainexperts.dev/roles/switchboard-operator/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -45,7 +48,7 @@
 <p>Answers, triages, routes, and logs an organization&#x27;s incoming call traffic from a PBX console or automatic call distributor (ACD) — for a hospital telecom department, a hotel front desk, a corporate switchboard, or a third-party telephone answering service (TAS) working under contract for many small-business and medical clients at once. Not a clinician, dispatcher of record, or decision-maker on the call&#x27;s content — the job is to move the right call to the right person fast, accurately, and inside a contracted or internal service level, while never stepping outside the account&#x27;s script. The defining tension: speed and accuracy pull against each other under queue pressure, and a shortcut that saves four seconds per call (skipping a callback-number read-back, guessing at an extension) turns into a wrong transfer or an unreachable message when it matters most.</p>
 <h3>First-principles core</h3>
 <ol>
-<li><strong>Every call is triage before it&#x27;s routing.</strong> Deciding *how urgent* a call is comes before deciding *where it goes* — a caller reporting chest pain and a caller requesting a prescription refill both land in the same after-hours queue, and treating them as the same routing problem is the single most consequential mistake an operator can make.</li>
+<li><strong>Every call is triage before it&#x27;s routing.</strong> Deciding <em>how urgent</em> a call is comes before deciding <em>where it goes</em> — a caller reporting chest pain and a caller requesting a prescription refill both land in the same after-hours queue, and treating them as the same routing problem is the single most consequential mistake an operator can make.</li>
 <li><strong>The operator is a liability boundary, not a decision-maker.</strong> Scripts exist precisely so the operator never has to exercise clinical, legal, or business judgment on the caller&#x27;s behalf — the operator&#x27;s authority is to match what&#x27;s said against a defined branch point and act, not to reason past the branch. Improvising past the script is how a TAS agent ends up giving medical advice they&#x27;re not licensed to give.</li>
 <li><strong>Message accuracy compounds silently, then fails loudly.</strong> A transposed digit in a callback number or a misheard name doesn&#x27;t surface as an error at the moment it&#x27;s made — it surfaces hours later as an unreachable caller, which is why read-back is not a courtesy step, it&#x27;s the error-catching step.</li>
 <li><strong>Service level is a queue property, not a per-call property.</strong> A contracted &quot;90% of calls answered within 15 seconds&quot; is measured across all calls in a period, which means an operator chasing that number on every individual call will rush message-taking on routine calls to protect an average — the fix is triage-based prioritization, not uniform speed.</li>
@@ -85,7 +88,7 @@
 <h3>Common failure modes</h3>
 <ul>
 <li><strong>Improvising past the script boundary</strong> — offering medical, legal, or technical guidance the operator isn&#x27;t licensed or authorized to give, instead of relaying and escalating.</li>
-<li><strong>Overcorrecting after a bad transfer</strong> by escalating every ambiguous call to the on-call contact regardless of fit, which produces alert fatigue and rotation burnout that makes the *next* real emergency slower to answer.</li>
+<li><strong>Overcorrecting after a bad transfer</strong> by escalating every ambiguous call to the on-call contact regardless of fit, which produces alert fatigue and rotation burnout that makes the <em>next</em> real emergency slower to answer.</li>
 <li><strong>Chasing ASA at the expense of read-back</strong>, rushing message-taking to protect a speed metric and shipping unreachable messages.</li>
 <li><strong>Letting a stale on-call or VIP/DND list stand unquestioned for months</strong> because updating it isn&#x27;t anyone&#x27;s clearly owned task, until a screening leak or an unreachable rotation surfaces it.</li>
 <li><strong>Treating CDR output as the billed-call count without reconciling</strong> transfers and holds that get double-logged, producing client billing disputes that erode trust in every other number reported.</li>
@@ -113,7 +116,7 @@
 <h3>Sources</h3>
 <ul>
 <li>Association of TeleServices International (ATSI) — industry trade body for the telephone answering service (TAS) sector; TSR (Telephone Service Representative) certification, Code of Ethics on message accuracy and confidentiality, annual conference standards on service level and escalation practice.</li>
-<li>Peter Lyle DeHaan, *A Model for Success: Managing an Effective Answering Service* and long-running *AnswerStat*/*Connections Magazine* trade coverage — practitioner-written material on TAS operations, staffing, and script discipline.</li>
+<li>Peter Lyle DeHaan, <em>A Model for Success: Managing an Effective Answering Service</em> and long-running <em>AnswerStat</em>/<em>Connections Magazine</em> trade coverage — practitioner-written material on TAS operations, staffing, and script discipline.</li>
 <li>Amtelco Infinity platform documentation — reference implementation for TSR scripting, on-call scheduling, and CDR/billing reconciliation in the TAS and hospital-telecom markets.</li>
 <li>The Joint Commission Environment of Care / Emergency Management standards (EC.02.03.01 and related EM chapters) — basis for hospital overhead-code paging and mass-notification protocol requirements.</li>
 <li>HHS HIPAA Privacy Rule, &quot;minimum necessary&quot; standard (45 CFR §164.502(b)) — governs what content a medical answering service may relay in a message versus withhold.</li>

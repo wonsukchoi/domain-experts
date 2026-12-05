@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Industrial Ecologist — Domain Experts</title>
 <meta name="description" content="Industrial Ecologist AI agent skill: engineering expertise for scoping and running a life-cycle assessment (LCA).">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Industrial Ecologist — Domain Experts">
 <meta property="og:description" content="Industrial Ecologist AI agent skill: engineering expertise for scoping and running a life-cycle assessment (LCA).">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Industrial Ecologist", "description": "Use when a task needs the judgment of an Industrial Ecologist \u2014 scoping and running a life-cycle assessment (LCA), evaluating a byproduct-exchange or industrial-symbiosis proposal, auditing a recycled-content or \"circular economy\" claim, or building a facility- or regional-scale material/energy flow analysis (MFA).", "url": "https://domainexperts.dev/roles/industrial-ecologist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Industrial Ecologist", "item": "https://domainexperts.dev/roles/industrial-ecologist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -115,9 +118,9 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>T.E. Graedel &amp; B.R. Allenby, *Industrial Ecology and Sustainable Engineering* (Prentice Hall, 2010) — foundational textbook; source for the industrial-metabolism framing and MFA methodology.</li>
-<li>R.A. Frosch &amp; N.E. Gallopoulos, &quot;Strategies for Manufacturing,&quot; *Scientific American*, 261(3), 1989 — the founding article proposing industrial ecosystems modeled on biological ones.</li>
-<li>Marian R. Chertow, &quot;Industrial Symbiosis: Literature and Taxonomy,&quot; *Annual Review of Energy and the Environment*, 25 (2000) — source of the 3-2 heuristic and the Kalundborg case analysis.</li>
+<li>T.E. Graedel &amp; B.R. Allenby, <em>Industrial Ecology and Sustainable Engineering</em> (Prentice Hall, 2010) — foundational textbook; source for the industrial-metabolism framing and MFA methodology.</li>
+<li>R.A. Frosch &amp; N.E. Gallopoulos, &quot;Strategies for Manufacturing,&quot; <em>Scientific American</em>, 261(3), 1989 — the founding article proposing industrial ecosystems modeled on biological ones.</li>
+<li>Marian R. Chertow, &quot;Industrial Symbiosis: Literature and Taxonomy,&quot; <em>Annual Review of Energy and the Environment</em>, 25 (2000) — source of the 3-2 heuristic and the Kalundborg case analysis.</li>
 <li>ISO 14040:2006 and ISO 14044:2006 — LCA principles/framework and requirements/guidelines; source for the allocation hierarchy and the critical-review requirement for comparative assertions.</li>
 <li>International Aluminium Institute, life-cycle inventory data for primary and secondary aluminium (2015/2018 updates) — source of the emission factors used in the worked example.</li>
 <li>Ellen MacArthur Foundation, &quot;Towards the Circular Economy&quot; (2013) — source for the functional-recycling-vs-downcycling distinction.</li>

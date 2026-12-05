@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Real Estate Broker — Domain Experts</title>
 <meta name="description" content="Real Estate Broker AI agent skill: sales expertise for pricing a listing with a comparative market analysis (CMA).">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Real Estate Broker — Domain Experts">
 <meta property="og:description" content="Real Estate Broker AI agent skill: sales expertise for pricing a listing with a comparative market analysis (CMA).">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Real Estate Broker", "description": "Use when a task needs the judgment of a Real Estate Broker \u2014 pricing a listing with a comparative market analysis (CMA), drafting or negotiating a listing or buyer-representation agreement, structuring an offer with contingencies or an escalation clause, advising on appraisal-gap risk, or reconciling competing offers in a multiple-offer negotiation.", "url": "https://domainexperts.dev/roles/real-estate-broker/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Real Estate Broker", "item": "https://domainexperts.dev/roles/real-estate-broker/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -100,7 +103,7 @@
 <p>| C | 1,830 | $615,000 | no garage (subject has 2-car) | +$8,000 | $623,000 | $340 |</p>
 <p>Average adjusted $/sqft ≈ $349. Applied to the subject&#x27;s 1,850 sqft: $645,650 point estimate, CMA range $623,000 (comp C&#x27;s adjusted floor) to $660,000 (comp B&#x27;s adjusted ceiling).</p>
 <p><strong>Naive read:</strong> list at the seller&#x27;s requested $699,000 — &quot;start high, negotiate down, the seller is the client.&quot;</p>
-<p><strong>Broker&#x27;s reasoning:</strong> $699,000 sits 5.9% above the $660,000 CMA ceiling. Local MLS stats for this price tier show a median 18 days-on-market for listings priced within the CMA range versus 52 days for listings priced more than 5% over it, with an average eventual sale price 3–4% *below* CMA value once a listing goes stale (buyers who tour a 45-day-old listing assume something&#x27;s wrong and open low). Recommendation: list at $649,900 — just above the $645,650 point estimate, comfortably under the $660,000 ceiling — to invite multiple offers rather than a single lowball after a long sit.</p>
+<p><strong>Broker&#x27;s reasoning:</strong> $699,000 sits 5.9% above the $660,000 CMA ceiling. Local MLS stats for this price tier show a median 18 days-on-market for listings priced within the CMA range versus 52 days for listings priced more than 5% over it, with an average eventual sale price 3–4% <em>below</em> CMA value once a listing goes stale (buyers who tour a 45-day-old listing assume something&#x27;s wrong and open low). Recommendation: list at $649,900 — just above the $645,650 point estimate, comfortably under the $660,000 ceiling — to invite multiple offers rather than a single lowball after a long sit.</p>
 <p>Listing at $649,900 draws three offers in nine days:</p>
 <p>| Offer | Price | Financing | EMD | Contingencies | Appraisal-gap coverage |</p>
 <p>|---|---|---|---|---|---|</p>

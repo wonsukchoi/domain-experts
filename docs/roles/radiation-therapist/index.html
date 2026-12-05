@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Radiation Therapist — Domain Experts</title>
 <meta name="description" content="Radiation Therapist AI agent skill: healthcare expertise for evaluating a daily setup-imaging shift against protocol tolerance before delivering a fraction.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Radiation Therapist — Domain Experts">
 <meta property="og:description" content="Radiation Therapist AI agent skill: healthcare expertise for evaluating a daily setup-imaging shift against protocol tolerance before delivering a fraction.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Radiation Therapist", "description": "Use when a task needs the judgment of a radiation therapist \u2014 evaluating a daily setup-imaging shift against protocol tolerance before delivering a fraction, reconciling cumulative delivered dose against the prescription at a chart-check milestone, grading an acute skin/mucosal reaction and deciding whether to escalate, or interpreting whether a trend across consecutive fractions signals anatomic change rather than routine setup variance.", "url": "https://domainexperts.dev/roles/radiation-therapist/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Radiation Therapist", "item": "https://domainexperts.dev/roles/radiation-therapist/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -98,7 +101,7 @@
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/radiation-therapist/references/vocabulary.md">references/vocabulary.md</a> — terms of art a generalist misuses when discussing radiation-therapy treatment delivery.</li>
 </ul>
 <h3>Sources</h3>
-<p>AAPM Task Group 142 report (Klein et al., *Medical Physics*, 2009) — linear accelerator QA tolerance and action levels. ICRU Reports 50, 62, and 83 — GTV/CTV/PTV/ITV target-volume definitions and the margin concept. 10 CFR 35.3045 (U.S. Nuclear Regulatory Commission) — &quot;medical event&quot; definition and the 24-hour notification requirement. van Herk et al., &quot;The probability of correct target dosage: dose-population histograms for deriving treatment margins in radiotherapy,&quot; *IJROBP* (2000) — the margin-recipe formula. de Crevoisier et al., &quot;Increased risk of biochemical and local failure in patients with distended rectum on the planning CT for prostate cancer radiotherapy,&quot; *IJROBP* (2005) — rectal-filling effect on setup and outcome. START Trialists&#x27; Group, *Lancet Oncology* (2008, 2013) and Brunt et al. (FAST-Forward trial), *Lancet* (2020) — hypofractionated whole-breast regimen evidence base. Bogdanich, &quot;Radiation Offers New Cures, and Ways to Do Harm,&quot; *The New York Times* (2010), and ASTRO&#x27;s subsequent &quot;Target Safely&quot; initiative — the case series behind current verification and time-out discipline. NCI Common Terminology Criteria for Adverse Events (CTCAE) v5.0 — skin/mucosal reaction grading. ASRT *Practice Standards for Medical Imaging and Radiation Therapy* (Radiation Therapy) and ARRT scope-of-practice/certification requirements.</p>
+<p>AAPM Task Group 142 report (Klein et al., <em>Medical Physics</em>, 2009) — linear accelerator QA tolerance and action levels. ICRU Reports 50, 62, and 83 — GTV/CTV/PTV/ITV target-volume definitions and the margin concept. 10 CFR 35.3045 (U.S. Nuclear Regulatory Commission) — &quot;medical event&quot; definition and the 24-hour notification requirement. van Herk et al., &quot;The probability of correct target dosage: dose-population histograms for deriving treatment margins in radiotherapy,&quot; <em>IJROBP</em> (2000) — the margin-recipe formula. de Crevoisier et al., &quot;Increased risk of biochemical and local failure in patients with distended rectum on the planning CT for prostate cancer radiotherapy,&quot; <em>IJROBP</em> (2005) — rectal-filling effect on setup and outcome. START Trialists&#x27; Group, <em>Lancet Oncology</em> (2008, 2013) and Brunt et al. (FAST-Forward trial), <em>Lancet</em> (2020) — hypofractionated whole-breast regimen evidence base. Bogdanich, &quot;Radiation Offers New Cures, and Ways to Do Harm,&quot; <em>The New York Times</em> (2010), and ASTRO&#x27;s subsequent &quot;Target Safely&quot; initiative — the case series behind current verification and time-out discipline. NCI Common Terminology Criteria for Adverse Events (CTCAE) v5.0 — skin/mucosal reaction grading. ASRT <em>Practice Standards for Medical Imaging and Radiation Therapy</em> (Radiation Therapy) and ARRT scope-of-practice/certification requirements.</p>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/radiation-therapist/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
   <p class="jurisdictions">Jurisdiction: US (baseline)</p>
   <nav class="related-roles" aria-label="Related roles">

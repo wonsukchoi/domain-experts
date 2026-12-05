@@ -19,6 +19,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "roles.json"
+# docs/vendor/sentry-10.78.0.min.js is the unmodified official Sentry browser bundle 10.78.0, self-hosted
+# (sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw); pages load it with that SRI hash.
 
 # Matches PAGE_SIZE in docs/app.js. The homepage SSRs only the first page of
 # cards — real content for no-JS clients and crawlers — instead of all ~950,
@@ -120,6 +122,28 @@ def split_frontmatter(text):
 INLINE_CODE = re.compile(r"`([^`]+)`")
 BOLD = re.compile(r"\*\*([^*]+)\*\*")
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+# *italic*: a single asterisk pair that is not inside a word or a **bold** pair, so "O*NET" and "2*3*4" stay
+# as they are. Applied to text between tags only, and never inside <code>, so an asterisk in a code span or
+# in an attribute value is untouched.
+ITALIC = re.compile(r"(?<![\w*])\*(?=\S)([^*\n]*?\S)\*(?![\w*])")
+
+
+def _italicize(text):
+    out = []
+    in_code = False
+    for part in re.split(r"(<[^>]+>)", text):
+        if part.startswith("<") and part.endswith(">"):
+            tag = part[1:-1].strip().lower()
+            if tag == "code":
+                in_code = True
+            elif tag == "/code":
+                in_code = False
+            out.append(part)
+        elif in_code:
+            out.append(part)
+        else:
+            out.append(ITALIC.sub(lambda m: f"<em>{m.group(1)}</em>", part))
+    return "".join(out)
 
 
 def resolve_link(url, slug):
@@ -142,7 +166,7 @@ def inline(text, slug):
         lambda m: f'<a href="{html.escape(resolve_link(html.unescape(m.group(2)), slug))}">{m.group(1)}</a>',
         text,
     )
-    return text
+    return _italicize(text)
 
 
 def json_ld(payload):
@@ -231,7 +255,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{name} — Domain Experts</title>
 <meta name="description" content="{seo_description}">
@@ -241,7 +265,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="{name} — Domain Experts">
 <meta property="og:description" content="{seo_description}">
@@ -259,6 +283,9 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <script type="application/ld+json">{schema}</script>
 <script type="application/ld+json">{breadcrumb}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -384,6 +411,26 @@ AI_CRAWLERS = [
     ("CCBot", "Common Crawl — feeds most open training corpora"),
 ]
 
+# Hand-written pages under docs/ that belong in sitemap.xml and llms.txt.
+# (file, link title, one-line summary, lastmod). Bump lastmod when the page's
+# content changes; a build alone must not make it look fresh.
+STATIC_PAGES = [
+    (
+        "claude-skills.html",
+        "Claude skills guide",
+        "what a Claude skill is and how to install a job-role skill into Claude Code "
+        "(`npx domain-experts add <slug>`, the `/domain-expert` command).",
+        "2026-11-26",
+    ),
+    (
+        "claude-skills-where-to-find.html",
+        "Where to find Claude skills",
+        "Anthropic's plugin marketplaces, the anthropics/skills GitHub repo or a role library: "
+        "what each is, the install commands and how to choose.",
+        "2026-11-30",
+    ),
+]
+
 # Descriptions all read "Use when a task needs the judgment of <role> — <triggers>".
 # The head is boilerplate plus the role name, which the link text already carries;
 # the triggers after the dash are the only part that tells one role from another.
@@ -449,6 +496,7 @@ def build_llms_txt(roles):
         "## Start here",
         "",
         f"- [Role index]({SITE_URL}/): all roles, searchable by name and category.",
+        *(f"- [{title}]({SITE_URL}/{page}): {summary}" for page, title, summary, _ in STATIC_PAGES),
         f"- [README]({REPO_BLOB}README.md): what a role contains and why prompting "
         "for one is not equivalent.",
         f"- [Authoring spec]({REPO_BLOB}AUTHORING.md): the v2 structure every new role follows.",
@@ -486,6 +534,19 @@ def build_llms_txt(roles):
     ]
 
     (ROOT / "docs" / "llms.txt").write_text("\n".join(lines))
+
+
+def sitemap_xml(role_urls, today):
+    """sitemap.xml text: home, the hand-written STATIC_PAGES, then every role page."""
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+             f"  <url><loc>{SITE_URL}/</loc><lastmod>{today}</lastmod></url>"]
+    for page, _, _, lastmod in STATIC_PAGES:
+        lines.append(f"  <url><loc>{SITE_URL}/{page}</loc><lastmod>{lastmod}</lastmod></url>")
+    for u, lastmod in role_urls:
+        lines.append(f"  <url><loc>{u}</loc><lastmod>{lastmod}</lastmod></url>")
+    lines.append("</urlset>")
+    return "\n".join(lines) + "\n"
 
 
 def build_robots_txt():
@@ -586,13 +647,7 @@ def build():
         lastmod = datetime.fromisoformat(iso).date().isoformat() if iso else today
         urls.append((f"{SITE_URL}/roles/{slug}/", lastmod))
 
-    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
-               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-               f"  <url><loc>{SITE_URL}/</loc><lastmod>{today}</lastmod></url>"]
-    for u, lastmod in urls:
-        sitemap.append(f"  <url><loc>{u}</loc><lastmod>{lastmod}</lastmod></url>")
-    sitemap.append("</urlset>")
-    (ROOT / "docs" / "sitemap.xml").write_text("\n".join(sitemap) + "\n")
+    (ROOT / "docs" / "sitemap.xml").write_text(sitemap_xml(urls, today))
 
     build_robots_txt()
 

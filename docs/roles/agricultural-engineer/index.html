@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Agricultural Engineer — Domain Experts</title>
 <meta name="description" content="Agricultural Engineer AI agent skill: engineering expertise for sizing a center-pivot or drip irrigation system&#x27;s peak capacity against crop water demand.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Agricultural Engineer — Domain Experts">
 <meta property="og:description" content="Agricultural Engineer AI agent skill: engineering expertise for sizing a center-pivot or drip irrigation system&#x27;s peak capacity against crop water demand.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Agricultural Engineer", "description": "Use when a task needs the judgment of an agricultural engineer \u2014 sizing a center-pivot or drip irrigation system's peak capacity against crop water demand, computing lateral grain-bin wall pressure with Janssen's equation, sizing a waterway or tile-drainage system with Manning's equation and an NRCS design-storm return period, or building a manure/nutrient first-year availability mass balance against a crop's N requirement.", "url": "https://domainexperts.dev/roles/agricultural-engineer/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Agricultural Engineer", "item": "https://domainexperts.dev/roles/agricultural-engineer/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -114,13 +117,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>ASABE EP433, *Loads Exerted by Free-Flowing Grain on Bins* — Janssen&#x27;s equation, friction coefficient (μ&#x27;) and lateral-pressure-ratio (K) values by grain type.</li>
-<li>ASABE EP458, *Field Evaluation of Microirrigation Systems*, and ASAE S436, sprinkler/pivot application efficiency conventions — typical efficiency ranges by irrigation system type.</li>
+<li>ASABE EP433, <em>Loads Exerted by Free-Flowing Grain on Bins</em> — Janssen&#x27;s equation, friction coefficient (μ&#x27;) and lateral-pressure-ratio (K) values by grain type.</li>
+<li>ASABE EP458, <em>Field Evaluation of Microirrigation Systems</em>, and ASAE S436, sprinkler/pivot application efficiency conventions — typical efficiency ranges by irrigation system type.</li>
 <li>ASABE EP260 and NRCS Conservation Practice Standard 606 (Subsurface Drain) — drainage-coefficient conventions by soil and crop use.</li>
-<li>USDA NRCS National Engineering Handbook (NEH) Part 650, Engineering Field Handbook, and NRCS TR-55, *Urban Hydrology for Small Watersheds* — curve-number runoff method and design-storm return-period conventions.</li>
+<li>USDA NRCS National Engineering Handbook (NEH) Part 650, Engineering Field Handbook, and NRCS TR-55, <em>Urban Hydrology for Small Watersheds</em> — curve-number runoff method and design-storm return-period conventions.</li>
 <li>NRCS Conservation Practice Standards 412 (Grassed Waterway), 587 (Structure for Water Control), 590 (Nutrient Management) — numbered practice codes carrying binding design criteria for cost-shared/permitted work.</li>
 <li>USDA Swampbuster provisions, 16 U.S.C. §3821 (Food Security Act of 1985, as amended) — wetland-conversion compliance requirement for USDA program eligibility.</li>
-<li>MWPS-18, *Manure Management System Series* (MidWest Plan Service), and land-grant extension manure nutrient-availability guidance (e.g., Iowa State, University of Wisconsin) — first-year N availability coefficients by manure type and application method; figures cited reflect commonly published extension ranges, not a single national standard — verify against the state&#x27;s current nutrient-management guidance.</li>
+<li>MWPS-18, <em>Manure Management System Series</em> (MidWest Plan Service), and land-grant extension manure nutrient-availability guidance (e.g., Iowa State, University of Wisconsin) — first-year N availability coefficients by manure type and application method; figures cited reflect commonly published extension ranges, not a single national standard — verify against the state&#x27;s current nutrient-management guidance.</li>
 <li>Nebraska Extension (UNL) and Kansas State Research and Extension irrigation-scheduling guides — peak daily corn ET ranges used in irrigation-capacity design.</li>
 <li>No direct agricultural-engineer practitioner has reviewed this file yet — flag corrections or gaps via PR.</li>
 </ul>

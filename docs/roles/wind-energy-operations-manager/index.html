@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io; connect-src 'self' https://analytics.wonsukchoi.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Wind Energy Operations Manager — Domain Experts</title>
 <meta name="description" content="Wind Energy Operations Manager AI agent skill: engineering expertise for decomposing a production shortfall into curtailment vs. availability vs. wind-resource.">
@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
 <meta property="og:title" content="Wind Energy Operations Manager — Domain Experts">
 <meta property="og:description" content="Wind Energy Operations Manager AI agent skill: engineering expertise for decomposing a production shortfall into curtailment vs. availability vs. wind-resource.">
@@ -31,6 +31,9 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Wind Energy Operations Manager", "description": "Use when a task needs the judgment of a Wind Energy Operations Manager \u2014 decomposing a production shortfall into curtailment vs. availability vs. wind-resource causes, deciding whether a component failure falls under OEM warranty/service-agreement scope, triaging SCADA/condition-monitoring alerts against a spare-parts and dispatch plan, evaluating O\u0026M spend against diminishing-returns availability targets, or reconciling curtailment events against PPA compensation terms.", "url": "https://domainexperts.dev/roles/wind-energy-operations-manager/", "inDefinedTermSet": "https://domainexperts.dev/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": "https://domainexperts.dev/"}, {"@type": "ListItem", "position": 2, "name": "Wind Energy Operations Manager", "item": "https://domainexperts.dev/roles/wind-energy-operations-manager/"}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="../../ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
 </head>
 <body id="top">
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -95,11 +98,11 @@
 <p><strong>Naive read:</strong> &quot;The O&amp;M contractor reported 97.8% time-based availability, which meets the guarantee — the shortfall must just be a bad wind quarter, nothing actionable.&quot;</p>
 <p><strong>Wind energy operations manager&#x27;s reasoning:</strong></p>
 <ol>
-<li>*Time-based availability meeting the guarantee doesn&#x27;t explain an energy-based shortfall — decompose before accepting the &quot;bad wind year&quot; framing.* Pulling the curtailment log (with reason codes) for the quarter: 620 turbine-hours of nighttime noise-ordinance curtailment across 14 turbines (contractually uncompensated), 380 turbine-hours of self-directed economic curtailment during negative-pricing periods, and 210 turbine-hours logged as &quot;other&quot; that on closer review were grid-operator-directed curtailment events — compensable under the PPA&#x27;s curtailment clause but never coded or claimed.</li>
-<li>*Quantify each category at an average 1.8MW output for the affected turbines during those conditions.* Noise-ordinance curtailment: 620 × 1.8 = 1,116 MWh (uncompensated, contractual limitation — quantified, not claimable). Economic curtailment: 380 × 1.8 = 684 MWh (self-directed to avoid negative pricing — this was revenue-protective, not a loss to remediate). Grid-directed curtailment: 210 × 1.8 = 378 MWh, compensable at the PPA&#x27;s $45/MWh curtailment-compensation rate = <strong>$17,010 in unclaimed compensation.</strong></li>
-<li>*Reconcile the remainder.* 16,000 MWh total shortfall − 1,116 (noise) − 684 (economic) − 378 (grid-directed) = <strong>13,822 MWh (86% of the total shortfall) unexplained by curtailment.</strong> This is too large a share to write off as &quot;wind resource variance&quot; without checking whether it&#x27;s a turbine-performance issue.</li>
-<li>*Recommend the actual next step, not acceptance of the shortfall.* A per-turbine SCADA-vs-power-curve verification study is needed to determine whether the 13,822 MWh gap is genuine wind-resource shortfall (below what the met-tower forecast, itself imperfect, predicted) or a fleet-wide underperformance issue — blade soiling, yaw misalignment, or icing — that would compound every quarter if left uninvestigated.</li>
-<li>*The naive read would have cost the farm a real, quantified line item and masked a bigger open question.* Accepting &quot;contractor met its guarantee, must be the wind&quot; skips a $17,010 compensation claim and defers a power-curve investigation that&#x27;s 86% of the shortfall&#x27;s explanation, not a rounding error.</li>
+<li><em>Time-based availability meeting the guarantee doesn&#x27;t explain an energy-based shortfall — decompose before accepting the &quot;bad wind year&quot; framing.</em> Pulling the curtailment log (with reason codes) for the quarter: 620 turbine-hours of nighttime noise-ordinance curtailment across 14 turbines (contractually uncompensated), 380 turbine-hours of self-directed economic curtailment during negative-pricing periods, and 210 turbine-hours logged as &quot;other&quot; that on closer review were grid-operator-directed curtailment events — compensable under the PPA&#x27;s curtailment clause but never coded or claimed.</li>
+<li><em>Quantify each category at an average 1.8MW output for the affected turbines during those conditions.</em> Noise-ordinance curtailment: 620 × 1.8 = 1,116 MWh (uncompensated, contractual limitation — quantified, not claimable). Economic curtailment: 380 × 1.8 = 684 MWh (self-directed to avoid negative pricing — this was revenue-protective, not a loss to remediate). Grid-directed curtailment: 210 × 1.8 = 378 MWh, compensable at the PPA&#x27;s $45/MWh curtailment-compensation rate = <strong>$17,010 in unclaimed compensation.</strong></li>
+<li><em>Reconcile the remainder.</em> 16,000 MWh total shortfall − 1,116 (noise) − 684 (economic) − 378 (grid-directed) = <strong>13,822 MWh (86% of the total shortfall) unexplained by curtailment.</strong> This is too large a share to write off as &quot;wind resource variance&quot; without checking whether it&#x27;s a turbine-performance issue.</li>
+<li><em>Recommend the actual next step, not acceptance of the shortfall.</em> A per-turbine SCADA-vs-power-curve verification study is needed to determine whether the 13,822 MWh gap is genuine wind-resource shortfall (below what the met-tower forecast, itself imperfect, predicted) or a fleet-wide underperformance issue — blade soiling, yaw misalignment, or icing — that would compound every quarter if left uninvestigated.</li>
+<li><em>The naive read would have cost the farm a real, quantified line item and masked a bigger open question.</em> Accepting &quot;contractor met its guarantee, must be the wind&quot; skips a $17,010 compensation claim and defers a power-curve investigation that&#x27;s 86% of the shortfall&#x27;s explanation, not a rounding error.</li>
 </ol>
 <p><strong>Deliverable — quarterly performance memo to the asset owner (excerpt):</strong></p>
 <p>&gt; <strong>Q1 Production Shortfall Analysis — 150MW Wind Farm</strong></p>
