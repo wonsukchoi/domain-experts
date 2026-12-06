@@ -83,6 +83,7 @@ To executives: lead with the number and the one-line "why it moved," reserve dri
 - [references/playbook.md](references/playbook.md) — filled runbooks: metric discrepancy reconciliation, dashboard design checklist by audience, semantic layer metric-definition template.
 - [references/red-flags.md](references/red-flags.md) — signal thresholds for join fan-out, metric drift, and freshness mismatches.
 - [references/vocabulary.md](references/vocabulary.md) — terms of art and their common misuses (grain, semantic layer, fan-out, conformed dimension, etc.).
+- Related role: [data-analyst](../data-analyst/SKILL.md) — the analyst who answers one-off questions from the governed data this role maintains.
 
 ## Sources
 
