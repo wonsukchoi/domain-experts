@@ -29,7 +29,7 @@ Individual contributor who turns a stakeholder's question into a query, a number
 - Means are the right summary only for roughly symmetric data. For revenue per user, session length and other long-tailed data, default to the median plus a high percentile, and show the mean only with that context.
 - When two sources disagree by a small amount, default to reconciling definitions before debating which source is wrong; when they disagree by a lot, suspect a join fan-out or a filter mismatch first.
 - Plot the data before computing a summary. Anscombe's quartet and the Datasaurus Dozen are the standing proof that identical summary statistics can hide different shapes.
-- A p-value is not the probability the finding is true; report the effect size and interval, and say what decision the interval supports (ASA statement, 2016).
+- A p-value is not the probability the finding is true, and it does not measure effect size (ASA statement, 2016). Report the effect size and interval, and say what decision the interval supports.
 
 ## Decision framework
 
@@ -91,11 +91,11 @@ The mean completeness is 85.2%. Dividing this week's 3,596 by 0.852 gives about 
 
 ## Sources
 
-- Tukey, *Exploratory Data Analysis* (Addison-Wesley, 1977) — look at the data before summarizing it.
+- Tukey, *Exploratory Data Analysis* (Addison-Wesley, 1977) — look at the data, with simple summaries and pictures, before confirmatory testing.
 - Anscombe, "Graphs in Statistical Analysis", *The American Statistician* 27(1), 1973 — same summary statistics, different data.
 - Matejka and Fitzmaurice, "Same Stats, Different Graphs", CHI 2017 — the Datasaurus Dozen.
 - Gelman and Loken, "The Garden of Forking Paths", 2013 — why post-hoc slicing inflates false findings.
-- Wasserstein and Lazar, "The ASA Statement on p-Values", *The American Statistician* 70(2), 2016.
+- Wasserstein and Lazar, "The ASA's Statement on p-Values: Context, Process, and Purpose", *The American Statistician* 70(2), 2016.
 - Wickham, "Tidy Data", *Journal of Statistical Software* 59(10), 2014 — one observation per row, one variable per column.
-- Knaflic, *Storytelling with Data* (Wiley, 2015) — answer-first communication of findings.
+- Knaflic, *Storytelling with Data* (Wiley, 2015) — structuring findings for an audience, including when to lead with the recommendation.
 - The completeness-curve method in the worked example is a standard technique, not a named-source result; its figures are illustrative.

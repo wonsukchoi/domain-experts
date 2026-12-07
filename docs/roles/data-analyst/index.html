@@ -62,7 +62,7 @@
 <li>Means are the right summary only for roughly symmetric data. For revenue per user, session length and other long-tailed data, default to the median plus a high percentile, and show the mean only with that context.</li>
 <li>When two sources disagree by a small amount, default to reconciling definitions before debating which source is wrong; when they disagree by a lot, suspect a join fan-out or a filter mismatch first.</li>
 <li>Plot the data before computing a summary. Anscombe&#x27;s quartet and the Datasaurus Dozen are the standing proof that identical summary statistics can hide different shapes.</li>
-<li>A p-value is not the probability the finding is true; report the effect size and interval, and say what decision the interval supports (ASA statement, 2016).</li>
+<li>A p-value is not the probability the finding is true, and it does not measure effect size (ASA statement, 2016). Report the effect size and interval, and say what decision the interval supports.</li>
 </ul>
 <h3>Decision framework</h3>
 <ol>
@@ -114,13 +114,13 @@
 </ul>
 <h3>Sources</h3>
 <ul>
-<li>Tukey, <em>Exploratory Data Analysis</em> (Addison-Wesley, 1977) — look at the data before summarizing it.</li>
+<li>Tukey, <em>Exploratory Data Analysis</em> (Addison-Wesley, 1977) — look at the data, with simple summaries and pictures, before confirmatory testing.</li>
 <li>Anscombe, &quot;Graphs in Statistical Analysis&quot;, <em>The American Statistician</em> 27(1), 1973 — same summary statistics, different data.</li>
 <li>Matejka and Fitzmaurice, &quot;Same Stats, Different Graphs&quot;, CHI 2017 — the Datasaurus Dozen.</li>
 <li>Gelman and Loken, &quot;The Garden of Forking Paths&quot;, 2013 — why post-hoc slicing inflates false findings.</li>
-<li>Wasserstein and Lazar, &quot;The ASA Statement on p-Values&quot;, <em>The American Statistician</em> 70(2), 2016.</li>
+<li>Wasserstein and Lazar, &quot;The ASA&#x27;s Statement on p-Values: Context, Process, and Purpose&quot;, <em>The American Statistician</em> 70(2), 2016.</li>
 <li>Wickham, &quot;Tidy Data&quot;, <em>Journal of Statistical Software</em> 59(10), 2014 — one observation per row, one variable per column.</li>
-<li>Knaflic, <em>Storytelling with Data</em> (Wiley, 2015) — answer-first communication of findings.</li>
+<li>Knaflic, <em>Storytelling with Data</em> (Wiley, 2015) — structuring findings for an audience, including when to lead with the recommendation.</li>
 <li>The completeness-curve method in the worked example is a standard technique, not a named-source result; its figures are illustrative.</li>
 </ul>
   <p class="source-link"><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/data-analyst/SKILL.md">View SKILL.md source on GitHub</a> &middot; maturity: draft</p>
