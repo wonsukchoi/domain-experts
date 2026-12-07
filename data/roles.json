@@ -1,5 +1,5 @@
 {
-  "count": 956,
+  "count": 957,
   "roles": [
     {
       "slug": "accountant-controller",
@@ -4570,6 +4570,27 @@
       "last_audited": null,
       "audit_score": null,
       "skill": "roles/dancer/SKILL.md",
+      "references": [
+        "playbook.md",
+        "red-flags.md",
+        "vocabulary.md"
+      ],
+      "jurisdictions": [
+        "us"
+      ]
+    },
+    {
+      "slug": "data-analyst",
+      "description": "Use when a task needs the judgment of a Data Analyst \u2014 answering a business question from messy data, explaining why a metric moved, cleaning and validating a dataset before analysis, reading a one-off analysis for flaws, or writing up a finding so a non-technical decision-maker can act on it.",
+      "category": "engineering",
+      "maturity": "draft",
+      "spec": 2,
+      "onet_soc_code": null,
+      "parent": null,
+      "status": "active",
+      "last_audited": null,
+      "audit_score": null,
+      "skill": "roles/data-analyst/SKILL.md",
       "references": [
         "playbook.md",
         "red-flags.md",

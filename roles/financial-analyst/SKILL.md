@@ -77,6 +77,7 @@ A SaaS company closes the quarter showing GAAP net income of +$400K — a "great
 - [Modeling artifacts](references/artifacts.md) — filled DCF, sensitivity table, and variance analysis templates.
 - [Red flags & diagnostics](references/red-flags.md) — signals an analyst notices instantly, with thresholds.
 - [Working vocabulary](references/vocabulary.md) — terms of art generalists get wrong or use loosely.
+- Related role: [data-analyst](../data-analyst/SKILL.md) — for non-financial metric questions, data profiling and reconciling a number before it goes in a model.
 
 ## Sources
 

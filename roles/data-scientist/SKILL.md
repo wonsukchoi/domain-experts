@@ -89,6 +89,7 @@ Days 1–3: +6.1%. Days 4–7: +2.3%. Days 8–14: +0.4% (CI −0.6% to +1.4%). 
 - [Analysis playbook](references/analysis-playbook.md) — experiment design and readout checklist, metric-drop triage order, causal-inference method selection, and the "should this even be a model?" gate.
 - [Red flags](references/red-flags.md) — smell tests for analyses and models: what each smell usually means, the first question to ask, the check to run.
 - [Vocabulary](references/vocabulary.md) — terms generalists misuse, with practitioner usage and the common misuse spelled out.
+- Related role: [data-analyst](../data-analyst/SKILL.md) — ad-hoc question answering, data profiling and stakeholder write-ups, upstream of experiments and models.
 
 ## Sources
 
