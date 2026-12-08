@@ -162,6 +162,17 @@ search_rule = re.search(r"\n#search \{([^}]*)\}", css)
 size = re.search(r"font-size:\s*([\d.]+)(rem|px)", search_rule.group(1)) if search_rule else None
 px = (float(size.group(1)) * (16 if size.group(2) == "rem" else 1)) if size else 0
 check("#search text is at least 16px, so iOS Safari does not zoom on focus", px >= 16, f"font-size is {px}px")
+check("the browser's own search clear button is hidden (the field has #search-clear)",
+      "#search::-webkit-search-cancel-button" in css)
+
+print("docs/index.html — the catalog is reachable from the top, and a missing role can be requested")
+index_html = (Path(bp.ROOT) / "docs" / "index.html").read_text()
+check("header link to the catalog has a target", 'href="#browse"' in index_html and 'id="browse"' in index_html)
+app_js = (Path(bp.ROOT) / "docs" / "app.js").read_text()
+template = re.search(r'template: "([^"]+)"', app_js)
+form = Path(bp.ROOT) / ".github" / "ISSUE_TEMPLATE" / (template.group(1) if template else "missing")
+check("the no-results request link points at an issue form with a 'role' field",
+      form.is_file() and "id: role\n" in form.read_text())
 
 print("inline() — *italic* (the pages showed the asterisks as text: 698 of 956 role pages, 2026-11-22)")
 check("a single-asterisk pair becomes <em>", "<em>Basic Ratemaking</em>" in bp.inline("Werner, G., *Basic Ratemaking* (CAS)", "x"), bp.inline("Werner, G., *Basic Ratemaking* (CAS)", "x"))

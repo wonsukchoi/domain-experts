@@ -21,12 +21,14 @@ let activeCategory = "";
 let shownCount = PAGE_SIZE;
 
 function cardHtml(r) {
+  // "active" only means the file is maintained; show how mature it is instead.
+  const [kind, label] = r.status === "active" ? ["maturity", r.maturity] : ["status", r.status];
   return `
     <a class="role-card" href="roles/${r.slug}/">
       <h3>${escapeHtml(titleCase(r.slug))}</h3>
       <div class="badges">
         <span class="badge">${escapeHtml(r.category)}</span>
-        <span class="badge status-${r.status}">${escapeHtml(r.status)}</span>
+        <span class="badge ${kind}-${escapeHtml(label)}">${escapeHtml(label)}</span>
       </div>
       <p>${escapeHtml(r.description)}</p>
     </a>
@@ -104,9 +106,14 @@ function render() {
   const noResultsMessage = q
     ? `No roles match "${escapeHtml(q)}".`
     : "No roles in this category.";
+  // Only when no category has a match: with a category chip on, the role may
+  // exist elsewhere and clearing the filter is the answer.
+  const requestLink = q && !roles.some(r => matchesTerms(r, terms))
+    ? ` <a href="${roleRequestUrl(q)}">Request this role on GitHub</a>`
+    : "";
   roleList.innerHTML = visible.length
     ? visible.map(cardHtml).join("")
-    : `<p class="no-results">${noResultsMessage} <button type="button" id="no-results-clear">Clear filters</button></p>`;
+    : `<p class="no-results">${noResultsMessage} <button type="button" id="no-results-clear">Clear filters</button>${requestLink}</p>`;
 
   if (!visible.length) {
     document.getElementById("no-results-clear").addEventListener("click", () => {
@@ -121,6 +128,13 @@ function render() {
   if (remaining > 0) {
     loadMoreBtn.textContent = `Load more roles (${remaining} left)`;
   }
+}
+
+// Opens the repo's role request form with the search text filled in. "role" is
+// the field id in .github/ISSUE_TEMPLATE/role-request.yml.
+function roleRequestUrl(q) {
+  const params = new URLSearchParams({ template: "role-request.yml", title: `role request: ${q}`, role: q });
+  return `https://github.com/wonsukchoi/domain-experts/issues/new?${params}`;
 }
 
 function showLoadStatus() {
