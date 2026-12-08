@@ -397,6 +397,9 @@ main {
   box-shadow: 0 0 0 3px var(--border);
 }
 
+/* type="search" draws its own clear button next to #search-clear: keep only ours. */
+#search::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+
 #search-clear {
   position: absolute;
   right: 0.5rem;
@@ -478,6 +481,8 @@ main {
   text-align: center;
   padding: var(--space-4) 0;
 }
+
+.no-results a { display: block; margin-top: var(--space-2); color: var(--text); }
 
 .no-results button {
   background: none;

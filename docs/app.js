@@ -104,9 +104,14 @@ function render() {
   const noResultsMessage = q
     ? `No roles match "${escapeHtml(q)}".`
     : "No roles in this category.";
+  // Only when no category has a match: with a category chip on, the role may
+  // exist elsewhere and clearing the filter is the answer.
+  const requestLink = q && !roles.some(r => matchesTerms(r, terms))
+    ? ` <a href="${roleRequestUrl(q)}">Request this role on GitHub</a>`
+    : "";
   roleList.innerHTML = visible.length
     ? visible.map(cardHtml).join("")
-    : `<p class="no-results">${noResultsMessage} <button type="button" id="no-results-clear">Clear filters</button></p>`;
+    : `<p class="no-results">${noResultsMessage} <button type="button" id="no-results-clear">Clear filters</button>${requestLink}</p>`;
 
   if (!visible.length) {
     document.getElementById("no-results-clear").addEventListener("click", () => {
@@ -121,6 +126,13 @@ function render() {
   if (remaining > 0) {
     loadMoreBtn.textContent = `Load more roles (${remaining} left)`;
   }
+}
+
+// Opens the repo's role request form with the search text filled in. "role" is
+// the field id in .github/ISSUE_TEMPLATE/role-request.yml.
+function roleRequestUrl(q) {
+  const params = new URLSearchParams({ template: "role-request.yml", title: `role request: ${q}`, role: q });
+  return `https://github.com/wonsukchoi/domain-experts/issues/new?${params}`;
 }
 
 function showLoadStatus() {
