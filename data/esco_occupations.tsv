@@ -27,7 +27,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 1111.5	provincial governor	niche	legislator	http://data.europa.eu/esco/occupation/d63789ac-74b5-40e3-b890-685513c38e12
 1111.6	secretary of state	niche		http://data.europa.eu/esco/occupation/0ee67d5e-8de9-48f0-97c5-ba23d486b1e9
 1111.7	senator	dup	legislator	http://data.europa.eu/esco/occupation/73c3f018-71ce-4dc1-abdd-14cea7873717
-1112.1	central bank governor	new		http://data.europa.eu/esco/occupation/9e4269d5-e10e-4f49-ac99-65c833f933a2
+1112.1	central bank governor	covered	central-bank-governor	http://data.europa.eu/esco/occupation/9e4269d5-e10e-4f49-ac99-65c833f933a2
 1112.2	consul	new		http://data.europa.eu/esco/occupation/a8d05b64-f60b-4dd9-91c2-e2e63d82f2f5
 1112.3	diplomat	new		http://data.europa.eu/esco/occupation/1fb92021-9576-4c85-8759-f6918e9f0ad4
 1112.3.1	ambassador	new		http://data.europa.eu/esco/occupation/190ec9a5-938c-45a5-bd9c-c12b1af33353
@@ -125,7 +125,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 1322.2	quarry manager	new		http://data.europa.eu/esco/occupation/b156960c-8508-4067-908d-f167847c55b1
 1323.1	construction manager	covered	construction-manager	http://data.europa.eu/esco/occupation/faed05c0-c1d1-4e34-b575-0dea96459e56
 1323.1.1	construction general contractor	likely-covered	construction-manager	http://data.europa.eu/esco/occupation/ba3bacd4-73e9-4861-a9c0-f89f1f28055a
-1323.1.2	property developer	new		http://data.europa.eu/esco/occupation/b9711647-463f-4991-a858-d5de66ff2f83
+1323.1.2	property developer	covered	property-developer	http://data.europa.eu/esco/occupation/b9711647-463f-4991-a858-d5de66ff2f83
 1324.1	airport director	likely-covered	security-manager	http://data.europa.eu/esco/occupation/fc35b7ca-ecec-40d7-91b5-5065f662d955
 1324.2	air traffic manager	niche	air-traffic-controller	http://data.europa.eu/esco/occupation/0d442b70-5413-4820-bebf-36dd5ce437ac
 1324.3	logistics and distribution manager	likely-covered	supply-chain-manager	http://data.europa.eu/esco/occupation/823db06f-25e1-4658-b063-d6ef956b41f5
@@ -216,10 +216,10 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 1324.5	movie distributor	new		http://data.europa.eu/esco/occupation/3530b443-d2bf-4741-b771-12c77e7c6232
 1324.6	pipeline superintendent	niche	construction-manager	http://data.europa.eu/esco/occupation/788a9895-a39a-4a83-be90-e006e2f8dce5
 1324.7	railway station manager	new		http://data.europa.eu/esco/occupation/b39a74a2-37fe-4fdc-ba8e-5bbbbdce2d89
-1330.1	chief data officer	new		http://data.europa.eu/esco/occupation/e297ec12-4712-40a4-ad98-ba004cacb205
+1330.1	chief data officer	covered	chief-data-officer	http://data.europa.eu/esco/occupation/e297ec12-4712-40a4-ad98-ba004cacb205
 1330.1.1	ICT information and knowledge manager	niche	document-management-specialist	http://data.europa.eu/esco/occupation/810e5e67-acd5-499a-b307-cf5bea330859
 1330.2	chief information officer	dup	computer-information-systems-manager	http://data.europa.eu/esco/occupation/82f90e87-de92-4678-adae-61d3e5f7e1e4
-1330.3	chief technology officer	new		http://data.europa.eu/esco/occupation/7b1b5da8-573a-49bb-a38e-68725a949f4f
+1330.3	chief technology officer	covered	chief-technology-officer	http://data.europa.eu/esco/occupation/7b1b5da8-573a-49bb-a38e-68725a949f4f
 1330.4	ICT documentation manager	niche	technical-writer	http://data.europa.eu/esco/occupation/5fd2980e-22c4-4ace-a394-190c76f4f539
 1330.5	ICT operations manager	dup	computer-information-systems-manager	http://data.europa.eu/esco/occupation/f0ca39a8-1e30-487c-95f9-ef2d5e734adc
 1330.5.1	software manager	dup	computer-information-systems-manager	http://data.europa.eu/esco/occupation/f31f487b-4ce2-40f3-90e8-7d0011b4ef1d
@@ -253,9 +253,9 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 1346.3	credit union manager	likely-covered	financial-manager	http://data.europa.eu/esco/occupation/45a28fe1-30a4-4175-af19-e451ada60858
 1346.4	insurance agency manager	likely-covered	insurance-sales-agent	http://data.europa.eu/esco/occupation/594170bc-5663-40b0-97ef-c9f1ad51b2a0
 1346.5	insurance claims manager	niche		http://data.europa.eu/esco/occupation/942211c1-b534-4a14-ae85-38ea44c2d14b
-1346.6	pension scheme manager	new		http://data.europa.eu/esco/occupation/ceda53cd-3f1f-425b-bd1b-c4fa17254680
+1346.6	pension scheme manager	covered	pension-scheme-manager	http://data.europa.eu/esco/occupation/ceda53cd-3f1f-425b-bd1b-c4fa17254680
 1349.1	airside safety manager	niche	airfield-operations-specialist	http://data.europa.eu/esco/occupation/44ec4c04-c2d4-4b92-bb27-e56f5b096d97
-1349.10	correctional services manager	new		http://data.europa.eu/esco/occupation/6db9eeae-aef5-4f56-913d-4650e4c720c6
+1349.10	correctional services manager	covered	correctional-services-manager	http://data.europa.eu/esco/occupation/6db9eeae-aef5-4f56-913d-4650e4c720c6
 1349.11	court administrator	niche	administrative-services-manager	http://data.europa.eu/esco/occupation/3f6fc9db-18c1-45e8-819e-baf7b6cfe372
 1349.12	energy manager	likely-covered	compliance-manager	http://data.europa.eu/esco/occupation/a005f8a2-2d8a-433e-8d89-13575f822fd4
 1349.13	environmental protection manager	niche	environmental-scientist	http://data.europa.eu/esco/occupation/4b214899-ed00-4156-b269-a23df0fb1093
@@ -275,7 +275,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 1349.4	artistic director	covered	art-director	http://data.europa.eu/esco/occupation/db4f28ff-c208-4830-ab8b-4b07776db134
 1349.5	aviation communications and frequency coordination manager	niche	airfield-operations-specialist	http://data.europa.eu/esco/occupation/2f8acdc5-76f5-498b-9818-df075e324eaa
 1349.6	aviation surveillance and code coordination manager	niche	airfield-operations-specialist	http://data.europa.eu/esco/occupation/8c8ec7a2-adbb-4d1a-9a56-a7048d66c00b
-1349.7	book publisher	new		http://data.europa.eu/esco/occupation/e2ad6d3e-1736-466b-a2bf-9823f683c8ab
+1349.7	book publisher	covered	book-publisher	http://data.europa.eu/esco/occupation/e2ad6d3e-1736-466b-a2bf-9823f683c8ab
 1349.8	chief fire officer	covered	fire-captain	http://data.europa.eu/esco/occupation/a05d0a6d-7b60-445a-8dcb-282c7d5a6852
 1349.9	commercial art gallery manager	new		http://data.europa.eu/esco/occupation/2c8a4b72-21f4-4ab1-9dbd-1cae779211b7
 1411.1	accommodation manager	dup	lodging-manager	http://data.europa.eu/esco/occupation/53cdd34e-22f2-41bd-b3c7-de22bf9bbcae
@@ -372,12 +372,12 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 2114.1.5	hydrologist	covered	hydrologist	http://data.europa.eu/esco/occupation/55167849-82cf-484e-b818-fa702a4e69e9
 2114.1.6	mine geologist	likely-covered	mining-geological-engineer	http://data.europa.eu/esco/occupation/1790c821-c582-4944-8597-d2d4a66f6a6d
 2114.1.7	mud logger	niche	geoscientist	http://data.europa.eu/esco/occupation/d8ff83c0-be8b-47f9-93e3-b13e261e7da5
-2114.1.8	oceanographer	new		http://data.europa.eu/esco/occupation/4b759f0e-8fec-4cf5-80d4-d112a9fd4e51
-2114.1.9	palaeontologist	new		http://data.europa.eu/esco/occupation/82e37849-30ec-4461-a40e-263d4c984f88
+2114.1.8	oceanographer	covered	oceanographer	http://data.europa.eu/esco/occupation/4b759f0e-8fec-4cf5-80d4-d112a9fd4e51
+2114.1.9	palaeontologist	covered	palaeontologist	http://data.europa.eu/esco/occupation/82e37849-30ec-4461-a40e-263d4c984f88
 2114.2	geophysicist	niche	geoscientist	http://data.europa.eu/esco/occupation/a92a3e24-93f0-42b3-9ebb-d2d7d8a72cc5
 2114.3	mineralogist	niche		http://data.europa.eu/esco/occupation/86a0c9ab-c3fa-41a3-ad3e-d0083036b3d6
 2120.1	actuarial consultant	covered	actuary	http://data.europa.eu/esco/occupation/068c2787-58ff-468e-bbb6-c4e5dd6ee482
-2120.2	demographer	new		http://data.europa.eu/esco/occupation/ff656b3a-65a8-4b4f-b04e-9db12936519b
+2120.2	demographer	covered	demographer	http://data.europa.eu/esco/occupation/ff656b3a-65a8-4b4f-b04e-9db12936519b
 2120.3	gambling, betting, and lottery game developer	likely-covered	game-designer	http://data.europa.eu/esco/occupation/18552245-3c36-4a52-b4c6-295cabb5c93b
 2120.4	gambling, betting, and lottery quality assurance engineer	niche	quality-control-analyst	http://data.europa.eu/esco/occupation/491cf76d-eb0d-4f15-90f0-3f5c9b11472a
 2120.5	mathematician	covered	mathematician	http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2
@@ -471,7 +471,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 2144.1.2.1	agricultural equipment design engineer	likely-covered	agricultural-engineer	http://data.europa.eu/esco/occupation/a5dc92b4-9712-4bc5-a08a-f6efa07b855f
 2144.1.20	steam engineer	dup	stationary-engineer-boiler-operator	http://data.europa.eu/esco/occupation/0ba95ace-bdf5-4ee6-92af-32e1ec9c0de6
 2144.1.21	tooling engineer	likely-covered	manufacturing-engineer	http://data.europa.eu/esco/occupation/79fed799-ab3a-43d9-bd91-414c2c3b2f57
-2144.1.22	welding engineer	new		http://data.europa.eu/esco/occupation/16cb1f72-3d8c-4404-84ec-9c31fbd7c86c
+2144.1.22	welding engineer	covered	welding-engineer	http://data.europa.eu/esco/occupation/16cb1f72-3d8c-4404-84ec-9c31fbd7c86c
 2144.1.3	automotive engineer	covered	automotive-engineer	http://data.europa.eu/esco/occupation/8d410283-865d-4cbb-acae-ac7f69d9cf26
 2144.1.4	container equipment design engineer	niche	mechanical-engineer	http://data.europa.eu/esco/occupation/93b11f0f-69af-4ece-b9da-f29aab7d38d3
 2144.1.5	engine designer	niche	mechanical-engineer	http://data.europa.eu/esco/occupation/dbc88790-a8c1-4dc4-9507-8f9dcff9c990
@@ -481,7 +481,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 2144.1.9	industrial tool design engineer	likely-covered	industrial-engineer	http://data.europa.eu/esco/occupation/8bc48c43-d976-458a-9e3c-ee784572351d
 2145.1	chemical engineer	covered	chemical-engineer	http://data.europa.eu/esco/occupation/ec21ce88-ce14-49b6-be0a-cc53cf5a3a67
 2145.1.1	biochemical engineer	likely-covered	chemical-engineer	http://data.europa.eu/esco/occupation/f3e23761-0663-4ae0-97a2-0b2dd3fa38a1
-2145.1.2	brewmaster	new		http://data.europa.eu/esco/occupation/95cd3d64-20d0-4681-857d-d6c63d07349f
+2145.1.2	brewmaster	covered	brewmaster	http://data.europa.eu/esco/occupation/95cd3d64-20d0-4681-857d-d6c63d07349f
 2145.1.3	cider master	niche		http://data.europa.eu/esco/occupation/d2df16f3-87d7-4c6e-a640-95cee39a8f4e
 2145.1.4	food technologist	dup	food-scientist	http://data.europa.eu/esco/occupation/4b709f9e-6112-4d58-81b0-2d6e6a69d61b
 2145.1.5	gas distribution engineer	new		http://data.europa.eu/esco/occupation/7bc02fa7-7aaa-41a6-be5b-ab7a7b6684d3
@@ -503,7 +503,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 2146.7	mine health and safety engineer	likely-covered	health-safety-engineer	http://data.europa.eu/esco/occupation/d6d1af75-7811-4914-b16f-50441bcb0e74
 2146.8	mine planning engineer	niche		http://data.europa.eu/esco/occupation/7b99007f-c6bf-4703-85d3-f168bc6a9f28
 2146.9	mineral processing engineer	new		http://data.europa.eu/esco/occupation/62d3f108-ade2-44b5-beeb-d63d0b21268f
-2149.1	acoustical engineer	new		http://data.europa.eu/esco/occupation/b065b637-5cb5-44d9-8c39-08004b51734e
+2149.1	acoustical engineer	covered	acoustical-engineer	http://data.europa.eu/esco/occupation/b065b637-5cb5-44d9-8c39-08004b51734e
 2149.10	optical engineer	new		http://data.europa.eu/esco/occupation/ab3c4d3e-3189-47ad-82af-57cdae3cb589
 2149.10.1	photonics engineer	covered	photonics-engineer	http://data.europa.eu/esco/occupation/778c1d37-69f2-4184-ac98-03b7dbfba332
 2149.11	patent engineer	new		http://data.europa.eu/esco/occupation/e047b8f5-9491-4da2-8816-7aa37ad2370d
@@ -565,7 +565,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 2162.1.1	landscape designer	dup	landscape-architect	http://data.europa.eu/esco/occupation/a424aa0f-b3f1-41fb-901f-85e05fed83ed
 2163.1	industrial designer	likely-covered	commercial-industrial-designer	http://data.europa.eu/esco/occupation/ab7bccb2-6f81-4a3d-a0c0-fca5d47d2775
 2163.1.1	automotive designer	dup	commercial-industrial-designer	http://data.europa.eu/esco/occupation/1d8f8111-79dd-41dc-aa2a-12f3192dde3c
-2163.1.2	costume designer	new		http://data.europa.eu/esco/occupation/d1b1dfdf-7d60-430a-b569-7dd71b2ebeaa
+2163.1.2	costume designer	covered	costume-designer	http://data.europa.eu/esco/occupation/d1b1dfdf-7d60-430a-b569-7dd71b2ebeaa
 2163.1.3	fashion designer	covered	fashion-designer	http://data.europa.eu/esco/occupation/77bfd6e7-5598-4818-84cb-31e2651eb046
 2163.1.3.1	clothing fashion designer	likely-covered	fashion-designer	http://data.europa.eu/esco/occupation/d1a554d0-7ad6-4d42-897e-ed31d022fb0b
 2163.1.3.2	footwear designer	likely-covered	fashion-designer	http://data.europa.eu/esco/occupation/06f89f2c-c6e9-40c5-a4a5-0e34d5fbc184
@@ -593,7 +593,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 2166.13	stop-motion animator	niche		http://data.europa.eu/esco/occupation/364d9e9f-b14c-4905-b9e5-5de623dba268
 2166.14	video designer	likely-covered	graphic-designer	http://data.europa.eu/esco/occupation/c995fe34-0909-4ce3-b7b7-97945efede56
 2166.2	animation layout artist	niche		http://data.europa.eu/esco/occupation/951b9d94-9bf1-4771-877d-3a26b75d9e53
-2166.3	animator	new		http://data.europa.eu/esco/occupation/48c8eccb-4bd0-487e-a187-4953cbbe956e
+2166.3	animator	covered	animator	http://data.europa.eu/esco/occupation/48c8eccb-4bd0-487e-a187-4953cbbe956e
 2166.3.1	3D animator	niche		http://data.europa.eu/esco/occupation/52df9d56-efd4-48d0-ad93-59231943fc4c
 2166.4	art director	covered	art-director	http://data.europa.eu/esco/occupation/cb93fd23-1f51-4495-867a-936c1967066b
 2166.4.1	animation director	niche	art-director	http://data.europa.eu/esco/occupation/30b25ee4-da97-4167-8592-460217f6bdcc
@@ -927,7 +927,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 2511.16	integration engineer	likely-covered	software-engineer	http://data.europa.eu/esco/occupation/07e60525-1aad-4099-aaf3-2c7014c92212
 2511.17	IT auditor	new		http://data.europa.eu/esco/occupation/cdd3d773-75a4-4f35-bd1d-1ac720afcf9d
 2511.18	user experience analyst	niche	ux-designer	http://data.europa.eu/esco/occupation/faed411a-f920-4100-86a8-b877928b429c
-2511.2	data analyst	new		http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2
+2511.2	data analyst	covered	data-analyst	http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2
 2511.3	data scientist	covered	data-scientist	http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30
 2511.4	embedded system designer	dup	embedded-firmware-engineer	http://data.europa.eu/esco/occupation/10469d70-78a3-4650-9e29-d04de13c62c1
 2511.5	enterprise architect	new		http://data.europa.eu/esco/occupation/2bef94db-0088-4507-982a-2ca717529adb
@@ -1108,7 +1108,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 2643.6.2	subtitler	new		http://data.europa.eu/esco/occupation/ec2c0655-5ba0-4cc8-860a-977f73b37f34
 2651.1	artistic painter	dup	fine-artist	http://data.europa.eu/esco/occupation/374d925a-107b-4c99-bc8b-75483441f062
 2651.10	sculptor	dup	fine-artist	http://data.europa.eu/esco/occupation/94d94bd0-9ac3-4bd8-81c0-c3fdf551aa16
-2651.11	storyboard artist	new		http://data.europa.eu/esco/occupation/ae66ca51-e762-48b4-bd46-071dc87cb30d
+2651.11	storyboard artist	covered	storyboard-artist	http://data.europa.eu/esco/occupation/ae66ca51-e762-48b4-bd46-071dc87cb30d
 2651.12	video artist	niche	special-effects-animator	http://data.europa.eu/esco/occupation/7beefadd-ea05-4f59-bc4b-01075f27b937
 2651.2	art restorer	dup	museum-conservator	http://data.europa.eu/esco/occupation/09a40a9a-2b60-422c-abe4-96d829bc27df
 2651.3	cartoonist	new		http://data.europa.eu/esco/occupation/ecd0fad8-b099-4c47-93f6-dde9f6f6c5fc
@@ -1226,7 +1226,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 3115.1.5	heating, ventilation, air conditioning and refrigeration engineering technician	likely-covered	hvac-technician	http://data.europa.eu/esco/occupation/3ce9c89d-6f1a-48b5-942d-386e46e2fd06
 3115.1.6	industrial maintenance supervisor	dup	mechanics-installers-supervisor	http://data.europa.eu/esco/occupation/a9b20949-897b-481f-8642-d1f69263baff
 3115.1.7	marine engineering technician	niche		http://data.europa.eu/esco/occupation/04849c5c-9236-4a75-aabb-11c6d03e459c
-3115.1.8	marine surveyor	new		http://data.europa.eu/esco/occupation/384ed128-e86e-4dd8-96ff-b6e6657cb027
+3115.1.8	marine surveyor	covered	marine-surveyor	http://data.europa.eu/esco/occupation/384ed128-e86e-4dd8-96ff-b6e6657cb027
 3115.1.9	material stress analyst	new		http://data.europa.eu/esco/occupation/b9296f1a-a68b-4ac7-9904-f2cf1374fbaf
 3116.1	chemical engineering technician	likely-covered	chemical-technician	http://data.europa.eu/esco/occupation/35bc3847-58ad-46f5-8921-e58acc2762a6
 3116.1.1	asphalt laboratory technician	niche	civil-engineering-technician	http://data.europa.eu/esco/occupation/00634fc4-802a-461b-8af0-499273756f99
@@ -1279,7 +1279,7 @@ ISCO Code	Title	Status	Repo role	ESCO URI
 3119.7	footwear production technician	niche		http://data.europa.eu/esco/occupation/59dae100-fdfe-44bd-8bd8-a0d3cd813ce4
 3119.8	industrial engineering technician	covered	industrial-engineering-technician	http://data.europa.eu/esco/occupation/bcc21c63-7eee-4520-8fa7-43eefd389668
 3119.9	leather goods manufacturing technician	niche		http://data.europa.eu/esco/occupation/a645b7e5-dfa8-4cce-938f-2d6395a6b51d
-3121.1	mine supervisor	new		http://data.europa.eu/esco/occupation/5c14982e-375d-47c5-9ea1-e9bcf3884643
+3121.1	mine supervisor	covered	mine-supervisor	http://data.europa.eu/esco/occupation/5c14982e-375d-47c5-9ea1-e9bcf3884643
 3121.1.1	mine shift manager	niche		http://data.europa.eu/esco/occupation/23993e79-a0a0-4155-9f62-68e14ee65dab
 3122.1	dairy processing technician	niche	production-first-line-supervisor	http://data.europa.eu/esco/occupation/952c766a-db5c-42b2-809d-d14cbb02cdb6
 3122.2	food production planner	niche	production-planning-expediting-clerk	http://data.europa.eu/esco/occupation/623958d6-775c-4586-b928-86582d9d1b69
