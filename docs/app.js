@@ -21,12 +21,14 @@ let activeCategory = "";
 let shownCount = PAGE_SIZE;
 
 function cardHtml(r) {
+  // "active" only means the file is maintained; show how mature it is instead.
+  const [kind, label] = r.status === "active" ? ["maturity", r.maturity] : ["status", r.status];
   return `
     <a class="role-card" href="roles/${r.slug}/">
       <h3>${escapeHtml(titleCase(r.slug))}</h3>
       <div class="badges">
         <span class="badge">${escapeHtml(r.category)}</span>
-        <span class="badge status-${r.status}">${escapeHtml(r.status)}</span>
+        <span class="badge ${kind}-${escapeHtml(label)}">${escapeHtml(label)}</span>
       </div>
       <p>${escapeHtml(r.description)}</p>
     </a>

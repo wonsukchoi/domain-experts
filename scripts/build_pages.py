@@ -282,7 +282,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <meta name="twitter:image" content="https://domainexperts.dev/og-image.png">
 <script type="application/ld+json">{schema}</script>
 <script type="application/ld+json">{breadcrumb}</script>
-<script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c" data-domains="domainexperts.dev"></script>
 <script defer src="../../ga.js"></script>
 <script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
 <script defer src="/glitchtip.js"></script>
@@ -344,12 +344,14 @@ def related_roles_html(role, roles_by_category):
 
 def role_card_html(r):
     slug = r["slug"]
+    # "active" only means the file is maintained; show how mature it is instead.
+    kind, label = ("maturity", r["maturity"]) if r["status"] == "active" else ("status", r["status"])
     return (
         f'<a class="role-card" href="roles/{html.escape(slug)}/">\n'
         f"  <h3>{html.escape(title_case(slug))}</h3>\n"
         '  <div class="badges">\n'
         f'    <span class="badge">{html.escape(r["category"])}</span>\n'
-        f'    <span class="badge status-{html.escape(r["status"])}">{html.escape(r["status"])}</span>\n'
+        f'    <span class="badge {kind}-{html.escape(label)}">{html.escape(label)}</span>\n'
         "  </div>\n"
         f'  <p>{html.escape(r["description"])}</p>\n'
         "</a>"
