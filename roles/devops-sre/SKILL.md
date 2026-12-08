@@ -82,6 +82,7 @@ During an incident: terse, factual, timestamped updates on status and impact —
 - [SRE operational artifacts](references/artifacts.md) — filled error-budget worksheet, canary rollout plan, and blameless postmortem template.
 - [Red flags & diagnostics](references/red-flags.md) — signals an SRE notices instantly, with thresholds.
 - [Working vocabulary](references/vocabulary.md) — terms of art generalists get wrong or use loosely.
+- Related role: [solutions-architect](../solutions-architect/SKILL.md) — setting availability and recovery targets and the dependency design before there is a system to run.
 
 ## Sources
 

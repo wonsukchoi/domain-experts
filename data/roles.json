@@ -1,5 +1,5 @@
 {
-  "count": 957,
+  "count": 958,
   "roles": [
     {
       "slug": "accountant-controller",
@@ -17445,6 +17445,27 @@
       "last_audited": null,
       "audit_score": null,
       "skill": "roles/solar-thermal-installer/SKILL.md",
+      "references": [
+        "playbook.md",
+        "red-flags.md",
+        "vocabulary.md"
+      ],
+      "jurisdictions": [
+        "us"
+      ]
+    },
+    {
+      "slug": "solutions-architect",
+      "description": "Use when a task needs the judgment of a Solutions Architect \u2014 turning a business request into a target architecture with stated quality targets, checking an availability or recovery target against the dependency chain, choosing a disaster recovery or cloud migration strategy, or writing an architecture decision record that prices the rejected options.",
+      "category": "engineering",
+      "maturity": "draft",
+      "spec": 2,
+      "onet_soc_code": null,
+      "parent": null,
+      "status": "active",
+      "last_audited": null,
+      "audit_score": null,
+      "skill": "roles/solutions-architect/SKILL.md",
       "references": [
         "playbook.md",
         "red-flags.md",

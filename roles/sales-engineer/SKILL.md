@@ -97,6 +97,7 @@ To the champion: practical and workflow-first, in their vocabulary, not vendor t
 - [references/playbook.md](references/playbook.md) — load when scoping a POC, building a MEDDPICC scorecard, running a bake-off, or drafting an RFP response; filled templates with real numbers.
 - [references/red-flags.md](references/red-flags.md) — load when a deal feels off but you can't name why; smell tests with the first question to ask.
 - [references/vocabulary.md](references/vocabulary.md) — load when writing customer-facing or internal deal documentation and need precise, misuse-aware terms.
+- Related role: [solutions-architect](../solutions-architect/SKILL.md) — the target architecture, availability and migration choices behind a solution, before and after the technical win.
 
 ## Sources
 
