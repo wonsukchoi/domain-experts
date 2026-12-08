@@ -14,8 +14,6 @@ Figures in the filled examples are illustrative inputs. Replace them with measur
 | Peak load | 35 stock events per second, 3× average |
 | Out of scope | Replacing the point-of-sale system |
 
-Do not start options while "who accepts trade-offs" is empty.
-
 ## 2. Quality scenarios
 
 | Quality | Event | Required response | Proof |
@@ -28,33 +26,32 @@ Do not start options while "who accepts trade-offs" is empty.
 ## 3. Availability worksheet
 
 1. List every component a successful request must touch.
-2. Mark each hard (request fails without it) or soft (degrades).
+2. Mark each hard or soft (see vocabulary).
 3. Take each hard component's design goal. Where none is published, estimate MTBF / (MTBF + MTTR): 150 days between failures and 1 hour to recover gives about 99.97%.
-4. Multiply the hard ones.
+4. Multiply the availabilities of the hard ones. This assumes they fail independently; a shared cause makes the result wrong.
 5. For independent redundant copies use 100% minus the product of failure rates: two at 99.9% give 99.9999%.
-6. Compare with the target. On a miss, in order: make a dependency soft, shorten recovery time, add redundancy, renegotiate the target.
+6. Compare with the target and write the gap in hours per year before proposing a change.
 
 ## 4. Migration triage (filled)
 
 | Application | Evidence | Strategy | Reason |
 |---|---|---|---|
 | Old reporting server | No inbound connection for 90 days | Retire | Confirm with the owner, archive data first |
-| Intranet wiki | 8 users, 11% average CPU over 90 days | Repurchase | SaaS replaces servers and upkeep |
+| Document system | Licensed product, 400 users, vendor now sells it as SaaS | Repurchase | Removes server upkeep |
 | Order database | Self-managed, patching behind | Replatform | Move to a managed database |
-| 40 line-of-business VMs | Stable, no change planned | Rehost | Move first, optimize later |
+| 40 line-of-business VMs | No change planned in 12 months | Rehost | Nothing to gain from changing them during the move |
 | Plant controller app | Depends on special hardware | Retain | No cloud equivalent |
-| Pricing monolith | Blocks releases the business needs | Refactor after the move, or now if it cannot wait | Highest effort of the seven |
+| Pricing monolith | Data center lease ends 2027-06-30; refactor estimated at 11 months from 2026-12 | Rehost now | A refactor would finish about 4 months after the lease |
 
-AWS screening marks: under 5% average CPU and memory is a "zombie" application; 5 to 20% over 90 days is "idle". Either is a retirement candidate, not an automatic one. The seventh strategy, relocate, moves a whole platform to its cloud version without changing the application.
+AWS screening marks: average CPU and memory under 5% is a "zombie" application; 5 to 20% over 90 days is "idle". AWS lists these as reasons to retire and also as cases to retain in the source environment, so ask the owner. The seventh strategy, relocate, moves a platform to its cloud version without rewriting the application.
 
 ## 5. Strangler cutover
 
 1. Put a routing layer in front of the legacy system with no behavior change.
-2. Pick the first slice: one capability, low write volume, visible value (stated heuristic).
+2. Pick the first slice: one capability users notice, where under 10% of requests write (stated heuristic).
 3. Build it beside the legacy system; compare outputs on real reads.
 4. Shift traffic 1%, 10%, 50%, 100%, holding at each step for a full business cycle (stated heuristic).
 5. Keep the route back until the old code path is deleted.
-6. List every piece of transitional code with the slice that removes it.
 
 ## 6. Pre-go-live review
 

@@ -37,7 +37,7 @@ A scaled-down but working copy that can take traffic at reduced capacity at once
 
 ### Rehost / replatform / refactor
 Move unchanged; move with some optimization; change the architecture to use cloud features.
-**In use:** "Replatform the database, rehost the rest, refactor nothing before the deadline."
+**In use:** "Replatform the database and rehost the rest."
 **Common misuse:** Calling a lift and shift "cloud-native".
 
 ### Hard / soft dependency

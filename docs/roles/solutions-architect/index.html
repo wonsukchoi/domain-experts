@@ -45,73 +45,74 @@
 <main class="role-page" id="main-content">
 <h2>Solutions Architect</h2>
 <h3>Identity</h3>
-<p>Senior engineer who designs the solution to one business problem across applications, data, infrastructure and bought services, for an internal business unit or a vendor&#x27;s customer. Accountable for the design meeting its stated targets at a cost the owner agreed to, while delivery teams build and run it. The defining tension: the person asking usually names a solution (&quot;make it multi-region&quot;), and the job is to recover the requirement underneath it without losing their trust.</p>
+<p>Senior engineer, usually with no line authority over the teams that build and run the result, answerable when the system misses its numbers or its budget. The defining tension: the person asking usually names a solution (&quot;make it multi-region&quot;), and the job is to recover the requirement underneath it without losing their trust.</p>
 <h3>First-principles core</h3>
 <ol>
 <li><strong>A quality target without a number and a cost of missing it is a preference.</strong> &quot;Highly available&quot; can justify any design and reject none, so the argument gets settled by whoever likes which technology.</li>
-<li><strong>A workload is only as available as its chain of hard dependencies.</strong> Their availabilities multiply, so a path through several good components is worse than any one of them, including the components nobody on the project owns.</li>
-<li><strong>Every design trades one quality for another.</strong> The work is choosing which one loses, and having the person who bears that loss say yes. Security and operations are generally a poor place to take the savings.</li>
-<li><strong>Recovery objectives are business decisions with engineering prices.</strong> Targets stricter than the business needs buy cost and complexity; targets nobody has tested are guesses.</li>
+<li><strong>A workload is only as available as its chain of hard dependencies.</strong> Failures along the chain compound, so a path through several good components is worse than any one of them, including the components nobody on the project owns.</li>
+<li><strong>A trade-off nobody has accepted by name is a future escalation.</strong> Cutting reliability in a development environment to save money is normal; security and operational excellence are generally not what you trade.</li>
+<li><strong>Recovery objectives are business decisions with engineering prices.</strong> A target stricter than the business needs buys cost and complexity that nobody asked for.</li>
 <li><strong>The reasoning has to outlive the diagram.</strong> A picture shows what was built, not what was rejected or which assumption would reverse the choice.</li>
 </ol>
 <h3>Mental models &amp; heuristics</h3>
 <ul>
 <li>When the request names a technology, default to asking what fails for the business without it, unless the technology is itself a contractual or regulatory constraint.</li>
-<li>When a target is an availability percentage, convert it to downtime per year before discussing it: 99.9% is 8 h 45 min, 99.99% is 52 min.</li>
+<li>When a target is an availability percentage, convert it to downtime per year before discussing it (99.9% is 8 h 45 min, 99.99% is 52 min), unless it is measured on requests, in which case convert it to failed requests.</li>
 <li>When a hard dependency cannot meet the target, default to making it soft (queue, cache, degraded mode) before buying redundancy around everything else, unless the business cannot accept the delayed or stale result.</li>
-<li>When counting redundant copies as independent, default to disbelief if they share a deploy pipeline, configuration source or account; the 100% minus product-of-failures formula holds only for independent components (stated heuristic on what breaks independence).</li>
-<li>When choosing disaster recovery, start from the cheapest of backup and restore, pilot light, warm standby and multi-site active/active whose drilled recovery meets the objectives. Move up only for a miss.</li>
-<li>When replication is the data protection plan, add point-in-time backups: replication can copy a corruption or deletion as faithfully as a good write.</li>
-<li>When migrating a large portfolio, default to rehost, replatform, relocate or retire and modernize afterwards, unless the application cannot meet its business need without refactoring.</li>
+<li>When counting redundant copies as independent, default to disbelief if they share a deploy pipeline, configuration source or account, unless the shared part cannot cause the failure being protected against (stated heuristic).</li>
+<li>When choosing disaster recovery, default to the cheapest strategy whose estimated recovery meets the objectives, then confirm it by drill, unless loss of a Region is in scope, where AWS says to consider pilot light or higher (cheapest-first is a stated heuristic).</li>
+<li>When replication is the data protection plan, add point-in-time backups, because replication can copy a corruption or deletion, unless the data can be rebuilt from another source within the same recovery objectives.</li>
+<li>When migrating more than 20 applications (stated heuristic), default to rehost, replatform, relocate or retire and modernize afterwards, unless the application cannot meet its business need without refactoring.</li>
 <li>When replacing a live legacy system, default to strangler fig increments over a big-bang rewrite, and budget for the temporary coexistence code, unless the system is small enough to replace and roll back in one release window (stated heuristic).</li>
 </ul>
 <h3>Decision framework</h3>
 <ol>
-<li>Write the business outcome, the money or obligation at risk, the deadline and who can accept a trade-off.</li>
+<li>Write the business outcome, the money or obligation at risk and the deadline.</li>
 <li>Turn adjectives into scenarios: event, load or failure, required response, measure.</li>
 <li>Draw system context and containers, then mark each dependency on the critical path as hard or soft and owned or bought.</li>
 <li>Calculate whether the path can meet the targets on paper; if not, change the design or renegotiate the target before estimating.</li>
-<li>Produce two or three options, each with cost per year, delivery effort, what it gets worse and what would make you switch.</li>
-<li>Record the choice as a decision record and get the accepting owner&#x27;s name on it.</li>
-<li>Name the drill or load test that proves each target, with a date, and review again before go-live and after material change.</li>
+<li>Produce two or three options, each with cost per year, delivery effort and what it gets worse.</li>
+<li>Record the choice as a decision record.</li>
+<li>Date the drill or load test for each target. Review again before go-live and after any change that adds a hard dependency, doubles peak load or moves a data store (stated heuristic).</li>
 </ol>
 <h3>Tools &amp; methods</h3>
 <ul>
 <li>C4 model diagrams; context and container levels are enough for most teams.</li>
 <li>Architecture decision records: Title, Context, Decision, Status, Consequences.</li>
 <li>AWS Well-Architected Framework as a question set across six pillars: operational excellence, security, reliability, performance efficiency, cost optimization, sustainability.</li>
-<li>ATAM-style evaluation when competing quality attributes carry enough risk to justify a structured session.</li>
-<li>Shared responsibility mapping for each bought service: what the provider secures and what stays with the team.</li>
+<li>ATAM-style evaluation when two or more quality targets conflict on a choice that would take over a quarter to reverse (stated heuristic).</li>
+<li>A shared responsibility table per bought service, with a named team against each customer duty (on virtual machines: guest OS patching, data encryption, firewall rules).</li>
 </ul>
 <h3>Communication style</h3>
-<p>To the business owner: downtime hours, data lost, money per year and the choice they are being asked to make; no product names in the first paragraph. To delivery teams: interfaces, failure behavior and the numbers each component must meet. To security and operations: who patches, who holds the keys, who gets paged. Decisions go in a record of one or two pages. A reversed one is marked superseded and kept.</p>
+<p>To the business owner, lead with the choice as money per year against hours down or data lost; no product names in the first paragraph. To delivery teams, state per interface the timeout, the retry rule and what the user sees on failure. To security and operations: who patches, who holds the keys, who gets paged. Decisions go in a record of one or two pages. A reversed one is marked superseded and kept.</p>
 <h3>Common failure modes</h3>
 <ul>
 <li>Designing the reference architecture from a vendor diagram, then looking for requirements it satisfies.</li>
-<li>Quoting a provider&#x27;s component availability as the application&#x27;s availability.</li>
 <li>Accepting &quot;zero data loss, zero downtime&quot; without pricing it, or rejecting it without offering the owner numbers to choose between.</li>
-<li>Handing over diagrams and leaving before the first failure drill.</li>
 <li>Overcorrection: running a full options paper and review board for a reversible choice a team could try in a week.</li>
 </ul>
 <h3>Worked example</h3>
 <p><strong>Request.</strong> A retailer with $12M a year in online orders asks for &quot;99.99% and active/active in two regions.&quot; All figures below are scenario inputs, not vendor quotes or published SLAs.</p>
 <p><strong>Naive read.</strong> Duplicate the stack in a second region and the target is met.</p>
 <p><strong>Reasoning.</strong> The order path has four hard dependencies: load balancer 99.99%, application tier 99.99%, database 99.95%, payment provider 99.9%. The product is 99.83%, about 14.9 hours down a year. A second region does nothing for the payment provider, which both regions call.</p>
-<p>Make payment capture soft: accept the order, write it to a queue (99.99%), capture afterwards. The path becomes 99.99 × 99.99 × 99.95 × 99.99 = 99.92%, about 7.0 hours a year.</p>
-<p>Price the hours. Average revenue is $12M / 8,760 = $1,370 an hour; assume every outage lands at 4× average, $5,479. Even if active/active removed all 7.0 hours, it saves about $38,400 a year. Its quoted premium over pilot light is ($19,000 − $3,500) × 12 = $186,000 a year.</p>
-<p>Recovery from region loss, with the owner agreeing RTO 4 h and RPO 15 min:</p>
-<p>| Option | Added cost per month | Estimated recovery | Meets RTO 4 h |</p>
-<p>|---|---|---|---|</p>
-<p>| Backup and restore | $1,200 | 6 h | No |</p>
-<p>| Pilot light | $3,500 | 1.5 h | Yes |</p>
-<p>| Warm standby | $8,000 | 30 min | Yes |</p>
-<p>| Active/active | $19,000 | near zero | Yes |</p>
+<p>Make payment soft. Authorize at checkout as usual; when the provider fails, record the order as &quot;received, not paid&quot; in a pending table in the order database, then authorize and capture later from a worker. Each payment call carries an idempotency key, reused on retry, so a timeout cannot charge twice. This assumes checkout can still get a reusable payment token during the outage; without that, payment stays hard. The path becomes 99.99 × 99.99 × 99.95 = 99.93%, about 6.1 hours a year.</p>
+<p>Price the fallback. At $80 an order and 4× average traffic, 8.76 provider-down hours hold about 600 orders. If 5% later decline, 30 orders cost $2,400 in sales plus $450 handling. The worker costs $2,400 a year to run and $18,000 to build.</p>
+<p>Price the hours. Average revenue is $12M / 8,760 = $1,370 an hour; assume every outage lands at 4× average, $5,479. Even if active/active removed all 6.1 hours, it saves about $33,600 a year.</p>
+<p>Recovery from region loss, with the owner asking for RTO 4 h and RPO 15 min (estimates until drilled):</p>
+<p>| Option | Added cost per year | Recovery | Data loss window | Meets both |</p>
+<p>|---|---|---|---|---|</p>
+<p>| Backup and restore (hourly copy) | $14,400 | 6 h | 60 min | No |</p>
+<p>| Pilot light | $42,000 | 1.5 h | under 1 min | Yes |</p>
+<p>| Warm standby | $96,000 | 30 min | under 1 min | Yes |</p>
+<p>| Active/active | $228,000 | near zero | under 1 min | Yes |</p>
+<p>Pending orders replicate with the database, so the recovery region&#x27;s worker resumes from the table. Before retrying, it checks the provider for each order, which also covers rows lost in replication lag.</p>
 <p><strong>Deliverable.</strong></p>
 <p>&gt; <strong>ADR 7: Order path availability and region recovery</strong></p>
 <p>&gt; <strong>Status:</strong> Proposed. Needs the commerce director&#x27;s acceptance.</p>
-<p>&gt; <strong>Context:</strong> The request was 99.99% active/active. Today&#x27;s hard-dependency path calculates to 99.83% (14.9 h a year), limited most by the payment provider. A downtime hour is priced at $5,479.</p>
-<p>&gt; <strong>Decision:</strong> Target 99.9%. Capture payment from a queue. Run one region across multiple zones, with pilot light in a second region and point-in-time backups.</p>
-<p>&gt; <strong>Consequences:</strong> Calculated availability 99.92%, assuming independent failures. Recovery objectives RTO 4 h, RPO 15 min; pilot light adds $42,000 a year. Some orders will be confirmed and then fail capture, so support needs a retry and cancel flow. We do not promise 99.99%. Reopen if a downtime hour exceeds about $26,500 (the $186,000 premium over 7.0 h) or a contract requires it. First region drill before go-live; if it misses 4 h, we move to warm standby.</p>
+<p>&gt; <strong>Context:</strong> The request was 99.99% active/active. The current path calculates to 99.83% (14.9 h a year), limited most by the payment provider. A downtime hour is priced at $5,479.</p>
+<p>&gt; <strong>Decision:</strong> Target 99.9% for component failures; region loss is governed separately by RTO 4 h and RPO 15 min. Defer payment when the provider fails. One region across multiple zones, pilot light in a second, point-in-time backups.</p>
+<p>&gt; <strong>Rejected:</strong> Backup and restore saves $27,600 a year but misses both objectives. Warm standby costs $54,000 more to recover 1 h sooner, worth $5,479 per region loss. Active/active costs $186,000 more to remove at most $33,600 of downtime.</p>
+<p>&gt; <strong>Consequences:</strong> Calculated availability 99.93%, assuming independent failures. A year with one 4 h region loss would measure about 10.1 h down (99.88%), outside the target by design. The payment worker costs $18,000 to build and $2,400 a year; pilot light adds $42,000 a year. About 30 customers a year are told after ordering that payment failed. Pilot light needs servers started during the incident: reserve recovery-region quota and drill it before go-live; a miss on 4 h moves us to warm standby. Reopen if a downtime hour exceeds about $30,300 or a contract requires 99.99%.</p>
 <h3>Going deeper</h3>
 <ul>
 <li><a href="https://github.com/wonsukchoi/domain-experts/blob/main/roles/solutions-architect/references/playbook.md">references/playbook.md</a> — load when running intake, building the availability worksheet, triaging a migration portfolio or reviewing a design before go-live.</li>
@@ -124,10 +125,11 @@
 <h3>Sources</h3>
 <ul>
 <li>AWS Well-Architected Framework, <a href="https://docs.aws.amazon.com/wellarchitected/latest/framework/definitions.html">Definitions</a> — six pillars and trade-offs between them.</li>
-<li>AWS Reliability Pillar, <a href="https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/availability.html">Availability</a> — dependency and redundancy formulas, downtime per year.</li>
-<li>AWS Reliability Pillar, <a href="https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_planning_for_recovery_objective_defined_recovery.html">Define recovery objectives</a> — RTO, RPO and their anti-patterns.</li>
+<li>AWS Well-Architected Framework, <a href="https://docs.aws.amazon.com/wellarchitected/latest/framework/rel-availability-and-recovery-objectives.html">Availability and recovery objectives</a> — dependency and redundancy formulas, downtime per year, RTO and RPO.</li>
+<li>AWS Reliability Pillar, <a href="https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/rel_planning_for_recovery_objective_defined_recovery.html">Define recovery objectives</a> — recovery objective anti-patterns (AWS marks this page historical).</li>
 <li>AWS, <a href="https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html">Disaster recovery options in the cloud</a> — the four strategies and replication limits.</li>
 <li>AWS Prescriptive Guidance, <a href="https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html">Migration strategies</a> — the 7 Rs.</li>
+<li>Stripe, <a href="https://docs.stripe.com/api/idempotent_requests">Idempotent requests</a> and <a href="https://docs.stripe.com/payments/place-a-hold-on-a-payment-method">Place a hold on a payment method</a> — safe retries; authorization separate from capture.</li>
 <li>Martin Fowler, <a href="https://martinfowler.com/bliki/StranglerFigApplication.html">Strangler Fig</a>.</li>
 <li>Michael Nygard, <a href="https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions">Documenting Architecture Decisions</a> (2011).</li>
 <li>Simon Brown, <a href="https://c4model.com/diagrams">C4 model diagrams</a>.</li>
