@@ -68,7 +68,7 @@ To the business owner, lead with the choice as money per year against hours down
 
 **Reasoning.** The order path has four hard dependencies: load balancer 99.99%, application tier 99.99%, database 99.95%, payment provider 99.9%. The product is 99.83%, about 14.9 hours down a year. A second region does nothing for the payment provider, which both regions call.
 
-Make payment soft. Authorize at checkout as usual; when the provider fails, record the order as "received, not paid" in a pending table in the order database, then authorize and capture later from a worker. Each payment call carries an idempotency key, reused on retry, so a timeout cannot charge twice. This assumes checkout can still get a reusable payment token during the outage; without that, payment stays hard. The path becomes 99.99 × 99.99 × 99.95 = 99.93%, about 6.1 hours a year.
+Make payment soft. Authorize at checkout as usual; when the provider fails, record the order as "received, not paid" in a pending table in the order database, then authorize and capture later from a worker. Each payment call carries an idempotency key, reused when retrying a timeout. After a server error, or once the key may have expired (Stripe can drop keys after 24 hours), check the payment status first and send a new key only if no payment exists. This assumes checkout can still get a reusable payment token during the outage; without that, payment stays hard. The path becomes 99.99 × 99.99 × 99.95 = 99.93%, about 6.1 hours a year.
 
 Price the fallback. At $80 an order and 4× average traffic, 8.76 provider-down hours hold about 600 orders. If 5% later decline, 30 orders cost $2,400 in sales plus $450 handling. The worker costs $2,400 a year to run and $18,000 to build.
 
@@ -83,7 +83,7 @@ Recovery from region loss, with the owner asking for RTO 4 h and RPO 15 min (est
 | Warm standby | $96,000 | 30 min | under 1 min | Yes |
 | Active/active | $228,000 | near zero | under 1 min | Yes |
 
-Pending orders replicate with the database, so the recovery region's worker resumes from the table. Before retrying, it checks the provider for each order, which also covers rows lost in replication lag.
+Pending orders replicate with the database, so the recovery region's worker resumes from the table and checks the provider before retrying each one. A row lost in replication lag is not there to retry: after failover, match the provider's records, tagged with the order ID, against the order table for that window. An order the provider never saw can still be lost, within the 15 min RPO.
 
 **Deliverable.**
 
@@ -91,8 +91,8 @@ Pending orders replicate with the database, so the recovery region's worker resu
 > **Status:** Proposed. Needs the commerce director's acceptance.
 > **Context:** The request was 99.99% active/active. The current path calculates to 99.83% (14.9 h a year), limited most by the payment provider. A downtime hour is priced at $5,479.
 > **Decision:** Target 99.9% for component failures; region loss is governed separately by RTO 4 h and RPO 15 min. Defer payment when the provider fails. One region across multiple zones, pilot light in a second, point-in-time backups.
-> **Rejected:** Backup and restore saves $27,600 a year but misses both objectives. Warm standby costs $54,000 more to recover 1 h sooner, worth $5,479 per region loss. Active/active costs $186,000 more to remove at most $33,600 of downtime.
-> **Consequences:** Calculated availability 99.93%, assuming independent failures. A year with one 4 h region loss would measure about 10.1 h down (99.88%), outside the target by design. The payment worker costs $18,000 to build and $2,400 a year; pilot light adds $42,000 a year. About 30 customers a year are told after ordering that payment failed. Pilot light needs servers started during the incident: reserve recovery-region quota and drill it before go-live; a miss on 4 h moves us to warm standby. Reopen if a downtime hour exceeds about $30,300 or a contract requires 99.99%.
+> **Rejected:** Backup and restore saves $27,600 a year but misses both objectives. Warm standby costs $54,000 more to recover 1 h sooner, worth $5,479 per region loss. Active/active costs $186,000 more to remove at most $33,600 of component-failure downtime, plus about $8,200 per region loss.
+> **Consequences:** Calculated availability 99.93%, assuming independent failures and that payment tokens can still be issued while authorization is down; if they cannot, it is 99.83% and misses the target. A year with one 4 h region loss would measure about 10.1 h down (99.88%), outside the target by design. The payment worker costs $18,000 to build and $2,400 a year; pilot light adds $42,000 a year. About 30 customers a year are told after ordering that payment failed. Pilot light needs servers started during the incident: reserve recovery-region quota and drill it before go-live; a miss on 4 h moves us to warm standby. Reopen if a downtime hour exceeds about $24,400 (at one region loss a year; $30,300 with none) or a contract requires 99.99%.
 
 ## Going deeper
 
