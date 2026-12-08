@@ -14,6 +14,9 @@ const loadMoreBtn = document.getElementById("load-more");
 const PAGE_SIZE = 60;
 
 let roles = [];
+// "loading" | "ready" | "failed". Until the list is here, the pre-rendered
+// cards stay: filtering an empty list would claim that nothing matches.
+let loadState = "loading";
 let activeCategory = "";
 let shownCount = PAGE_SIZE;
 
@@ -83,6 +86,11 @@ function render() {
 
   searchClear.classList.toggle("visible", q.length > 0);
 
+  if (loadState !== "ready") {
+    showLoadStatus();
+    return;
+  }
+
   const terms = q ? queryTerms(q) : [];
   const filtered = roles.filter(r => {
     const matchesQuery = !terms.length || matchesTerms(r, terms);
@@ -115,6 +123,23 @@ function render() {
   }
 }
 
+function showLoadStatus() {
+  if (loadState === "loading") {
+    resultCount.textContent = "Loading roles...";
+    return;
+  }
+  resultCount.textContent = "The role list could not load. ";
+  const retry = document.createElement("button");
+  retry.type = "button";
+  retry.textContent = "Try again";
+  retry.addEventListener("click", () => {
+    loadState = "loading";
+    showLoadStatus();
+    init();
+  });
+  resultCount.appendChild(retry);
+}
+
 function resetAndRender() {
   shownCount = PAGE_SIZE;
   render();
@@ -140,9 +165,18 @@ function setActiveCategory(cat) {
 }
 
 async function init() {
-  const res = await fetch("data/roles.json");
-  const data = await res.json();
+  let data;
+  try {
+    const res = await fetch("data/roles.json");
+    if (!res.ok) throw new Error(`roles.json ${res.status}`);
+    data = await res.json();
+  } catch (err) {
+    loadState = "failed";
+    showLoadStatus();
+    return;
+  }
   roles = data.roles;
+  loadState = "ready";
   roleCountEl.textContent = data.count;
 
   const categories = [...new Set(roles.map(r => r.category))].sort();
