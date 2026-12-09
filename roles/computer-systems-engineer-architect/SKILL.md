@@ -88,6 +88,7 @@ Gap narrows from a naive $230K to an actual $60K, and the in-house option remove
 - [references/artifacts.md](references/artifacts.md) — filled ICD skeleton, N² interface matrix, VCRM, TPM tracking table, build-vs-buy total-cost worksheet.
 - [references/red-flags.md](references/red-flags.md) — smell tests for interface drift, unverifiable requirements, and TPM margin erosion.
 - [references/vocabulary.md](references/vocabulary.md) — terms of art (baseline, allocation, verification vs. validation, and more) generalists misuse.
+- Related role: [solutions-architect](../solutions-architect/SKILL.md) — one business problem across applications, cloud services and bought components, with availability, recovery and cost trade-offs.
 
 ## Sources
 

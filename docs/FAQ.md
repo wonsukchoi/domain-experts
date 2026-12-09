@@ -12,7 +12,6 @@ Answers to recurring questions and pointers to the right doc for each workflow. 
 | Understand the quality bar / rubric | [AUTHORING.md](../AUTHORING.md) |
 | Cut an npm release | [AGENTS.md § Release (npm)](../AGENTS.md#release-npm) |
 | See what's already covered | [ROADMAP.md](../ROADMAP.md) or `npx domain-experts search <keyword>` |
-| See what changed session-to-session | [docs/CONTEXT.md](./CONTEXT.md) |
 
 ## Why did lint fail?
 
@@ -50,7 +49,7 @@ The maintainer only — it needs interactive 2FA, so an agent can't do it. Agent
 
 ## Where do parity/eval questions come from and how do I add more?
 
-`evals/parity/harvest_stackexchange.py` harvests real practitioner-answered questions. See [docs/CONTEXT.md](./CONTEXT.md) for current parity-set coverage per role — thin sets are a known gap, growing them is higher priority than adding new roles right now.
+`evals/parity/harvest_stackexchange.py` harvests real practitioner-answered questions. Thin sets are a known gap, growing them is higher priority than adding new roles right now.
 
 ## I found something wrong in a role I actually work in — what's the fastest fix?
 
