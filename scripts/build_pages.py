@@ -418,6 +418,12 @@ AI_CRAWLERS = [
 # content changes; a build alone must not make it look fresh.
 STATIC_PAGES = [
     (
+        "claude-subagents.html",
+        "Claude subagents guide",
+        "what a Claude Code subagent is, its file format, and how to preload a job-role skill into one.",
+        "2026-12-14",
+    ),
+    (
         "claude-skills.html",
         "Claude skills guide",
         "what a Claude skill is and how to install a job-role skill into Claude Code "
