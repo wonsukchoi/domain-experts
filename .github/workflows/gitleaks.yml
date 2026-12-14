@@ -1,0 +1,42 @@
+# Fails when a commit pushed to this repo adds something that looks like a
+# secret (API key, token, private key). Only the pushed commits are scanned, not
+# old history: known old findings are left alone on purpose. A false positive:
+# add its Fingerprint (printed in the log) to .gitleaksignore.
+name: Secret scan
+
+on:
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  gitleaks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          fetch-depth: 0
+
+      - name: Install gitleaks
+        run: |
+          v=8.30.1
+          curl -sSfL -o "$RUNNER_TEMP/gl.tgz" "https://github.com/gitleaks/gitleaks/releases/download/v${v}/gitleaks_${v}_linux_x64.tar.gz"
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $RUNNER_TEMP/gl.tgz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/gl.tgz" -C "$RUNNER_TEMP" gitleaks
+
+      - name: Scan pushed commits
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            # New branch (or force push): every commit not already on the default branch.
+            if [ "$GITHUB_REF_NAME" = "$DEFAULT_BRANCH" ]; then range="-1 $AFTER"; else range="origin/$DEFAULT_BRANCH..$AFTER"; fi
+          else
+            range="$BEFORE..$AFTER"
+          fi
+          echo "Scanning $range"
+          "$RUNNER_TEMP/gitleaks" git --redact --no-banner --log-opts="$range" .
