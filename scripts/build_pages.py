@@ -90,8 +90,8 @@ def _trim_dangling(text):
     return " ".join(words)
 
 
-def seo_description(slug, category, description):
-    name = title_case(slug)
+def seo_description(slug, category, description, name=None):
+    name = name or title_case(slug)
     bullet = _first_use_case(description)
     cat = category.replace("-", " ")
     if not bullet:
@@ -108,6 +108,8 @@ def seo_description(slug, category, description):
             break
         out = cand
     out = _trim_dangling(out)
+    if not out:
+        return f"{name} AI agent skill: {cat} domain expertise."
     return prefix + out[0].lower() + out[1:] + "."
 
 
@@ -117,6 +119,32 @@ def split_frontmatter(text):
         if end != -1:
             return text[end + 4:].lstrip("\n")
     return text
+
+
+LEADING_H1 = re.compile(r"\A\s*# +(.+?)\s*(?:\n|\Z)")
+
+
+def role_name(body, slug):
+    """Display name for a role page: the SKILL.md "# " title line.
+
+    title_case(slug) loses the real occupation name on about 400 of ~950
+    roles ("advertising-promotions-manager" -> "Advertising Promotions
+    Manager", where SKILL.md says "Advertising and Promotions Manager", the
+    O*NET title searchers type). Falls back to title_case(slug) when the body
+    has no leading title line.
+    """
+    m = LEADING_H1.match(body)
+    return m.group(1) if m else title_case(slug)
+
+
+def onet_html(code):
+    """Link to the role's O*NET OnLine occupation summary, or "" without a code."""
+    if not code or not re.fullmatch(r"\d{2}-\d{4}\.\d{2}", code):
+        return ""
+    return (
+        '  <p class="source-link">O*NET-SOC occupation: '
+        f'<a href="https://www.onetonline.org/link/summary/{code}">{code}</a></p>\n'
+    )
 
 
 INLINE_CODE = re.compile(r"`([^`]+)`")
@@ -297,7 +325,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <main class="role-page" id="main-content">
 {content}
   <p class="source-link"><a href="{source}">View SKILL.md source on GitHub</a> &middot; maturity: {maturity}</p>
-{jurisdictions}{related_roles}</main>
+{onet}{jurisdictions}{related_roles}</main>
 <footer>
   <p>Install this role: <code>npx domain-experts add {slug}</code></p>
   <p class="legal-links"><a href="../../about.html">About</a> &middot; <a href="../../privacy.html">Privacy</a> &middot; <a href="../../terms.html">Terms</a></p>
@@ -597,22 +625,26 @@ def build():
             continue
         raw = skill_path.read_text()
         body = split_frontmatter(raw)
+        name = role_name(body, slug)
         content_html = markdown_to_html(body, slug)
         canonical = f"{SITE_URL}/roles/{slug}/"
-        schema = json_ld({
+        term = {
             "@context": "https://schema.org",
             "@type": "DefinedTerm",
-            "name": title_case(slug),
+            "name": name,
             "description": r["description"],
             "url": canonical,
             "inDefinedTermSet": f"{SITE_URL}/",
-        })
+        }
+        if onet_html(r.get("onet_soc_code")):
+            term["termCode"] = r["onet_soc_code"]
+        schema = json_ld(term)
         breadcrumb = json_ld({
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "Domain Experts", "item": f"{SITE_URL}/"},
-                {"@type": "ListItem", "position": 2, "name": title_case(slug), "item": canonical},
+                {"@type": "ListItem", "position": 2, "name": name, "item": canonical},
             ],
         })
 
@@ -626,8 +658,8 @@ def build():
         jurisdictions_html = f'  <p class="jurisdictions">Jurisdiction: {badges}</p>\n'
 
         page = PAGE_TEMPLATE.format(
-            name=html.escape(title_case(slug)),
-            seo_description=html.escape(seo_description(slug, r["category"], r["description"])),
+            name=html.escape(name),
+            seo_description=html.escape(seo_description(slug, r["category"], r["description"], name)),
             canonical=canonical,
             content=content_html,
             source=html.escape(REPO_BLOB + r["skill"]),
@@ -637,6 +669,7 @@ def build():
             slug=slug,
             schema=schema,
             breadcrumb=breadcrumb,
+            onet=onet_html(r.get("onet_soc_code")),
             jurisdictions=jurisdictions_html,
             related_roles=related_roles_html(r, link_groups),
         )
