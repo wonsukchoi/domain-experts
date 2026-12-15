@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Claude subagents: what they are and how to create one — Domain Experts</title>
+<meta name="description" content="What a Claude Code subagent is, where the file goes, the frontmatter fields, how Claude picks one, and how to give a subagent a job-role skill.">
+<link rel="canonical" href="https://domainexperts.dev/claude-subagents.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Claude subagents: what they are and how to create one">
+<meta property="og:description" content="What a Claude Code subagent is, where the file goes, the frontmatter fields, how Claude picks one, and how to give a subagent a job-role skill.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Domain Experts">
+<meta property="og:url" content="https://domainexperts.dev/claude-subagents.html">
+<meta property="og:image" content="https://domainexperts.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude subagents: what they are and how to create one">
+<meta name="twitter:description" content="What a Claude Code subagent is, where the file goes, the frontmatter fields, how Claude picks one, and how to give a subagent a job-role skill.">
+<meta name="twitter:image" content="https://domainexperts.dev/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to restart Claude Code after adding a subagent?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Claude Code watches the .claude/agents/ folders and picks up a new file within a few seconds. If Claude cannot find the new subagent, restart Claude Code and try again."}}, {"@type": "Question", "name": "What is the difference between a subagent and a skill?", "acceptedAnswer": {"@type": "Answer", "text": "A skill is a set of instructions that runs in your main conversation. A subagent is a separate worker with its own context window, system prompt and tool access. A subagent can preload skills."}}, {"@type": "Question", "name": "Can a subagent start other subagents?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, up to a depth limit. The CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH setting changes it, and a value of 1 turns nesting off."}}, {"@type": "Question", "name": "Which fields are required?", "acceptedAnswer": {"@type": "Answer", "text": "Only name and description."}}]}</script>
+<script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
+</head>
+<body id="top">
+<a href="#main-content" class="skip-link">Skip to content</a>
+<header>
+  <p class="links"><a href="index.html" class="back-link">&larr; All roles</a></p>
+  <h1>Claude subagents</h1>
+  <p class="tagline">what they are and how to create one</p>
+</header>
+<main class="role-page" id="main-content">
+
+<p>A Claude Code subagent is a separate assistant that handles one kind of task. In the <a href="https://code.claude.com/docs/en/sub-agents">Claude Code docs</a>' words, each one &ldquo;runs in its own context window with a custom system prompt, specific tool access, and your permission rules.&rdquo; Use one when a side task would fill your main conversation with search results or logs you will not need again, or when you keep asking for the same kind of worker.</p>
+
+<h2>Where the file goes</h2>
+<p>A subagent is one Markdown file:</p>
+<ul>
+  <li><code>.claude/agents/</code> for the current project.</li>
+  <li><code>~/.claude/agents/</code> for all your projects.</li>
+</ul>
+<p>Plugins and organisation-managed settings can add more. When two subagents share a name, the higher-priority location wins, and a project file beats a user file.</p>
+
+<h2>How to create a subagent</h2>
+<p>Ask Claude to write it for you, or create the file yourself. This is the example from the docs, saved as <code>.claude/agents/code-reviewer.md</code>:</p>
+<pre tabindex="0"><code>---
+name: code-reviewer
+description: Reviews code for quality and best practices
+tools: Read, Glob, Grep
+model: sonnet
+---
+
+You are a code reviewer. When invoked, analyze the code and provide
+specific, actionable feedback on quality, security, and best practices.</code></pre>
+<p>Only <code>name</code> and <code>description</code> are required. <code>tools</code> limits what the subagent can do, and <code>model</code> picks the model it runs on. Field names must match exactly: Claude Code ignores a field it does not recognise without reporting an error.</p>
+
+<h2>How Claude uses it</h2>
+<p>Claude reads each subagent's <code>description</code> to decide when to hand a task over, so say plainly when it should be used. You can also ask for one by name:</p>
+<pre tabindex="0"><code>Use the code-reviewer agent to look at this change</code></pre>
+<p>Claude Code also ships built-in subagents, including Explore for searching a codebase, Plan for plan mode, and a general-purpose agent.</p>
+
+<h2>Give a subagent the judgment of a role</h2>
+<p>The <code>skills</code> field preloads skills into a subagent when it starts. That lets a subagent work with the decision thresholds and failure modes of a specific job from this library. Install the role into your project:</p>
+<pre tabindex="0"><code>npx domain-experts add lawyer-contracts</code></pre>
+<p>Then save this as <code>.claude/agents/contract-reviewer.md</code>:</p>
+<pre tabindex="0"><code>---
+name: contract-reviewer
+description: Reviews commercial contracts and proposes fallback wording
+tools: Read, Glob, Grep
+skills:
+  - lawyer-contracts
+---
+
+Review the contract you are given. List each risky clause, why it is risky,
+and the fallback position you would propose.</code></pre>
+<p>Browse the <a href="index.html">role index</a> for other jobs, or read <a href="claude-skills.html">what a Claude skill is</a> first. Every role is marked <code>draft</code>: none has been reviewed by a practitioner yet, so treat the output as a second opinion, not professional advice.</p>
+
+<h2>FAQ</h2>
+
+<h3>Do I need to restart Claude Code after adding a subagent?</h3>
+<p>Usually not. Claude Code watches the .claude/agents/ folders and picks up a new file within a few seconds. If Claude cannot find the new subagent, restart Claude Code and try again.</p>
+
+<h3>What is the difference between a subagent and a skill?</h3>
+<p>A skill is a set of instructions that runs in your main conversation. A subagent is a separate worker with its own context window, system prompt and tool access. A subagent can preload skills.</p>
+
+<h3>Can a subagent start other subagents?</h3>
+<p>Yes, up to a depth limit. The CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH setting changes it, and a value of 1 turns nesting off.</p>
+
+<h3>Which fields are required?</h3>
+<p>Only name and description.</p>
+
+<p class="legal-links">Checked against the <a href="https://code.claude.com/docs/en/sub-agents">Claude Code subagents docs</a> on 14 December 2026.</p>
+
+</main>
+<footer>
+  <p>Open source, MIT licensed. <a href="https://github.com/wonsukchoi/domain-experts">Fork it on GitHub</a>.</p>
+  <p class="legal-links"><a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
+</footer>
+<a href="#top" class="to-top" id="to-top" aria-label="Back to top">&uarr;</a>
+<script src="to-top.js" defer></script>
+</body>
+</html>
