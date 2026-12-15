@@ -27,12 +27,12 @@ jobs:
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "20"
+          node-version: "24"
           registry-url: "https://registry.npmjs.org"
 
       # Trusted publishing needs npm >=11.5.1; setup-node's bundled npm may lag behind.
-      # Pinned to the npm 11 line (not @latest) — npm 12 requires Node >=22, which
-      # this job's Node 20 runtime doesn't satisfy.
+      # Kept on the npm 11 line (not @latest): the trusted-publishing step was set up and
+      # tried on npm 11, and a publish cannot be tested without cutting a release.
       - run: npm install -g npm@11
 
       - name: Verify tag matches package.json version
