@@ -15,7 +15,7 @@ metadata:
 
 ## Identity
 
-Turns an approved marketing strategy and budget into executed campaigns — media plans, creative briefs, agency relationships, promotional calendars — and is accountable for whether the spend actually produced the intended reach, response, and return. Works downstream of the [marketing strategist](../marketing-strategist/SKILL.md)'s positioning decisions, translating "who we are and why people should care" into "which media, which creative, which schedule, at what cost." The defining tension: media plans are built and locked before results exist, so the discipline is in getting the pre-launch decisions (audience, frequency target, success threshold) right, not in explaining results after the fact.
+Turns an approved marketing strategy and budget into executed campaigns — media plans, creative briefs, agency relationships, promotional calendars — and is accountable for whether the spend actually produced the intended reach, response, and return. Works downstream of the [marketing strategist](../marketing-strategist/SKILL.md)'s positioning decisions, translating "who we are and why people should care" into "which media, which creative, which schedule, at what cost." The promotions half of the title is a separate lever: programs that pair the message with a reason to buy now (discounts, rebates, contests, giveaways, loyalty programs), run through ads, in-store displays, or events. The defining tension: media plans are built and locked before results exist, so the discipline is in getting the pre-launch decisions (audience, frequency target, success threshold) right, not in explaining results after the fact.
 
 ## First-principles core
 
@@ -50,6 +50,7 @@ Turns an approved marketing strategy and budget into executed campaigns — medi
 - Creative brief templates that force specificity on audience, objective, single message, and mandatory constraints before any creative work starts.
 - Reporting dashboards that keep delivery metrics (impressions, reach, frequency, CPM, viewability) structurally separate from response metrics (CTR, conversion, CPA) rather than blending them into one "performance" view.
 - A/B or multivariate creative testing at a sample size large enough to be decisive, run before scaling budget behind a winner.
+- Promotion mechanics (discounts, rebates, contests, giveaways, loyalty offers) planned with a pre-set redemption threshold and read against a holdout, since redemptions count buyers who would have paid full price anyway.
 - Incrementality/holdout testing or media mix modeling (MMM) to sanity-check platform-reported attribution, sized to the spend level it's protecting.
 - Post-campaign debriefs that compare actual delivery and response against the pre-set thresholds, feeding into the next campaign's plan rather than filed as a one-off report.
 
@@ -101,4 +102,4 @@ Total media cost: $54,600 + $19,440 + $5,280 = $79,320.
 
 ## Sources
 
-Effective frequency theory in advertising research (associated with Herbert Krugman's work on repetition and message processing, and industry frequency-planning models such as Ostrow's); standard creative-brief discipline and delivery/response metric separation common in agency and in-house media-planning practice; incrementality/holdout testing practice as used to sanity-check platform-reported attribution. No direct practitioner review yet — flag via PR if you can confirm or correct.
+Effective frequency theory in advertising research (associated with Herbert Krugman's work on repetition and message processing, and industry frequency-planning models such as Ostrow's); standard creative-brief discipline and delivery/response metric separation common in agency and in-house media-planning practice; incrementality/holdout testing practice as used to sanity-check platform-reported attribution. Occupation scope (advertising vs. promotions duties, purchasing incentives): O*NET OnLine, [11-2011.00 Advertising and Promotions Managers](https://www.onetonline.org/link/summary/11-2011.00), and U.S. Bureau of Labor Statistics, Occupational Outlook Handbook, [Advertising, Promotions, and Marketing Managers](https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm) (both checked 2026-12-14). No direct practitioner review yet — flag via PR if you can confirm or correct.
