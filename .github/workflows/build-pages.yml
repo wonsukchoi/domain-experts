@@ -26,6 +26,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          # A run queued behind another must build from main as it is now, not from the
+          # commit that triggered it: otherwise its rebuild conflicts with the bot commit.
+          ref: main
 
       - uses: actions/setup-python@v7
         with:
