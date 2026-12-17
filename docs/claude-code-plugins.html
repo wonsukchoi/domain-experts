@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Claude Code plugins: what they are, how to install and build one — Domain Experts</title>
+<meta name="description" content="What a Claude Code plugin is, what it can contain, how to install one from a marketplace, how to build and test your own, and whether Domain Experts is a plugin.">
+<link rel="canonical" href="https://domainexperts.dev/claude-code-plugins.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Claude Code plugins: what they are, how to install and build one">
+<meta property="og:description" content="What a Claude Code plugin is, what it can contain, how to install one from a marketplace, how to build and test your own, and whether Domain Experts is a plugin.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Domain Experts">
+<meta property="og:url" content="https://domainexperts.dev/claude-code-plugins.html">
+<meta property="og:image" content="https://domainexperts.dev/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude Code plugins: what they are, how to install and build one">
+<meta name="twitter:description" content="What a Claude Code plugin is, what it can contain, how to install one from a marketplace, how to build and test your own, and whether Domain Experts is a plugin.">
+<meta name="twitter:image" content="https://domainexperts.dev/og-image.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Domain Experts a Claude Code plugin?", "acceptedAnswer": {"@type": "Answer", "text": "No. The repository has no .claude-plugin/plugin.json and no marketplace.json. You install roles with npx domain-experts add <slug>, which copies a role into .claude/skills/<slug>/."}}, {"@type": "Question", "name": "Do I have to use a marketplace to try a plugin?", "acceptedAnswer": {"@type": "Answer", "text": "No. While you are writing one, start Claude Code with claude --plugin-dir ./my-first-plugin to load it from disk for that session."}}, {"@type": "Question", "name": "Is a plugin the same as a skill?", "acceptedAnswer": {"@type": "Answer", "text": "No. A skill is one set of instructions. A plugin is a directory that can hold skills, agents, hooks and MCP servers, and Claude Code loads it as one unit."}}, {"@type": "Question", "name": "Which file is required in a plugin?", "acceptedAnswer": {"@type": "Answer", "text": "Only a name is required, and the manifest at .claude-plugin/plugin.json is optional. Without a manifest, Claude Code loads the components it finds in the standard layout and takes the name from the directory or the marketplace entry."}}, {"@type": "Question", "name": "Are plugins safe to install?", "acceptedAnswer": {"@type": "Answer", "text": "A plugin can run code with your user privileges. Anthropic says to review a plugin before you install it, and it does not review third-party marketplaces."}}]}</script>
+<script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
+<script defer src="ga.js"></script>
+<script defer src="/vendor/sentry-10.78.0.min.js" integrity="sha384-5/nIGpuat0ibsfxpyjRqSdTH87b7gz39FKNgRmCjSBU1CZ4e0MjlG40zWTQEYtXw" crossorigin="anonymous"></script>
+<script defer src="/glitchtip.js"></script>
+</head>
+<body id="top">
+<a href="#main-content" class="skip-link">Skip to content</a>
+<header>
+  <p class="links"><a href="index.html" class="back-link">&larr; All roles</a></p>
+  <h1>Claude Code plugins</h1>
+  <p class="tagline">how to install one and how to build your own</p>
+</header>
+<main class="role-page" id="main-content">
+
+<p>A Claude Code plugin is a directory of skills, agents, hooks, MCP servers or other components that Claude Code installs and loads as one unit. To install one, run <code>/plugin</code> in Claude Code and pick it from the <strong>Discover</strong> tab, or type <code>/plugin install</code> followed by <code>name@marketplace</code>. To build one, create a folder with a <code>.claude-plugin/plugin.json</code> manifest and your components, then test it with <code>claude --plugin-dir</code>. Details are in the <a href="https://code.claude.com/docs/en/plugins">Claude Code docs</a>, and every command below comes from them.</p>
+
+<h2>Is Domain Experts a plugin?</h2>
+<p>No. This repository has no <code>.claude-plugin/plugin.json</code> and no <code>marketplace.json</code>, and you cannot install it with <code>/plugin install</code>. It installs through its own command line tool, which copies a role into your project as a plain skill:</p>
+<pre tabindex="0"><code>npx domain-experts add lawyer-contracts</code></pre>
+<p>That writes the role to <code>.claude/skills/lawyer-contracts/</code>. See <a href="claude-skills.html">what a Claude skill is</a> for the details. A role is a skill, and a plugin can carry skills, so you could package roles in a plugin of your own. This library does not do that for you.</p>
+
+<h2>What a plugin can contain</h2>
+<p>The manifest is a JSON file at <code>.claude-plugin/plugin.json</code>. The components are what the plugin adds:</p>
+<ul>
+  <li><strong>Skills</strong>: <code>SKILL.md</code> instructions Claude loads when relevant, and that you can also run as a command.</li>
+  <li><strong>Agents</strong>: subagent definitions Claude can delegate to. See <a href="claude-subagents.html">Claude subagents</a>.</li>
+  <li><strong>Hooks</strong>: commands Claude Code runs at points in its lifecycle, such as after every edit.</li>
+  <li><strong>MCP servers</strong>: tool servers Claude Code connects to while the plugin is enabled.</li>
+</ul>
+<p>Skills, subagents, hooks and MCP servers all work on their own without a plugin. The docs suggest a plugin when you want several of them packaged as one unit, to share a setup, install it in many projects, or publish versioned releases.</p>
+
+<h2>How to install a plugin</h2>
+<p>A marketplace is a catalog that lists plugins and where to fetch each one. Claude Code adds Anthropic's official marketplace, <code>claude-plugins-official</code>, the first time you start an interactive terminal session. Install a plugin from it with:</p>
+<pre tabindex="0"><code>/plugin install commit-commands@claude-plugins-official</code></pre>
+<p>Run <code>/plugin</code> with no name to browse instead. For any other marketplace, add it first. The source can be a GitHub <code>owner/repo</code>, a git URL, a local path or a hosted <code>marketplace.json</code> URL:</p>
+<pre tabindex="0"><code>/plugin marketplace add your-org/plugins
+/plugin install deploy-helper@your-org</code></pre>
+<p>(<code>your-org</code> and <code>deploy-helper</code> are placeholders.) You can also run <code>claude plugin install</code> from your shell. After installing, type <code>/</code> and look for the plugin's skills in the form <code>/&lt;plugin&gt;:&lt;skill&gt;</code>. If you installed from your shell, start a new session or run <code>/reload-plugins</code>.</p>
+
+<h2>Scopes</h2>
+<ul>
+  <li><strong>User scope</strong>: enabled for you in every project on this machine. Recorded in <code>~/.claude/settings.json</code>.</li>
+  <li><strong>Project scope</strong>: enabled for everyone who works in the repository. Recorded in <code>.claude/settings.json</code>, which you commit. Each collaborator still installs it on their own machine.</li>
+  <li><strong>Local scope</strong>: enabled for you in this repository only. Recorded in <code>.claude/settings.local.json</code>.</li>
+</ul>
+<p>From your shell, <code>claude plugin install</code> uses user scope unless you pass <code>--scope project</code> or <code>--scope local</code>.</p>
+
+<h2>Disable or uninstall a plugin</h2>
+<p>Open <code>/plugin</code> and use the <strong>Installed</strong> tab, or run these in your shell:</p>
+<pre tabindex="0"><code>claude plugin disable formatter@your-org
+claude plugin enable formatter@your-org
+claude plugin uninstall formatter@your-org --scope project</code></pre>
+<p>An enabled plugin is part of every session: the names and descriptions of the skills and agents Claude can invoke on its own sit in Claude's context on every turn, and its hooks and MCP servers run alongside the session. Disable what you do not use.</p>
+
+<h2>How to build a plugin</h2>
+<p>This is the docs' first-plugin walkthrough. Create the folder and the manifest:</p>
+<pre tabindex="0"><code>mkdir -p my-first-plugin/.claude-plugin</code></pre>
+<p>Save this as <code>my-first-plugin/.claude-plugin/plugin.json</code>. Only <code>name</code> is required; use kebab-case:</p>
+<pre tabindex="0"><code>{
+  "name": "my-first-plugin",
+  "description": "A greeting plugin to learn the basics",
+  "version": "1.0.0",
+  "author": {
+    "name": "Your Name"
+  }
+}</code></pre>
+<p>Add one skill at <code>my-first-plugin/skills/hello/SKILL.md</code>. Only <code>plugin.json</code> goes inside <code>.claude-plugin/</code>; the skill sits next to that folder, not in it.</p>
+<pre tabindex="0"><code>---
+name: hello
+description: Greet the user with a friendly message
+disable-model-invocation: true
+---
+
+Greet the user warmly and ask how you can help them today.</code></pre>
+<p>Check it, then load it for one session without installing:</p>
+<pre tabindex="0"><code>claude plugin validate ./my-first-plugin
+claude --plugin-dir ./my-first-plugin</code></pre>
+<p>Run <code>/my-first-plugin:hello</code>. Plugin skills and agents take the plugin name as a prefix, so two plugins can each have a <code>hello</code> skill. After editing files, run <code>/reload-plugins</code>. Do not start the plugin name with <code>claude-</code> or <code>anthropic-</code>: the validator rejects those as reserved.</p>
+
+<h3>Standard layout</h3>
+<p>Each component has a default place under the plugin root:</p>
+<ul>
+  <li><code>.claude-plugin/plugin.json</code>: the manifest (optional).</li>
+  <li><code>skills/</code>: one <code>&lt;name&gt;/SKILL.md</code> per skill.</li>
+  <li><code>agents/</code>: one Markdown file per subagent.</li>
+  <li><code>hooks/hooks.json</code>: hook configuration.</li>
+  <li><code>.mcp.json</code>: MCP server definitions.</li>
+  <li><code>commands/</code>: flat Markdown command files. The docs say to prefer <code>skills/</code> for new plugins.</li>
+</ul>
+<p>To share a finished plugin, hand someone the folder or a <code>.zip</code> of it, or list it in your own marketplace so teammates can add it and install by name.</p>
+
+<h2>Trust</h2>
+<p>A plugin can run code with your user privileges, whichever marketplace it comes from. Anthropic states it does not review third-party marketplaces, so read a plugin's source before you install it. See <a href="https://code.claude.com/docs/en/plugins/security.md">Plugin security and trust</a>. Every role in this library is marked <code>draft</code>: none has been reviewed by a practitioner yet. Browse the <a href="index.html">role index</a> or read <a href="claude-skills-where-to-find.html">where to find Claude skills</a>.</p>
+
+<h2>FAQ</h2>
+
+<h3>Is Domain Experts a Claude Code plugin?</h3>
+<p>No. The repository has no .claude-plugin/plugin.json and no marketplace.json. You install roles with npx domain-experts add &lt;slug&gt;, which copies a role into .claude/skills/&lt;slug&gt;/.</p>
+
+<h3>Do I have to use a marketplace to try a plugin?</h3>
+<p>No. While you are writing one, start Claude Code with claude --plugin-dir ./my-first-plugin to load it from disk for that session.</p>
+
+<h3>Is a plugin the same as a skill?</h3>
+<p>No. A skill is one set of instructions. A plugin is a directory that can hold skills, agents, hooks and MCP servers, and Claude Code loads it as one unit.</p>
+
+<h3>Which file is required in a plugin?</h3>
+<p>Only a name is required, and the manifest at .claude-plugin/plugin.json is optional. Without a manifest, Claude Code loads the components it finds in the standard layout and takes the name from the directory or the marketplace entry.</p>
+
+<h3>Are plugins safe to install?</h3>
+<p>A plugin can run code with your user privileges. Anthropic says to review a plugin before you install it, and it does not review third-party marketplaces.</p>
+
+<p class="legal-links">Checked against the Claude Code docs on 17 December 2026: <a href="https://code.claude.com/docs/en/plugins">plugins overview</a>, <a href="https://code.claude.com/docs/en/plugins/install.md">install and manage plugins</a>, <a href="https://code.claude.com/docs/en/plugins/create.md">create a plugin</a> and the <a href="https://code.claude.com/docs/en/plugins/manifest-reference.md">manifest reference</a>.</p>
+
+</main>
+<footer>
+  <p>Open source, MIT licensed. <a href="https://github.com/wonsukchoi/domain-experts">Fork it on GitHub</a>.</p>
+  <p class="legal-links"><a href="about.html">About</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></p>
+</footer>
+<a href="#top" class="to-top" id="to-top" aria-label="Back to top">&uarr;</a>
+<script src="to-top.js" defer></script>
+</body>
+</html>
