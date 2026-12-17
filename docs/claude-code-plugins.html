@@ -65,8 +65,8 @@
 <pre tabindex="0"><code>/plugin install commit-commands@claude-plugins-official</code></pre>
 <p>Run <code>/plugin</code> with no name to browse instead. For any other marketplace, add it first. The source can be a GitHub <code>owner/repo</code>, a git URL, a local path or a hosted <code>marketplace.json</code> URL:</p>
 <pre tabindex="0"><code>/plugin marketplace add your-org/plugins
-/plugin install deploy-helper@your-org</code></pre>
-<p>(<code>your-org</code> and <code>deploy-helper</code> are placeholders.) You can also run <code>claude plugin install</code> from your shell. After installing, type <code>/</code> and look for the plugin's skills in the form <code>/&lt;plugin&gt;:&lt;skill&gt;</code>. If you installed from your shell, start a new session or run <code>/reload-plugins</code>.</p>
+/plugin install deploy-helper@marketplace-name</code></pre>
+<p>(<code>your-org/plugins</code>, <code>deploy-helper</code> and <code>marketplace-name</code> are placeholders. The part after <code>@</code> is the marketplace's own <code>name</code> from its <code>marketplace.json</code>, which can differ from the repository name.) You can also run <code>claude plugin install</code> from your shell. After installing, type <code>/</code> and look for the plugin's skills in the form <code>/&lt;plugin&gt;:&lt;skill&gt;</code>. If you installed from your shell, start a new session or run <code>/reload-plugins</code>.</p>
 
 <h2>Scopes</h2>
 <ul>
