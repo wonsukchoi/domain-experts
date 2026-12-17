@@ -23,14 +23,16 @@ jobs:
     runs-on: ubuntu-latest
     if: github.actor != 'github-actions[bot]'
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          # zizmor: ignore[artipacked] this job commits the rebuilt pages and pushes them to
+          # main with the checkout's token, so the token has to stay in .git/config.
           fetch-depth: 0
           # A run queued behind another must build from main as it is now, not from the
           # commit that triggered it: otherwise its rebuild conflicts with the bot commit.
           ref: main
 
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.x"
 

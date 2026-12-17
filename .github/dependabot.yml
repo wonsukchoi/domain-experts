@@ -1,6 +1,10 @@
 version: 2
 updates:
   - package-ecosystem: "npm"
+    # Wait 7 days after a release before proposing it, so a hijacked package or
+    # action is usually caught and pulled first. Security updates skip the wait.
+    cooldown:
+      default-days: 7
     directory: "/"
     schedule:
       interval: "weekly"
@@ -13,6 +17,10 @@ updates:
         update-types: ["minor", "patch"]
 
   - package-ecosystem: "github-actions"
+    # Wait 7 days after a release before proposing it, so a hijacked package or
+    # action is usually caught and pulled first. Security updates skip the wait.
+    cooldown:
+      default-days: 7
     directory: "/"
     schedule:
       interval: "weekly"

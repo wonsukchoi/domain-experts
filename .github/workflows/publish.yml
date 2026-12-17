@@ -29,11 +29,15 @@ jobs:
         with:
           node-version: "24"
           registry-url: "https://registry.npmjs.org"
+          # No dependency cache in the release job: a poisoned cache would ship in the package.
+          package-manager-cache: false
 
       # Trusted publishing needs npm >=11.5.1; setup-node's bundled npm may lag behind.
       # Kept on the npm 11 line (not @latest): the trusted-publishing step was set up and
       # tried on npm 11, and a publish cannot be tested without cutting a release.
-      - run: npm install -g npm@11
+      - name: Update npm
+        # zizmor: ignore[adhoc-packages] npm itself, pinned to the 11 line on purpose (see above).
+        run: npm install -g npm@11
 
       - name: Verify tag matches package.json version
         run: |

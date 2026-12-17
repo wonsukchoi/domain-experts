@@ -23,12 +23,16 @@ jobs:
   suggest:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Suggest role-request issues for uncovered O*NET occupations
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COUNT: ${{ github.event.inputs.count || 5 }}
+          DRY_RUN_FLAG: ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
         run: |
           python3 scripts/suggest_role_requests.py \
-            --count "${{ github.event.inputs.count || 5 }}" \
-            ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+            --count "$COUNT" \
+            $DRY_RUN_FLAG
