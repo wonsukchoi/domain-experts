@@ -12,23 +12,26 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          persist-credentials: false
           fetch-depth: 0
 
       - name: Find newly added roles (PRs only)
         id: added
         if: github.event_name == 'pull_request'
         run: |
-          git fetch origin "${{ github.base_ref }}" --depth=1
-          ADDED=$(git diff --name-only --diff-filter=A "origin/${{ github.base_ref }}...HEAD" -- 'roles/*/SKILL.md' | tr '\n' ' ')
+          git fetch origin "${GITHUB_BASE_REF}" --depth=1
+          ADDED=$(git diff --name-only --diff-filter=A "origin/${GITHUB_BASE_REF}...HEAD" -- 'roles/*/SKILL.md' | tr '\n' ' ')
           echo "files=$ADDED" >> "$GITHUB_OUTPUT"
           echo "Newly added roles: ${ADDED:-none}"
 
       - name: Lint roles
+        env:
+          ADDED_FILES: ${{ steps.added.outputs.files }}
         run: |
-          if [ -n "${{ steps.added.outputs.files }}" ]; then
-            python3 scripts/lint_roles.py --added ${{ steps.added.outputs.files }}
+          if [ -n "${ADDED_FILES}" ]; then
+            python3 scripts/lint_roles.py --added ${ADDED_FILES}
           else
             python3 scripts/lint_roles.py
           fi
