@@ -1,38 +1,45 @@
 {
-  "last_report": "2026-12-14",
+  "last_report": "2026-12-21",
   "last_overview": {
     "clicks": 0,
-    "impressions": 122,
+    "impressions": 114,
     "ctr": 0.0,
-    "avg_pos": 74.8
+    "avg_pos": 74.3
   },
   "last_pages": {
     "https://domainexperts.dev": {
       "clicks": 0,
-      "impressions": 16,
+      "impressions": 11,
       "ctr": 0.0,
-      "position": 71.9,
+      "position": 74.5,
       "key": "https://domainexperts.dev"
     },
     "https://domainexperts.dev/roles/accountant-controller": {
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 82.6,
+      "position": 82.8,
       "key": "https://domainexperts.dev/roles/accountant-controller"
+    },
+    "https://domainexperts.dev/roles/acupuncturist": {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 100.0,
+      "key": "https://domainexperts.dev/roles/acupuncturist"
     },
     "https://domainexperts.dev/roles/acute-care-nurse": {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 92.5,
+      "position": 96.0,
       "key": "https://domainexperts.dev/roles/acute-care-nurse"
     },
     "https://domainexperts.dev/roles/adapted-physical-education-specialist": {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 65.7,
+      "position": 72.5,
       "key": "https://domainexperts.dev/roles/adapted-physical-education-specialist"
     },
     "https://domainexperts.dev/roles/adhesive-bonding-machine-operator": {
@@ -46,21 +53,21 @@
       "clicks": 0,
       "impressions": 8,
       "ctr": 0.0,
-      "position": 68.4,
+      "position": 65.8,
       "key": "https://domainexperts.dev/roles/administrative-law-judge"
     },
     "https://domainexperts.dev/roles/administrative-services-manager": {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 10,
       "ctr": 0.0,
-      "position": 97.0,
+      "position": 96.3,
       "key": "https://domainexperts.dev/roles/administrative-services-manager"
     },
     "https://domainexperts.dev/roles/advertising-promotions-manager": {
       "clicks": 0,
-      "impressions": 14,
+      "impressions": 10,
       "ctr": 0.0,
-      "position": 88.2,
+      "position": 87.2,
       "key": "https://domainexperts.dev/roles/advertising-promotions-manager"
     },
     "https://domainexperts.dev/roles/aerospace-engineer": {
@@ -86,9 +93,9 @@
     },
     "https://domainexperts.dev/roles/aircraft-cargo-supervisor": {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 35.0,
+      "position": 51.0,
       "key": "https://domainexperts.dev/roles/aircraft-cargo-supervisor"
     },
     "https://domainexperts.dev/roles/aircraft-mechanic": {
@@ -114,9 +121,9 @@
     },
     "https://domainexperts.dev/roles/anesthesiologist-assistant": {
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0.0,
-      "position": 88.0,
+      "position": 84.6,
       "key": "https://domainexperts.dev/roles/anesthesiologist-assistant"
     },
     "https://domainexperts.dev/roles/animal-breeder": {
@@ -184,17 +191,24 @@
     },
     "https://domainexperts.dev/roles/audio-video-technician": {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 87.0,
+      "position": 83.5,
       "key": "https://domainexperts.dev/roles/audio-video-technician"
     },
-    "https://domainexperts.dev/roles/gem-diamond-worker": {
+    "https://domainexperts.dev/roles/biostatistician": {
       "clicks": 0,
       "impressions": 1,
       "ctr": 0.0,
-      "position": 98.0,
-      "key": "https://domainexperts.dev/roles/gem-diamond-worker"
+      "position": 100.0,
+      "key": "https://domainexperts.dev/roles/biostatistician"
+    },
+    "https://domainexperts.dev/roles/driller": {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 61.0,
+      "key": "https://domainexperts.dev/roles/driller"
     },
     "https://domainexperts.dev/roles/heavy-truck-driver": {
       "clicks": 0,
@@ -233,6 +247,13 @@
       "position": 68.5,
       "key": "6 domains of athletic training"
     },
+    "abbreviation for acupuncturist": {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 100.0,
+      "key": "abbreviation for acupuncturist"
+    },
     "acute nursing": {
       "clicks": 0,
       "impressions": 1,
@@ -263,7 +284,7 @@
     },
     "administrative site management": {
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 8,
       "ctr": 0.0,
       "position": 97.6,
       "key": "administrative site management"
@@ -277,9 +298,9 @@
     },
     "advertising and promotions managers": {
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 8,
       "ctr": 0.0,
-      "position": 89.2,
+      "position": 89.0,
       "key": "advertising and promotions managers"
     },
     "aircraft structural assembly": {
@@ -289,11 +310,18 @@
       "position": 76.2,
       "key": "aircraft structural assembly"
     },
+    "an administrative law judge": {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 76.0,
+      "key": "an administrative law judge"
+    },
     "anest assist": {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 4,
       "ctr": 0.0,
-      "position": 89.0,
+      "position": 87.0,
       "key": "anest assist"
     },
     "animal trainer": {
@@ -317,6 +345,13 @@
       "position": 84.0,
       "key": "cargo supervisor job description"
     },
+    "cargo supervisor job responsibilities": {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 99.0,
+      "key": "cargo supervisor job responsibilities"
+    },
     "characteristics of a safe ambulance operator include": {
       "clicks": 0,
       "impressions": 2,
@@ -333,16 +368,16 @@
     },
     "controller accounting support": {
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0.0,
       "position": 72.0,
       "key": "controller accounting support"
     },
     "domain expert": {
       "clicks": 0,
-      "impressions": 8,
+      "impressions": 6,
       "ctr": 0.0,
-      "position": 84.0,
+      "position": 80.2,
       "key": "domain expert"
     },
     "domain experts": {
@@ -352,12 +387,12 @@
       "position": 94.0,
       "key": "domain experts"
     },
-    "domain testing experts": {
+    "drillers method": {
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0.0,
-      "position": 68.5,
-      "key": "domain testing experts"
+      "position": 61.0,
+      "key": "drillers method"
     },
     "fractional art director": {
       "clicks": 0,
@@ -380,19 +415,19 @@
       "position": 76.0,
       "key": "oilfield production expert"
     },
+    "promotions manager": {
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0.0,
+      "position": 73.0,
+      "key": "promotions manager"
+    },
     "service admin": {
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0.0,
-      "position": 90.0,
+      "position": 91.0,
       "key": "service admin"
-    },
-    "what is a controller in accounting": {
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0.0,
-      "position": 92.0,
-      "key": "what is a controller in accounting"
     },
     "what is a workover rig": {
       "clicks": 0,
