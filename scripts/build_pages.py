@@ -446,6 +446,13 @@ AI_CRAWLERS = [
 # content changes; a build alone must not make it look fresh.
 STATIC_PAGES = [
     (
+        "claude-code-plugins.html",
+        "Claude Code plugins guide",
+        "what a Claude Code plugin is, how to install one from a marketplace, how to build and test your own, "
+        "and why this library is not a plugin.",
+        "2026-12-17",
+    ),
+    (
         "claude-subagents.html",
         "Claude subagents guide",
         "what a Claude Code subagent is, its file format, and how to preload a job-role skill into one.",
