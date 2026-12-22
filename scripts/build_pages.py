@@ -14,6 +14,7 @@ import json
 import posixpath
 import re
 import subprocess
+import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -278,6 +279,34 @@ def markdown_to_html(body, slug):
     return "\n".join(out)
 
 
+TITLE_SUFFIX = " — Domain Experts"
+TITLE_MAX_UNITS = 80  # search results show about 80 display units; a CJK glyph counts 2
+
+
+def title_units(text):
+    return sum(2 if unicodedata.east_asian_width(c) in "WF" else 1 for c in text)
+
+
+def page_title(name):
+    """The <title> for a role page, within TITLE_MAX_UNITS: "<name> — Domain Experts" when it fits.
+
+    Role names come from O*NET and some are long. In order, the first that fits wins:
+      1. the full name and the brand suffix;
+      2. the name without its trailing parenthetical (the specialities it covers) and the suffix;
+      3. the name alone (brand suffix dropped; the site name is in og:site_name and the schema);
+      4. the name cut at a word boundary with an ellipsis.
+    Only the <title>, og:title and twitter:title change; the page heading and the schema keep the full name.
+    """
+    short = re.sub(r"\s*\([^)]*\)\s*$", "", name).strip() or name
+    for candidate in (f"{name}{TITLE_SUFFIX}", f"{short}{TITLE_SUFFIX}", short):
+        if title_units(candidate) <= TITLE_MAX_UNITS:
+            return candidate
+    words = short.split()
+    while words and title_units(" ".join(words) + "…") > TITLE_MAX_UNITS:
+        words.pop()
+    return (" ".join(words) + "…") if words else short
+
+
 PAGE_TEMPLATE = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -285,7 +314,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>{name} — Domain Experts</title>
+<title>{title}</title>
 <meta name="description" content="{seo_description}">
 <link rel="canonical" href="{canonical}">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
@@ -295,7 +324,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="../../style.css">
-<meta property="og:title" content="{name} — Domain Experts">
+<meta property="og:title" content="{title}">
 <meta property="og:description" content="{seo_description}">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Domain Experts">
@@ -305,7 +334,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{name} — Domain Experts">
+<meta name="twitter:title" content="{title}">
 <meta name="twitter:description" content="{seo_description}">
 <meta name="twitter:image" content="https://domainexperts.dev/og-image.png">
 <script type="application/ld+json">{schema}</script>
@@ -445,6 +474,13 @@ AI_CRAWLERS = [
 # (file, link title, one-line summary, lastmod). Bump lastmod when the page's
 # content changes; a build alone must not make it look fresh.
 STATIC_PAGES = [
+    (
+        "claude-code-plugins.html",
+        "Claude Code plugins guide",
+        "what a Claude Code plugin is, how to install one from a marketplace, how to build and test your own, "
+        "and why this library is not a plugin.",
+        "2026-12-17",
+    ),
     (
         "claude-subagents.html",
         "Claude subagents guide",
@@ -665,6 +701,7 @@ def build():
 
         page = PAGE_TEMPLATE.format(
             name=html.escape(name),
+            title=html.escape(page_title(name)),
             seo_description=html.escape(seo_description(slug, r["category"], r["description"], name)),
             canonical=canonical,
             content=content_html,

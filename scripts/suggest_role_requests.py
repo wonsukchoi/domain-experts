@@ -28,6 +28,10 @@ from generate_roadmap import load_roles, load_onet, load_gaps  # noqa: E402
 
 REPO = "wonsukchoi/domain-experts"
 
+# Never suggested (owner, 2026-12-21): military officer roles (55-10xx) need a
+# practitioner's worked example that this repo does not have. Closed: #70-#74.
+OUT_OF_SCOPE_PREFIXES = ("55-10",)
+
 
 def drafted_codes():
     roles = load_roles()
@@ -82,6 +86,7 @@ def main():
     uncovered = [
         (code, title) for code, title in onet_rows
         if code not in drafted and "All Other" not in title
+        and not code.startswith(OUT_OF_SCOPE_PREFIXES)
     ]
     if not uncovered:
         print("Every O*NET occupation is drafted — nothing to request.")
