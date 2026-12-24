@@ -28,9 +28,10 @@ from generate_roadmap import load_roles, load_onet, load_gaps  # noqa: E402
 
 REPO = "wonsukchoi/domain-experts"
 
-# Never suggested (owner, 2026-12-21): military officer roles (55-10xx) need a
-# practitioner's worked example that this repo does not have. Closed: #70-#74.
-OUT_OF_SCOPE_PREFIXES = ("55-10",)
+# Never suggested (owner, 2026-12-21; widened 2026-12-22): military roles
+# (the whole 55-xxxx family) need a practitioner's worked example that this
+# repo does not have. Closed: #70-#74, #85-#89.
+OUT_OF_SCOPE_PREFIXES = ("55-",)
 
 
 def drafted_codes():
