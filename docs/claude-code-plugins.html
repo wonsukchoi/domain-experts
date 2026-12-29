@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://img.shields.io https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://analytics.wonsukchoi.com https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://errors.wonsukchoi.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Claude Code plugins: what they are, how to install and build one — Domain Experts</title>
-<meta name="description" content="What a Claude Code plugin is, what it can contain, how to install one from a marketplace, how to build and test your own, and whether Domain Experts is a plugin.">
+<meta name="description" content="What a Claude Code plugin is, what it can contain, how to install one from a marketplace, how to build and test one, and whether Domain Experts is a plugin.">
 <link rel="canonical" href="https://domainexperts.dev/claude-code-plugins.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=optional" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <meta property="og:title" content="Claude Code plugins: what they are, how to install and build one">
-<meta property="og:description" content="What a Claude Code plugin is, what it can contain, how to install one from a marketplace, how to build and test your own, and whether Domain Experts is a plugin.">
+<meta property="og:description" content="What a Claude Code plugin is, what it can contain, how to install one from a marketplace, how to build and test one, and whether Domain Experts is a plugin.">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Domain Experts">
 <meta property="og:url" content="https://domainexperts.dev/claude-code-plugins.html">
@@ -26,7 +26,7 @@
 <meta property="og:image:type" content="image/png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claude Code plugins: what they are, how to install and build one">
-<meta name="twitter:description" content="What a Claude Code plugin is, what it can contain, how to install one from a marketplace, how to build and test your own, and whether Domain Experts is a plugin.">
+<meta name="twitter:description" content="What a Claude Code plugin is, what it can contain, how to install one from a marketplace, how to build and test one, and whether Domain Experts is a plugin.">
 <meta name="twitter:image" content="https://domainexperts.dev/og-image.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Domain Experts a Claude Code plugin?", "acceptedAnswer": {"@type": "Answer", "text": "No. The repository has no .claude-plugin/plugin.json and no marketplace.json. You install roles with npx domain-experts add <slug>, which copies a role into .claude/skills/<slug>/."}}, {"@type": "Question", "name": "Do I have to use a marketplace to try a plugin?", "acceptedAnswer": {"@type": "Answer", "text": "No. While you are writing one, start Claude Code with claude --plugin-dir ./my-first-plugin to load it from disk for that session."}}, {"@type": "Question", "name": "Is a plugin the same as a skill?", "acceptedAnswer": {"@type": "Answer", "text": "No. A skill is one set of instructions. A plugin is a directory that can hold skills, agents, hooks and MCP servers, and Claude Code loads it as one unit."}}, {"@type": "Question", "name": "Which file is required in a plugin?", "acceptedAnswer": {"@type": "Answer", "text": "Only a name is required, and the manifest at .claude-plugin/plugin.json is optional. Without a manifest, Claude Code loads the components it finds in the standard layout and takes the name from the directory or the marketplace entry."}}, {"@type": "Question", "name": "Are plugins safe to install?", "acceptedAnswer": {"@type": "Answer", "text": "A plugin can run code with your user privileges. Anthropic says to review a plugin before you install it, and it does not review third-party marketplaces."}}]}</script>
 <script defer src="https://analytics.wonsukchoi.com/script.js" data-website-id="62eb52ba-75ab-4275-a3f0-794ae1d9035c"></script>
