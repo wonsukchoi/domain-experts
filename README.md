@@ -338,6 +338,10 @@ Three ways in, any skill level:
 
 If the spec fights a practitioner's reality, the spec loses — say so in your PR and we fix the spec.
 
+## Author
+
+Built by [Wonsuk Choi](https://wonsukchoi.com), who builds websites and web apps with AI agents.
+
 ## License
 
 MIT — see [`LICENSE`](./LICENSE).
